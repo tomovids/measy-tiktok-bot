@@ -12972,6 +12972,78 @@
    "publish_id": "p_inbox_url~v2.7712996592391047190",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-11-27T23:29:30+00:00"
+  },
+  {
+   "date": "2026-11-28",
+   "hook": "5 Aldi dinners under £2 a portion for when you're skint 😭",
+   "subline": "When payday is ages away 😭",
+   "title": "5 Aldi dinners under £2 a portion for when you're skint 😭",
+   "caption": "💾 SAVE this for tonight — when you have NO idea what to cook 😭🍜\n\n1. Lemony Pollock Spaghetti\n2. Peanut Maple Pork Noodles\n3. Creamy Spinach Chickpea Pasta\n4. Spiced Lentil Bolognese\n5. Warm Tomato & Feta Couscous\n\nWhich one would you cook tonight? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-lemony-pollock-spaghetti-edf07-1",
+    "card:new-peanut-maple-pork-noodles-44fd5-1",
+    "card:new-creamy-spinach-chickpea-pasta-f7459-1",
+    "card:new-spiced-lentil-bolognese-8b71d-1",
+    "card:new-warm-tomato-feta-couscous-c363b-1"
+   ],
+   "groups": [
+    "new-lemony-pollock-spaghetti-edf07",
+    "new-peanut-maple-pork-noodles-44fd5",
+    "new-creamy-spinach-chickpea-pasta-f7459",
+    "new-spiced-lentil-bolognese-8b71d",
+    "new-warm-tomato-feta-couscous-c363b"
+   ],
+   "dishes": [
+    "Lemony Pollock Spaghetti",
+    "Peanut Maple Pork Noodles",
+    "Creamy Spinach Chickpea Pasta",
+    "Spiced Lentil Bolognese",
+    "Warm Tomato & Feta Couscous"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle from the car park looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    348,
+    736
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "theme": {
+    "collection": "under-2",
+    "angle": "tonight",
+    "label": "dinners under £2 a portion",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one would you cook tonight? 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": null,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners under £2 a portion for when you're skint 😭",
+     "subline": "When payday is ages away 😭",
+     "score": null
+    }
+   ],
+   "built_at": "2026-11-28T16:50:20+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-28-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-28-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-28-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-28-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-28-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-28-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-28-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-28-2/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7713266636723390486",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-11-28T16:54:33+00:00"
   }
  ]
 }

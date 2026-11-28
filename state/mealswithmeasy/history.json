@@ -8305,6 +8305,93 @@
    "publish_id": "p_inbox_url~v2.7712868020766509078",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-11-27T15:07:28+00:00"
+  },
+  {
+   "date": "2026-11-28",
+   "hook": "5 Walmart Dinners Cheaper Than Takeout 😳🍜",
+   "subline": "Ready in 20 minutes — cancel the order 🙌",
+   "title": "5 Walmart Dinners Cheaper Than Takeout 😳🍜",
+   "caption": "💾 SAVE this for the next time you're about to order takeout 😭🍜\n\n1. Sriracha Honey Beef Lettuce Cups\n2. Garlic Butter Shrimp Toasts\n3. Smoky Maple Pork Slaw Sandwiches\n4. Coconut Tomato Sausage Pasta\n5. Crispy Cumin-Lime Cod Bites\n\nWhich one are you trying first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #quickdinner #20minutemeals",
+   "files": [
+    "card:new-sriracha-honey-beef-lettuce-cups-51692-1",
+    "card:new-garlic-butter-shrimp-toasts-80d3f-1",
+    "card:new-smoky-maple-pork-slaw-sandwiches-99184-1",
+    "card:new-coconut-tomato-sausage-pasta-d97b8-1",
+    "card:new-crispy-cumin-lime-cod-bites-31fac-1"
+   ],
+   "groups": [
+    "new-sriracha-honey-beef-lettuce-cups-51692",
+    "new-garlic-butter-shrimp-toasts-80d3f",
+    "new-smoky-maple-pork-slaw-sandwiches-99184",
+    "new-coconut-tomato-sausage-pasta-d97b8",
+    "new-crispy-cumin-lime-cod-bites-31fac"
+   ],
+   "dishes": [
+    "Sriracha Honey Beef Lettuce Cups",
+    "Garlic Butter Shrimp Toasts",
+    "Smoky Maple Pork Slaw Sandwiches",
+    "Coconut Tomato Sausage Pasta",
+    "Crispy Cumin-Lime Cod Bites"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, three-quarter view from the corner of the parking lot",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1112,
+    1256
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "walmart",
+   "theme": {
+    "collection": "quick",
+    "angle": "takeaway",
+    "label": "dinners ready in 20 minutes or less",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which one are you trying first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Dinners When Payday Feels Ages Away 😭🛒",
+     "subline": "Stretch your grocery run—big flavor 💸",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Walmart Dinners Cheaper Than Takeout 😳🍜",
+     "subline": "Ready in 20 minutes — cancel the order 🙌",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Walmart Dinners I'd Make Tonight If I'm Exhausted 😴😋",
+     "subline": "20-minute meals that still feel fancy 👀",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Walmart Weekend Dinners to Save Your Saturday Night 😏🍝",
+     "subline": "Weekend wins: no delivery, less stress 🍗",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-11-28T16:53:51+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-11-28-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-11-28-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-11-28-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-11-28-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-11-28-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-11-28-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-11-28-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-11-28-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7713266553998870550",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-11-28T16:54:45+00:00"
   }
  ]
 }
