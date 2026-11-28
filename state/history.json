@@ -13044,6 +13044,93 @@
    "publish_id": "p_inbox_url~v2.7713266636723390486",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-11-28T16:54:33+00:00"
+  },
+  {
+   "date": "2026-11-29",
+   "hook": "A full week of Aldi dinners for £26 — send this to your OH 😂",
+   "subline": "Big flavour, tiny damage 😋",
+   "title": "A full week of Aldi dinners for £26 — send this to your OH 😂",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Sizzling Sausage Apple Skillet\n2. Spanish-Style Sausage & Rice\n3. Sausage, Lentil & Tomato Stew\n4. Crispy Sausage Flatbreads\n5. Zesty Sausage Frittata\n\nWhich one are you cooking first? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #sausagerecipes #comfortfood",
+   "files": [
+    "card:new-sizzling-sausage-apple-skillet-073bd-1",
+    "card:new-spanish-sausage-rice-21943-1",
+    "card:new-sausage-lentil-tomato-stew-fb5ca-1",
+    "card:new-crispy-sausage-flatbreads-6168b-1",
+    "card:new-zesty-sausage-frittata-4f2a6-1"
+   ],
+   "groups": [
+    "new-sizzling-sausage-apple-skillet-073bd",
+    "new-spanish-sausage-rice-21943",
+    "new-sausage-lentil-tomato-stew-fb5ca",
+    "new-crispy-sausage-flatbreads-6168b",
+    "new-zesty-sausage-frittata-4f2a6"
+   ],
+   "dishes": [
+    "Sizzling Sausage Apple Skillet",
+    "Spanish-Style Sausage & Rice",
+    "Sausage, Lentil & Tomato Stew",
+    "Crispy Sausage Flatbreads",
+    "Zesty Sausage Frittata"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle from the car park looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    336,
+    704
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "theme": {
+    "collection": "sausage",
+    "angle": "full-week",
+    "label": "sausage dinners",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which one are you cooking first? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "A full week of Aldi dinners for £26 😋🛒",
+     "subline": "5 sausage dinners, one tiny shop 😳",
+     "score": 6.0
+    },
+    {
+     "hook": "Full week of Aldi dinners for £30 — proper takeaway vibes 😏",
+     "subline": "Send this to your group chat 👇",
+     "score": 7.0
+    },
+    {
+     "hook": "A full week of Aldi dinners for £28 — skint? Sorted 😭💸",
+     "subline": "Ready in 35 minutes or less 🙌",
+     "score": 7.0
+    },
+    {
+     "hook": "A full week of Aldi dinners for £26 — send this to your OH 😂",
+     "subline": "Big flavour, tiny damage 😋",
+     "score": 8.0
+    }
+   ],
+   "built_at": "2026-11-28T22:49:23+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-29-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-29-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-29-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-29-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-29-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-29-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-29-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-29-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7713357926005901334",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-11-28T22:50:04+00:00"
   }
  ]
 }
