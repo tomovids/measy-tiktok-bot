@@ -1,303 +1,303 @@
 {
  "active": true,
- "scored_posts": 71,
+ "scored_posts": 72,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
   "collection": {
    "sticky": {
     "mult": 1.31,
-    "posts": 5,
-    "avg_ratio": 1.5
+    "posts": 6,
+    "avg_ratio": 1.47
    },
    "mexican": {
-    "mult": 1.23,
+    "mult": 1.22,
     "posts": 2,
-    "avg_ratio": 1.58
+    "avg_ratio": 1.55
    },
    "under-150": {
     "mult": 2.0,
     "posts": 4,
-    "avg_ratio": 3.56
+    "avg_ratio": 3.5
    },
    "creamy": {
     "mult": 0.73,
     "posts": 3,
-    "avg_ratio": 0.46
+    "avg_ratio": 0.45
    },
    "pasta": {
-    "mult": 0.89,
+    "mult": 0.88,
     "posts": 3,
-    "avg_ratio": 0.78
+    "avg_ratio": 0.76
    },
    "sausage": {
-    "mult": 1.44,
+    "mult": 1.43,
     "posts": 2,
-    "avg_ratio": 2.11
+    "avg_ratio": 2.07
    },
    "italian": {
-    "mult": 1.55,
+    "mult": 1.53,
     "posts": 5,
-    "avg_ratio": 1.88
+    "avg_ratio": 1.84
    },
    "rice": {
-    "mult": 1.62,
+    "mult": 1.6,
     "posts": 4,
-    "avg_ratio": 2.08
+    "avg_ratio": 2.05
    },
    "comfort": {
-    "mult": 1.44,
+    "mult": 1.42,
     "posts": 4,
-    "avg_ratio": 1.77
+    "avg_ratio": 1.74
    },
    "loaded": {
     "mult": 1.07,
     "posts": 2,
-    "avg_ratio": 1.19
+    "avg_ratio": 1.17
    },
    "spicy": {
-    "mult": 1.14,
+    "mult": 1.13,
     "posts": 4,
-    "avg_ratio": 1.25
+    "avg_ratio": 1.22
    },
    "anything": {
-    "mult": 1.42,
+    "mult": 1.4,
     "posts": 3,
-    "avg_ratio": 1.83
+    "avg_ratio": 1.8
    },
    "veggie": {
     "mult": 1.0,
     "posts": 1,
-    "avg_ratio": 1.02
+    "avg_ratio": 1.0
    },
    "asian": {
-    "mult": 0.99,
+    "mult": 0.98,
     "posts": 2,
-    "avg_ratio": 0.97
+    "avg_ratio": 0.95
    },
    "handheld": {
     "mult": 0.76,
     "posts": 3,
-    "avg_ratio": 0.52
+    "avg_ratio": 0.51
    },
    "fakeaway": {
-    "mult": 1.04,
+    "mult": 1.03,
     "posts": 4,
-    "avg_ratio": 1.08
+    "avg_ratio": 1.06
    },
    "beef": {
-    "mult": 1.57,
+    "mult": 1.55,
     "posts": 5,
-    "avg_ratio": 1.91
+    "avg_ratio": 1.88
    },
    "under-2": {
     "mult": 2.0,
     "posts": 3,
-    "avg_ratio": 3.35
+    "avg_ratio": 3.3
    },
    "cheesy": {
     "mult": 0.81,
     "posts": 2,
-    "avg_ratio": 0.53
+    "avg_ratio": 0.52
    },
    "chicken": {
-    "mult": 1.1,
+    "mult": 1.08,
     "posts": 6,
-    "avg_ratio": 1.15
+    "avg_ratio": 1.13
    },
    "quick": {
-    "mult": 0.97,
+    "mult": 0.96,
     "posts": 1,
-    "avg_ratio": 0.86
+    "avg_ratio": 0.85
    },
    "noodles": {
     "mult": 0.89,
     "posts": 1,
-    "avg_ratio": 0.57
+    "avg_ratio": 0.56
    }
   },
   "angle": {
    "taste-cheap": {
-    "mult": 1.17,
+    "mult": 1.16,
     "posts": 3,
-    "avg_ratio": 1.34
+    "avg_ratio": 1.32
    },
    "family": {
     "mult": 2.0,
     "posts": 5,
-    "avg_ratio": 2.91
+    "avg_ratio": 2.86
    },
    "save": {
     "mult": 2.0,
     "posts": 6,
-    "avg_ratio": 2.84
+    "avg_ratio": 2.79
    },
    "friday": {
-    "mult": 1.23,
+    "mult": 1.22,
     "posts": 2,
-    "avg_ratio": 1.58
+    "avg_ratio": 1.55
    },
    "tired": {
-    "mult": 1.21,
+    "mult": 1.19,
     "posts": 6,
-    "avg_ratio": 1.31
+    "avg_ratio": 1.29
    },
    "payday": {
-    "mult": 1.68,
+    "mult": 1.66,
     "posts": 7,
-    "avg_ratio": 1.98
+    "avg_ratio": 1.94
    },
    "sunday-reset": {
     "mult": 1.01,
     "posts": 1,
-    "avg_ratio": 1.04
+    "avg_ratio": 1.02
    },
    "no-idea": {
-    "mult": 1.63,
-    "posts": 5,
-    "avg_ratio": 2.0
+    "mult": 1.59,
+    "posts": 6,
+    "avg_ratio": 1.88
    },
    "students": {
-    "mult": 1.02,
+    "mult": 1.01,
     "posts": 2,
-    "avg_ratio": 1.05
+    "avg_ratio": 1.03
    },
    "repeat": {
-    "mult": 0.89,
+    "mult": 0.88,
     "posts": 2,
-    "avg_ratio": 0.73
+    "avg_ratio": 0.71
    },
    "plan-today": {
-    "mult": 1.09,
+    "mult": 1.08,
     "posts": 1,
-    "avg_ratio": 1.36
+    "avg_ratio": 1.34
    },
    "send": {
-    "mult": 1.34,
+    "mult": 1.32,
     "posts": 5,
-    "avg_ratio": 1.55
+    "avg_ratio": 1.52
    },
    "weekly-shop": {
-    "mult": 1.08,
+    "mult": 1.07,
     "posts": 6,
-    "avg_ratio": 1.12
+    "avg_ratio": 1.1
    },
    "takeaway": {
-    "mult": 0.73,
+    "mult": 0.72,
     "posts": 4,
-    "avg_ratio": 0.53
+    "avg_ratio": 0.52
    },
    "midweek": {
-    "mult": 0.96,
+    "mult": 0.95,
     "posts": 3,
-    "avg_ratio": 0.92
+    "avg_ratio": 0.91
    },
    "cosy": {
-    "mult": 1.42,
+    "mult": 1.4,
     "posts": 5,
-    "avg_ratio": 1.67
+    "avg_ratio": 1.64
    },
    "monday": {
     "mult": 0.93,
     "posts": 2,
-    "avg_ratio": 0.84
+    "avg_ratio": 0.82
    },
    "tonight": {
-    "mult": 0.8,
+    "mult": 0.79,
     "posts": 4,
-    "avg_ratio": 0.64
+    "avg_ratio": 0.63
    }
   },
   "lead": {
    "loaded-bbq-beef-nachos": {
-    "mult": 1.28,
+    "mult": 1.26,
     "posts": 2,
-    "avg_ratio": 1.69
+    "avg_ratio": 1.66
    },
    "sticky-garlic-beef-loaded-fries": {
-    "mult": 1.8,
+    "mult": 1.77,
     "posts": 6,
-    "avg_ratio": 2.2
+    "avg_ratio": 2.16
    },
    "crispy-bean-quesadillas": {
-    "mult": 1.32,
+    "mult": 1.31,
     "posts": 1,
-    "avg_ratio": 2.27
+    "avg_ratio": 2.23
    },
    "cheesy-bbq-pulled-chicken-nachos": {
-    "mult": 1.19,
+    "mult": 1.18,
     "posts": 2,
-    "avg_ratio": 1.48
+    "avg_ratio": 1.46
    },
    "bbq-sausage-loaded-potatoes": {
     "mult": 2.0,
     "posts": 5,
-    "avg_ratio": 3.22
+    "avg_ratio": 3.17
    },
    "garlic-sausage-rice-bowls": {
     "mult": 0.9,
     "posts": 1,
-    "avg_ratio": 0.62
+    "avg_ratio": 0.61
    },
    "creamy-garlic-chicken-gnocchi": {
-    "mult": 1.17,
+    "mult": 1.16,
     "posts": 1,
-    "avg_ratio": 1.67
+    "avg_ratio": 1.64
    },
    "hot-honey-chicken-flatbread-pizzas": {
-    "mult": 0.99,
+    "mult": 0.98,
     "posts": 5,
-    "avg_ratio": 0.99
+    "avg_ratio": 0.97
    },
    "sticky-korean-beef-rice-bowls": {
-    "mult": 1.22,
+    "mult": 1.2,
     "posts": 3,
-    "avg_ratio": 1.43
+    "avg_ratio": 1.41
    },
    "cheesy-buffalo-chicken-potato-skins": {
-    "mult": 1.57,
+    "mult": 1.55,
     "posts": 3,
-    "avg_ratio": 2.15
+    "avg_ratio": 2.11
    },
    "creamy-cajun-chicken-flatbreads": {
-    "mult": 0.83,
+    "mult": 0.82,
     "posts": 2,
-    "avg_ratio": 0.57
+    "avg_ratio": 0.56
    },
    "cheesy-cajun-chicken-wraps": {
-    "mult": 1.35,
+    "mult": 1.33,
     "posts": 2,
-    "avg_ratio": 1.87
+    "avg_ratio": 1.83
    },
    "garlic-butter-flatbreads": {
     "mult": 1.0,
     "posts": 1,
-    "avg_ratio": 1.02
+    "avg_ratio": 1.0
    },
    "sticky-korean-bbq-chicken-loaded-fries": {
-    "mult": 0.96,
+    "mult": 0.95,
     "posts": 4,
-    "avg_ratio": 0.93
+    "avg_ratio": 0.91
    },
    "cheesy-beef-taco-pasta": {
-    "mult": 1.73,
+    "mult": 1.71,
     "posts": 2,
-    "avg_ratio": 2.84
+    "avg_ratio": 2.79
    },
    "buffalo-chicken-quesadillas": {
-    "mult": 1.04,
+    "mult": 1.03,
     "posts": 3,
-    "avg_ratio": 1.09
+    "avg_ratio": 1.07
    },
    "sticky-chicken-loaded-fries": {
-    "mult": 1.89,
+    "mult": 1.86,
     "posts": 5,
-    "avg_ratio": 2.42
+    "avg_ratio": 2.38
    },
    "loaded-taco-jacket-potato": {
-    "mult": 1.18,
+    "mult": 1.17,
     "posts": 3,
-    "avg_ratio": 1.35
+    "avg_ratio": 1.33
    },
    "creamy-tomato-pasta": {
     "mult": 0.81,
@@ -307,7 +307,7 @@
    "garlic-parmesan-chicken-flatbreads": {
     "mult": 0.8,
     "posts": 2,
-    "avg_ratio": 0.5
+    "avg_ratio": 0.49
    },
    "cheesy-tomato-pasta": {
     "mult": 0.86,
@@ -315,64 +315,69 @@
     "avg_ratio": 0.43
    },
    "cheesy-bbq-loaded-potatoes": {
-    "mult": 1.17,
+    "mult": 1.16,
     "posts": 4,
-    "avg_ratio": 1.3
+    "avg_ratio": 1.28
    },
    "creamy-peri-peri-chicken-pasta": {
     "mult": 0.86,
     "posts": 1,
-    "avg_ratio": 0.43
+    "avg_ratio": 0.42
    },
    "sweet-chilli-chicken-noodles": {
-    "mult": 1.06,
+    "mult": 1.05,
     "posts": 1,
-    "avg_ratio": 1.23
+    "avg_ratio": 1.21
    },
    "cheesy-taco-quesadillas": {
-    "mult": 0.97,
+    "mult": 0.96,
     "posts": 1,
-    "avg_ratio": 0.86
+    "avg_ratio": 0.85
    },
    "cheesy-taco-rice-skillet": {
-    "mult": 0.94,
+    "mult": 0.93,
     "posts": 1,
-    "avg_ratio": 0.74
+    "avg_ratio": 0.73
    },
    "sweet-chilli-chicken-rice-bowl": {
-    "mult": 1.63,
+    "mult": 1.62,
     "posts": 2,
-    "avg_ratio": 2.58
+    "avg_ratio": 2.54
    },
    "cheesy-beef-pepper-stuffed-flatbreads": {
     "mult": 0.93,
     "posts": 1,
-    "avg_ratio": 0.74
+    "avg_ratio": 0.73
    },
    "crispy-sweet-chilli-halloumi-burgers": {
-    "mult": 1.01,
+    "mult": 1.0,
     "posts": 1,
-    "avg_ratio": 1.02
+    "avg_ratio": 1.01
    },
    "cheesy-beef-bean-loaded-potatoes": {
     "mult": 0.9,
     "posts": 1,
-    "avg_ratio": 0.61
+    "avg_ratio": 0.6
    },
    "sweet-chilli-beef-noodles": {
     "mult": 0.89,
     "posts": 1,
-    "avg_ratio": 0.57
+    "avg_ratio": 0.56
    },
    "new-rustic-beef-stroganoff-62447": {
-    "mult": 1.28,
+    "mult": 1.27,
     "posts": 1,
-    "avg_ratio": 2.11
+    "avg_ratio": 2.07
    },
    "new-moroccan-chicken-traybake-86f55": {
-    "mult": 1.31,
+    "mult": 1.3,
     "posts": 1,
-    "avg_ratio": 2.25
+    "avg_ratio": 2.21
+   },
+   "new-balsamic-pork-creamy-polenta-2c990": {
+    "mult": 1.11,
+    "posts": 1,
+    "avg_ratio": 1.45
    }
   }
  },
