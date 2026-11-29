@@ -8310,6 +8310,98 @@
    "publish_id": "p_inbox_url~v2.7713069925115480086",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-11-28T04:13:37+00:00"
+  },
+  {
+   "date": "2026-11-29",
+   "hook": "A full week of Aldi dinners for £27 🔥💸",
+   "subline": "Five spicy dinners, big flavour 😋",
+   "title": "A full week of Aldi dinners for £27 🔥💸",
+   "caption": "💾 SAVE this for the week you're skint but craving spice 😭🔥\n\n1. Spicy Harissa Lamb Couscous\n2. Chilli Lime Prawn Tostadas\n3. Chipotle Turkey Hash\n4. Spiced Mackerel Jollof Rice\n5. Fiery Chorizo Chickpea Stew\n\nWhich one are you cooking first? 🔥\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #spicyfood #fakeaway",
+   "files": [
+    "card:new-spicy-harissa-lamb-couscous-465ad-1",
+    "card:new-chilli-lime-prawn-tostadas-51417-1",
+    "card:new-chipotle-turkey-hash-42aaa-1",
+    "card:new-spiced-mackerel-jollof-rice-ebc1d-1",
+    "card:new-fiery-chorizo-chickpea-stew-61fb4-1"
+   ],
+   "groups": [
+    "new-spicy-harissa-lamb-couscous-465ad",
+    "new-chilli-lime-prawn-tostadas-51417",
+    "new-chipotle-turkey-hash-42aaa",
+    "new-spiced-mackerel-jollof-rice-ebc1d",
+    "new-fiery-chorizo-chickpea-stew-61fb4"
+   ],
+   "dishes": [
+    "Spicy Harissa Lamb Couscous",
+    "Chilli Lime Prawn Tostadas",
+    "Chipotle Turkey Hash",
+    "Spiced Mackerel Jollof Rice",
+    "Fiery Chorizo Chickpea Stew"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, straight-on view from across the car park, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    376,
+    672
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "theme": {
+    "collection": "spicy",
+    "angle": "full-week",
+    "label": "dinners with a kick (spicy)",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which one are you cooking first? 🔥",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "A full week of Aldi dinners for £27 🔥💸",
+     "subline": "Five spicy dinners, big flavour 😋",
+     "score": 9.0
+    },
+    {
+     "hook": "A full week of Aldi dinners for £30 😍🔥",
+     "subline": "Better than a takeaway 😏",
+     "score": 7.0
+    },
+    {
+     "hook": "A full week of Aldi dinners for £29 😩🔥",
+     "subline": "Spicy dinners to save you cash 💸",
+     "score": 6.0
+    },
+    {
+     "hook": "Full week of Aldi dinners for £32 😋🛒",
+     "subline": "Weekend sorted with a kick 😍",
+     "score": 5.0
+    },
+    {
+     "hook": "A full week of Aldi dinners for £35 🤤🔥",
+     "subline": "Five meals, one tiny shop 💷",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-11-29T13:27:56+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-29-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-29-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-29-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-29-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-29-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-29-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-29-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-29-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7713584537900992534",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-11-29T13:29:21+00:00"
   }
  ]
 }
