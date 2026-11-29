@@ -29,12 +29,19 @@ def test_clash_spots_copies():
     assert fresh.clash("Lemon Pepper Chicken Couscous", ["Sticky Korean Chicken Loaded Fries"]) is None
 
 
-def test_posted_dishes_covers_every_account_and_the_library():
-    a = History([{"date": "2026-11-20", "status": SENT, "dishes": ["Old One"], "sent_at": "2026-11-20T08:00"}])
+def test_posted_dishes_are_every_accounts_recent_ones():
+    a = History([{"date": "2026-11-20", "status": SENT, "dishes": ["Old One"], "sent_at": "2026-11-20T08:00"},
+                 {"date": "2026-10-01", "status": SENT, "dishes": ["Months Ago"], "sent_at": "2026-10-01T08:00"}])
     b = History([{"date": "2026-11-21", "status": SENT, "dishes": ["Newer One"], "sent_at": "2026-11-21T08:00"}])
-    got = fresh.posted_dishes([a, b])
-    assert got[:2] == ["Newer One", "Old One"]
-    assert set(e["title"] for e in library.load().values()) <= set(got)
+    got = fresh.posted_dishes([a, b], today=date(2026, 11, 29))
+    assert got == ["Newer One", "Old One"]          # favourites from over 35 days ago can come back
+
+
+def test_prompt_asks_for_familiar_dishes(cfg):
+    stub = Stub([[dish(t) for t in ("Chicken Fajita Rice Bowl", "Cheesy Beef Pasta Bake", "Sausage Casserole",
+                                    "Katsu Chicken Curry", "Loaded BBQ Fries")]])
+    fresh.invent(stub, cfg, "5 Aldi dinners", stores.by_id(cfg, "aldi"), [], log=lambda *_: None)
+    assert "crowd-pleasers" in stub.prompts[0] and "never cut" in stub.prompts[0]
 
 
 def test_invent_rounds_numbers(cfg):

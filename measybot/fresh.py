@@ -9,6 +9,7 @@ history, so later posts avoid them. If anything fails, the post falls back to th
 from __future__ import annotations
 
 import hashlib
+from datetime import date, timedelta
 import random
 import re
 from concurrent.futures import ThreadPoolExecutor
@@ -25,13 +26,18 @@ shopping at {store}. You know what Americans actually crave and what {store} sel
 (ground beef, cilantro, scallions, skillet, broil, oven in °F). Answer with a JSON object only."""
 
 RULES = """Invent {n} different dinners for this post: {theme}.
-- Dishes people really cook and crave on a budget, that look amazing in a photo. Every one must fit the
-  theme.
-- Every dish must be NEW: not the same as, or a close variant of, any dish on the "already posted" list
-  (a different protein or base on the same idea still counts as a copy).
+- Familiar crowd-pleasers: the dinners people already crave and cook every week (pasta bakes,
+  fakeaways, curries, chilli, wraps, burgers, stir-fries, traybakes, loaded fries, rice bowls, pies),
+  made with everyday {store} ingredients (chicken, mince, sausages, bacon, ham, salmon, pasta, rice,
+  potatoes, cheese, tinned tomatoes, wraps). Someone scrolling should instantly know each dish and want
+  it. No niche or pricey ingredients (mussels, cod, mackerel, jackfruit, pork belly, polenta, za'atar,
+  miso, tofu) unless the theme asks for them. Every dish must fit the theme and look amazing in a photo.
+- Not the same dish as one on the "posted recently" list (a familiar dish with a different twist is
+  fine, a renamed copy isn't).
 - Make the {n} varied: different proteins and bases where the theme allows, and no two titles starting
   with the same word.
-- "title": at most 34 characters, no emoji. "subtitle": at most 40 characters, mouth-watering, no emoji,
+- "title": the dish's full everyday name, the way people say it ("Chicken Fajita Rice Bowl"), never cut
+  short ("Stir" for "Stir-Fry"); at most 34 characters, no emoji. "subtitle": at most 40 characters, mouth-watering, no emoji,
   prices or numbers.
 - "serves": 2-4. "prep_mins" + "cook_mins": the whole dish ready in 15-45 minutes. "calories": per
   serving, worked out from the ingredients (don't default to a round number).
@@ -61,13 +67,18 @@ def clash(title: str, others: list[str]) -> str | None:
     return None
 
 
-def posted_dishes(hists) -> list[str]:
-    """Every dish posted on any account, newest first, plus the library's dishes."""
+RECENT_DAYS = 35
+
+
+def posted_dishes(hists, days: int = RECENT_DAYS, today: date | None = None) -> list[str]:
+    """Every dish posted on any account in the last `days`, newest first. Older dishes may come back:
+    each post has its own new photos, so a favourite dish again isn't "unoriginal" (banning every dish
+    ever posted had pushed the dishes towards odd ones nobody searches for, like "Miso Cod Tray")."""
+    cutoff = ((today or date.today()) - timedelta(days=days)).isoformat()
     seen, out = set(), []
-    posts = sorted((p for h in hists for p in h.accepted()), key=lambda p: p.get("sent_at") or p["date"],
-                   reverse=True)
+    posts = sorted((p for h in hists for p in h.accepted() if p["date"] >= cutoff),
+                   key=lambda p: p.get("sent_at") or p["date"], reverse=True)
     titles = [d for p in posts for d in p.get("dishes") or []]
-    titles += [e["title"] for e in library.load().values()]
     for t in titles:
         if t.lower() not in seen:
             seen.add(t.lower())
@@ -95,7 +106,7 @@ def invent(client: OpenAI, cfg: dict, theme: str, store, avoid: list[str], n: in
     for attempt in range(3):
         need = n - len(got)
         listing = "\n".join(f"- {t}" for t in (avoid[:250] + [g["title"] for g in got]))
-        user = (hits + f"Already posted (don't repeat or closely copy):\n{listing}\n\n"
+        user = (hits + f"Posted recently (don't repeat these dishes):\n{listing}\n\n"
                 + rules.replace(f"Invent {n} ", f"Invent {need} ") + feedback)
         data = client.chat_json(cfg["openai"]["text_model"], system, user)
         rejected = []
