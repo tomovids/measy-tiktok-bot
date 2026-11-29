@@ -216,3 +216,23 @@ def test_drafts_go_out_early_enough_to_be_waiting(cfg, monkeypatch, restore_acco
     assert [e["post"] for e in m.build_due(args, acfg, acct, hists)] == ["2026-10-14-2"]
     m, made = _fake_build(monkeypatch, "2026-10-14T13:05:00+01:00")
     assert [e["post"] for e in m.build_due(args, acfg, acct, hists)] == ["2026-10-14-3"]
+
+
+def test_every_account_sends_tomorrows_drafts_the_evening_before(cfg, monkeypatch, restore_account):
+    """GitHub can skip the schedule for 9+ hours, so every draft is in the inbox by the night before."""
+    import argparse
+    args = argparse.Namespace(date=None, force=False, again=False, slot=None)
+    for acct in config.accounts(cfg):
+        m, made = _fake_build(monkeypatch, "2026-11-29T22:40:00+00:00")    # 22:40 UK
+        acfg = m.switch(acct, cfg)
+        hists = {a.id: History() for a in config.accounts(cfg)}
+        for _ in acfg["schedule"]["post_times"]:
+            hists[acct.id].add({"date": "2026-11-29", "status": SENT})
+        n = len(acfg["schedule"]["post_times"])
+        out = m.build_due(args, acfg, acct, hists)
+        assert [e["post"] for e in out] == [f"2026-11-30-{i + 1}" for i in range(n)], acct.id
+        m, made = _fake_build(monkeypatch, "2026-11-29T22:20:00+00:00")    # not before 22:30
+        hists = {a.id: History() for a in config.accounts(cfg)}
+        for _ in acfg["schedule"]["post_times"]:
+            hists[acct.id].add({"date": "2026-11-29", "status": SENT})
+        assert m.build_due(args, acfg, acct, hists) == [], acct.id

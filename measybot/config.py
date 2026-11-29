@@ -74,6 +74,8 @@ def account_cfg(cfg: dict, acct: Account) -> dict:
     o = acct.overrides
     if "post_times" in o:
         out["schedule"]["post_times"] = o["post_times"]
+    if "send_early_hours" in o:
+        out["schedule"]["send_early_hours"] = o["send_early_hours"]
     if "store_plan" in o:
         out.setdefault("store_rotation", {})["plan"] = o["store_plan"]
     if "stores" in o:

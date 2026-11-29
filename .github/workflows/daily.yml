@@ -6,15 +6,13 @@ on:
     # own time zone) and not yet sent, so a run GitHub skips or delays is made up by the next one.
     # Runs with nothing due finish in under a minute.
     - cron: "17 * * * *"
-    # plus just after each draft's send window opens (config.toml send_early_hours: 22:30 the evening
-    # before Measy's 06:30 draft, 04:00 for Ethan's 12:00, 08:00 / 13:00 for the 16:00 drafts, UK
-    # time), in summer and winter time
+    # plus just after the send window opens (config.toml send_early_hours: every account's drafts for
+    # the next day go out from 22:30 UK the evening before), in summer and winter time, and once more
+    # in the small hours in case GitHub skipped those
     - cron: "35 21 * * *"
     - cron: "35 22 * * *"
-    - cron: "5 8 * * *"
-    - cron: "5 9 * * *"
-    - cron: "5 12 * * *"
-    - cron: "5 13 * * *"
+    - cron: "40 1 * * *"
+    - cron: "40 3 * * *"
   workflow_dispatch:
     inputs:
       # Manual or outside-timer runs only send what's due (config.toml send_early_hours) unless force is ticked.
