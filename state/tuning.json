@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 72,
+ "scored_posts": 73,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -66,9 +66,9 @@
     "avg_ratio": 1.8
    },
    "veggie": {
-    "mult": 1.0,
-    "posts": 1,
-    "avg_ratio": 1.0
+    "mult": 0.87,
+    "posts": 2,
+    "avg_ratio": 0.67
    },
    "asian": {
     "mult": 0.98,
@@ -193,9 +193,9 @@
     "avg_ratio": 0.91
    },
    "cosy": {
-    "mult": 1.4,
-    "posts": 5,
-    "avg_ratio": 1.64
+    "mult": 1.28,
+    "posts": 6,
+    "avg_ratio": 1.42
    },
    "monday": {
     "mult": 0.93,
@@ -378,6 +378,11 @@
     "mult": 1.11,
     "posts": 1,
     "avg_ratio": 1.45
+   },
+   "new-cajun-lentil-pepper-skillet-b4bc3": {
+    "mult": 0.84,
+    "posts": 1,
+    "avg_ratio": 0.34
    }
   }
  },
