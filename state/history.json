@@ -13218,6 +13218,175 @@
    "publish_id": "p_inbox_url~v2.7713584374293399574",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-11-29T13:28:55+00:00"
+  },
+  {
+   "date": "2026-11-30",
+   "hook": "5 Aldi spicy dinners that save you a takeaway 😳💸",
+   "subline": "Cheaper than a takeaway 👀",
+   "title": "5 Aldi spicy dinners that save you a takeaway 😳💸",
+   "caption": "💾 SAVE this for the week you're craving spicy dinners 😋🔥\n\n1. Sriracha Honey Chicken Burgers\n2. Firecracker BBQ Sausage Traybake\n3. Spicy Maple Bacon Mac 'n' Cheese\n4. Smoky Halloumi Fajita Wraps\n5. Red-Hot Prawn & Tomato Penne\n\nWhich one are you trying first? Rate them out of 10 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #spicyfood #fakeaway",
+   "files": [
+    "card:new-sriracha-honey-chicken-burgers-2b744-1",
+    "card:new-firecracker-bbq-sausage-traybake-6a2df-1",
+    "card:new-spicy-maple-bacon-n-mac-cheese-9e441-1",
+    "card:new-smoky-halloumi-fajita-wraps-76af4-1",
+    "card:new-red-hot-prawn-tomato-penne-0e540-1"
+   ],
+   "groups": [
+    "new-sriracha-honey-chicken-burgers-2b744",
+    "new-firecracker-bbq-sausage-traybake-6a2df",
+    "new-spicy-maple-bacon-n-mac-cheese-9e441",
+    "new-smoky-halloumi-fajita-wraps-76af4",
+    "new-red-hot-prawn-tomato-penne-0e540"
+   ],
+   "dishes": [
+    "Sriracha Honey Chicken Burgers",
+    "Firecracker BBQ Sausage Traybake",
+    "Spicy Maple Bacon Mac 'n' Cheese",
+    "Smoky Halloumi Fajita Wraps",
+    "Red-Hot Prawn & Tomato Penne"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle from the car park looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    256,
+    608
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "theme": {
+    "collection": "spicy",
+    "angle": "weekly-shop",
+    "label": "dinners with a kick (spicy)",
+    "angle_text": "plan your weekly {store} shop around these"
+   },
+   "question": "Which one are you trying first? Rate them out of 10 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi spicy dinners for when you're TOO tired to cook 😩🔥",
+     "subline": "No faff, max flavour 😩",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi spicy dinners that save you a takeaway 😳💸",
+     "subline": "Cheaper than a takeaway 👀",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Aldi dinners with a kick — send this to your mate 😂🔥",
+     "subline": "Plan your Aldi shop around these 🛒",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi fiery dinners that feel like a takeaway 🤤🔥",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi spicy dinners to kick off your week 😋🔥",
+     "subline": "Perfect for a Monday dinner 😋",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-11-30T01:27:20+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7713771876098770966",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-11-30T01:38:34+00:00"
+  },
+  {
+   "date": "2026-11-30",
+   "hook": "5 Aldi Asian dinners to start Monday when you're skint 😭",
+   "subline": "Big flavour, tiny damage 👀",
+   "title": "5 Aldi Asian dinners to start Monday when you're skint 😭",
+   "caption": "💾 SAVE this for Monday when you can't be bothered but still want proper flavour 😭🍜\n\n1. Hoisin Chicken Noodle Stir-Fry\n2. Teriyaki Bacon Ramen Bowls\n3. Sweet Chilli Pork Meatball Noodles\n4. Crispy Teriyaki Chicken Wraps\n5. Glazed Hoisin Beef Jackets\n\nWhich one are you trying first this week? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #noodles #fakeaway",
+   "files": [
+    "card:new-hoisin-chicken-noodle-stir-fry-f7081-1",
+    "card:new-teriyaki-bacon-ramen-bowls-d7868-1",
+    "card:new-sweet-chilli-pork-meatball-noodles-2f789-1",
+    "card:new-crispy-teriyaki-chicken-wraps-3b1db-1",
+    "card:new-glazed-hoisin-beef-jackets-8c2b0-1"
+   ],
+   "groups": [
+    "new-hoisin-chicken-noodle-stir-fry-f7081",
+    "new-teriyaki-bacon-ramen-bowls-d7868",
+    "new-sweet-chilli-pork-meatball-noodles-2f789",
+    "new-crispy-teriyaki-chicken-wraps-3b1db",
+    "new-glazed-hoisin-beef-jackets-8c2b0"
+   ],
+   "dishes": [
+    "Hoisin Chicken Noodle Stir-Fry",
+    "Teriyaki Bacon Ramen Bowls",
+    "Sweet Chilli Pork Meatball Noodles",
+    "Crispy Teriyaki Chicken Wraps",
+    "Glazed Hoisin Beef Jackets"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, straight-on view from across the car park, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    864,
+    1104
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "theme": {
+    "collection": "asian",
+    "angle": "monday",
+    "label": "Asian-style dinners (noodles, hoisin, teriyaki, sweet chilli)",
+    "angle_text": "Monday: start the week without blowing the budget"
+   },
+   "question": "Which one are you trying first this week? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Asian dinners that feel restaurant-level 😳😋",
+     "subline": "Fancy flavours, proper bargain 💸",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Asian dinners to start Monday when you're skint 😭",
+     "subline": "Big flavour, tiny damage 👀",
+     "score": 9.0
+    }
+   ],
+   "built_at": "2026-11-30T01:30:23+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-11-30-2/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7713771714659960854",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-11-30T01:38:46+00:00"
   }
  ]
 }

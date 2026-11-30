@@ -8402,6 +8402,93 @@
    "publish_id": "p_inbox_url~v2.7713584537900992534",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-11-29T13:29:21+00:00"
+  },
+  {
+   "date": "2026-11-30",
+   "hook": "5 Aldi Cheesy Dinners to Plan Into Your Week 🛒",
+   "subline": "Build your Aldi shop around these 🧀",
+   "title": "5 Aldi Cheesy Dinners to Plan Into Your Week 🛒",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. BBQ Chicken Jacket Potatoes\n2. Ham & Pea Rigatoni Bake\n3. Crispy Bacon & Mozzarella Flatbake\n4. Three-Cheese Mushroom Gnocchi Bake\n5. Cheesy Chicken & Sweetcorn Pasta Bake\n\nWhich one are you making first? Tell us your fave 🧀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheesy #comfortfood",
+   "files": [
+    "card:new-bbq-chicken-jacket-potatoes-3bce6-1",
+    "card:new-ham-pea-rigatoni-bake-31293-1",
+    "card:new-crispy-bacon-mozzarella-flatbake-d279d-1",
+    "card:new-three-cheese-mushroom-gnocchi-bake-b08d1-1",
+    "card:new-cheesy-chicken-sweetcorn-pasta-bake-38891-1"
+   ],
+   "groups": [
+    "new-bbq-chicken-jacket-potatoes-3bce6",
+    "new-ham-pea-rigatoni-bake-31293",
+    "new-crispy-bacon-mozzarella-flatbake-d279d",
+    "new-three-cheese-mushroom-gnocchi-bake-b08d1",
+    "new-cheesy-chicken-sweetcorn-pasta-bake-38891"
+   ],
+   "dishes": [
+    "BBQ Chicken Jacket Potatoes",
+    "Ham & Pea Rigatoni Bake",
+    "Crispy Bacon & Mozzarella Flatbake",
+    "Three-Cheese Mushroom Gnocchi Bake",
+    "Cheesy Chicken & Sweetcorn Pasta Bake"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    200,
+    640
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "theme": {
+    "collection": "cheesy",
+    "angle": "weekly-shop",
+    "label": "cheesy dinners",
+    "angle_text": "plan your weekly {store} shop around these"
+   },
+   "question": "Which one are you making first? Tell us your fave 🧀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.4,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Cheesy Dinners to Stop 'What's for tea?' 🧀",
+     "subline": "Big melty dinners, tiny faff 😋",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners Your Housemates Will Fight Over 😂",
+     "subline": "Send this to the flat chat 😂",
+     "score": 6.7
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners That Beat Ordering In 🤤",
+     "subline": "Takeaway vibes without the delivery 🤤",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners to Plan Into Your Week 🛒",
+     "subline": "Build your Aldi shop around these 🧀",
+     "score": 8.4
+    }
+   ],
+   "built_at": "2026-11-30T01:37:52+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-30-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-30-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-30-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-30-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-30-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-30-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-30-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-11-30-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7713771701259225110",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-11-30T01:39:10+00:00"
   }
  ]
 }
