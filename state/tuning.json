@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 74,
+ "scored_posts": 75,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -76,8 +76,8 @@
     "avg_ratio": 0.95
    },
    "handheld": {
-    "mult": 0.76,
-    "posts": 3,
+    "mult": 0.72,
+    "posts": 4,
     "avg_ratio": 0.51
    },
    "fakeaway": {
@@ -168,9 +168,9 @@
     "avg_ratio": 0.71
    },
    "plan-today": {
-    "mult": 1.08,
-    "posts": 1,
-    "avg_ratio": 1.34
+    "mult": 0.97,
+    "posts": 2,
+    "avg_ratio": 0.92
    },
    "send": {
     "mult": 1.32,
@@ -385,9 +385,14 @@
     "avg_ratio": 0.34
    },
    "sticky-hoisin-beef-flatbreads": {
-    "mult": 0.9,
+    "mult": 0.89,
     "posts": 1,
     "avg_ratio": 0.58
+   },
+   "new-zaatar-roast-veg-flatbreads-f7dc4": {
+    "mult": 0.88,
+    "posts": 1,
+    "avg_ratio": 0.51
    }
   }
  },
