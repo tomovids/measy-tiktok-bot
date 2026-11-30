@@ -195,7 +195,7 @@ def test_early_run_sends_yesterdays_missing_drafts(cfg, monkeypatch, restore_acc
     hists["measy"].add({"date": "2026-10-12", "status": SENT})          # only 1 of 3 went out yesterday
     args = argparse.Namespace(date=None, force=False, again=False, slot=None)
     out = m.build_due(args, acfg, acct, hists)
-    # yesterday's two missing drafts, and today's 06:30 one (it's sent from 22:30 the evening before)
+    # yesterday's two missing drafts, and today's 06:30 one (it's sent the evening before)
     assert [e["post"] for e in out] == ["2026-10-12-2", "2026-10-12-3", "2026-10-13-1"]
 
 
@@ -223,7 +223,7 @@ def test_every_account_sends_tomorrows_drafts_the_evening_before(cfg, monkeypatc
     import argparse
     args = argparse.Namespace(date=None, force=False, again=False, slot=None)
     for acct in config.accounts(cfg):
-        m, made = _fake_build(monkeypatch, "2026-11-29T22:40:00+00:00")    # 22:40 UK
+        m, made = _fake_build(monkeypatch, "2026-11-29T18:10:00+00:00")    # 18:10 UK
         acfg = m.switch(acct, cfg)
         hists = {a.id: History() for a in config.accounts(cfg)}
         for _ in acfg["schedule"]["post_times"]:
@@ -231,7 +231,7 @@ def test_every_account_sends_tomorrows_drafts_the_evening_before(cfg, monkeypatc
         n = len(acfg["schedule"]["post_times"])
         out = m.build_due(args, acfg, acct, hists)
         assert [e["post"] for e in out] == [f"2026-11-30-{i + 1}" for i in range(n)], acct.id
-        m, made = _fake_build(monkeypatch, "2026-11-29T22:20:00+00:00")    # not before 22:30
+        m, made = _fake_build(monkeypatch, "2026-11-29T17:50:00+00:00")    # not before 18:00
         hists = {a.id: History() for a in config.accounts(cfg)}
         for _ in acfg["schedule"]["post_times"]:
             hists[acct.id].add({"date": "2026-11-29", "status": SENT})

@@ -7,10 +7,12 @@ on:
     # Runs with nothing due finish in under a minute.
     - cron: "17 * * * *"
     # plus just after the send window opens (config.toml send_early_hours: every account's drafts for
-    # the next day go out from 22:30 UK the evening before), in summer and winter time, and once more
-    # in the small hours in case GitHub skipped those
-    - cron: "35 21 * * *"
-    - cron: "35 22 * * *"
+    # the next day go out from 18:00 UK the evening before), in summer and winter time, and a few more
+    # through the evening and night at odd minutes in case GitHub skips those (it often does)
+    - cron: "35 17 * * *"
+    - cron: "35 18 * * *"
+    - cron: "52 19 * * *"
+    - cron: "44 21 * * *"
     - cron: "40 1 * * *"
     - cron: "40 3 * * *"
   workflow_dispatch:

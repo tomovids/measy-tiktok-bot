@@ -6,11 +6,12 @@
 post_times = ["06:30", "16:00"]
 # The drafts are posted by hand at those times, so each is sent this many hours BEFORE its time to be
 # waiting in the inbox. GitHub runs the bot late and sometimes skips it for 9+ hours (29 Nov: no runs
-# from 03:42 to 13:17 UTC, so Ethan's 12:00 draft arrived at 13:29), so every draft goes out from
-# 22:30 UK the evening before: the 06:30 one 8 hours ahead, the 16:00 one 17.5. That leaves the whole
-# night of hourly runs to get it there. One number per draft; accounts with fewer drafts use the
+# from 03:42 to 13:17 UTC, so Ethan's 12:00 draft arrived at 13:29; on 29-30 Nov none from 21:42 to
+# 01:24 UTC), so every draft goes out from 18:00 UK the evening before, once all of that day's posts
+# are up: the 06:30 one 12.5 hours ahead, the 16:00 one 22. That leaves the whole evening and night of
+# hourly runs to get it there. One number per draft; accounts with fewer drafts use the
 # first ones (the last number covers any extra).
-send_early_hours = [8, 17.5]
+send_early_hours = [12.5, 22]
 timezone = "Europe/London"
 
 [store_rotation]
@@ -239,7 +240,7 @@ region = "us"
 timezone = "Europe/London"
 post_times = ["16:00"]
 store_plan = ["rotate"]
-send_early_hours = [17.5]          # from 22:30 UK the evening before
+send_early_hours = [22]            # from 18:00 UK the evening before
 stores = ["walmart", "aldius", "traderjoes"]
 
 [[accounts]]
@@ -249,7 +250,7 @@ handle = "@ethaniscookingdaily"
 # One a day at 12:00, Aldi like Measy (Aldi drives the traffic).
 post_times = ["12:00"]
 store_plan = ["aldi"]
-send_early_hours = [13.5]          # from 22:30 UK the evening before
+send_early_hours = [18]            # from 18:00 UK the evening before
 stores = ["tesco", "sainsburys", "asda", "aldi", "lidl"]
 
 # ---- US audience (accounts with region = "us") --------------------------------------------------
