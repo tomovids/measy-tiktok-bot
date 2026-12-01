@@ -8638,6 +8638,103 @@
    "publish_id": "p_inbox_url~v2.7714173131824351254",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-01T03:35:36+00:00"
+  },
+  {
+   "date": "2026-12-02",
+   "hook": "5 Aldi Dinners to Beat Takeout on a Cold Night 😏🍝",
+   "subline": "Creamy comfort, no delivery drama 🍝",
+   "title": "5 Aldi Dinners to Beat Takeout on a Cold Night 😏🍝",
+   "caption": "💾 SAVE this for chilly weeknights when you want creamy comfort without ordering takeout 😋🧀\n\n1. Beef & Spinach Cream Penne\n2. Lemony Chicken Traybake\n3. Rustic Sausage Penne Bake\n4. Creamy Dill Salmon Pasta\n5. Cheesy Chicken & Corn Skillet\n\nWhich one would you make first this week? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #creamypasta #comfortfood",
+   "files": [
+    "card:new-beef-spinach-cream-penne-2dcc5-1",
+    "card:new-lemony-chicken-traybake-0ca54-1",
+    "card:new-rustic-sausage-penne-bake-c5727-1",
+    "card:new-creamy-dill-salmon-pasta-0308d-1",
+    "card:new-cheesy-chicken-corn-skillet-7a33b-1"
+   ],
+   "groups": [
+    "new-beef-spinach-cream-penne-2dcc5",
+    "new-lemony-chicken-traybake-0ca54",
+    "new-rustic-sausage-penne-bake-c5727",
+    "new-creamy-dill-salmon-pasta-0308d",
+    "new-cheesy-chicken-corn-skillet-7a33b"
+   ],
+   "dishes": [
+    "Beef & Spinach Cream Penne",
+    "Lemony Chicken Traybake",
+    "Rustic Sausage Penne Bake",
+    "Creamy Dill Salmon Pasta",
+    "Cheesy Chicken & Corn Skillet"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    668,
+    932
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldius",
+   "theme": {
+    "collection": "creamy",
+    "angle": "cosy",
+    "label": "creamy dinners",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which one would you make first this week? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Creamy Dinners That Make Cold Nights Cozy 🧀😋",
+     "subline": "Big comfort without the fuss 🧀",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Dinners to Beat Takeout on a Cold Night 😏🍝",
+     "subline": "Creamy comfort, no delivery drama 🍝",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Aldi Cozy Dinners for When You're Exhausted 😴🧀",
+     "subline": "Ready to show up when you're wiped out 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Creamy Meals I'd Make This Weekend 😏🛒",
+     "subline": "Save it for your weekend grocery run 🛒",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Aldi Dinners When Payday Feels Weeks Away 💸🧀",
+     "subline": "Stretch your groceries with cozy meals 💸",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Creamy Dinners That Taste Like a Treat 😍🍝",
+     "subline": "Comfort food that feels a bit fancy 😋",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-01T18:17:46+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-02-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-02-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-02-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-02-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-02-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-02-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-02-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-02-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7714402916018292758",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-01T18:24:49+00:00"
   }
  ]
 }

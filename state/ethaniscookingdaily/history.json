@@ -8581,6 +8581,98 @@
    "publish_id": "p_inbox_url~v2.7714173131824367638",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-01T03:35:49+00:00"
+  },
+  {
+   "date": "2026-12-02",
+   "hook": "5 Aldi Italian Dinners for When You Have NO Idea 😩🍝",
+   "subline": "Pasta, gnocchi & orzo — emergency wins 🍝",
+   "title": "5 Aldi Italian Dinners for When You Have NO Idea 😩🍝",
+   "caption": "💾 SAVE this for when you have NO idea what's for tea this week 😩🍝\n\n1. Beef & Mozzarella Penne Bake\n2. Citrus Chicken Orzo with Courgette\n3. Smoky Bacon & Ricotta Rigatoni\n4. Pesto Salmon Gnocchi Bake\n5. Sausage, Pepper & Orzo Bake\n\nWhich of these are you cooking first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:new-beef-mozzarella-penne-bake-db797-1",
+    "card:new-citrus-chicken-orzo-courgette-c3c42-1",
+    "card:new-smoky-bacon-ricotta-rigatoni-9d19c-1",
+    "card:new-pesto-salmon-gnocchi-bake-db0f7-1",
+    "card:new-sausage-pepper-orzo-bake-a4c52-1"
+   ],
+   "groups": [
+    "new-beef-mozzarella-penne-bake-db797",
+    "new-citrus-chicken-orzo-courgette-c3c42",
+    "new-smoky-bacon-ricotta-rigatoni-9d19c",
+    "new-pesto-salmon-gnocchi-bake-db0f7",
+    "new-sausage-pepper-orzo-bake-a4c52"
+   ],
+   "dishes": [
+    "Beef & Mozzarella Penne Bake",
+    "Citrus Chicken Orzo with Courgette",
+    "Smoky Bacon & Ricotta Rigatoni",
+    "Pesto Salmon Gnocchi Bake",
+    "Sausage, Pepper & Orzo Bake"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on view from across the car park, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    664,
+    912
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "theme": {
+    "collection": "italian",
+    "angle": "no-idea",
+    "label": "Italian-style dinners (pasta, gnocchi, orzo)",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which of these are you cooking first? 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Italian Dinners for When You Have NO Idea 😩🍝",
+     "subline": "Pasta, gnocchi & orzo — emergency wins 🍝",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi Italian Dinners to Send Your Other Half 😂🍝",
+     "subline": "Perfect 'what's for tea?' defusers 👀",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Italian Dinners That Beat a Takeaway 🤤🍝",
+     "subline": "Fakeaway flavours, no delivery faff 🙌",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Pasta Dinners That Feel Like Eating Out 😳🍝",
+     "subline": "Ready in 35 minutes or less ⏰",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi Italian Dinners to Rescue Your Wednesday Night 😋🍝",
+     "subline": "Send this to whoever's cooking tonight 👀",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-01T18:23:36+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-02-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-02-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-02-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-02-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-02-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-02-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-02-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-02-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7714403053239027734",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-01T18:25:01+00:00"
   }
  ]
 }
