@@ -8489,6 +8489,98 @@
    "publish_id": "p_inbox_url~v2.7713771701259225110",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-11-30T01:39:10+00:00"
+  },
+  {
+   "date": "2026-12-01",
+   "hook": "5 Aldi Wraps & Quesadillas for When You're Knackered 😩",
+   "subline": "Zero faff, big flavour 😋",
+   "title": "5 Aldi Wraps & Quesadillas for When You're Knackered 😩",
+   "caption": "💾 SAVE this for Tuesday tea when you're too knackered to cook 😭😴\n\n1. BBQ Beef Quesadillas\n2. Sausage, Apple & Cheddar Wraps\n3. Lemon Pepper Tuna Melt Flatbreads\n4. Spicy Bacon & Bean Quesadillas\n5. BBQ Pulled Chicken Flatbreads\n\nWhich one would you try first? Pick 1–5 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #wraps #flatbread",
+   "files": [
+    "card:new-bbq-beef-quesadillas-7fee3-1",
+    "card:new-sausage-apple-cheddar-wraps-5174e-1",
+    "card:new-lemon-pepper-tuna-melt-flatbreads-9088f-1",
+    "card:new-spicy-bacon-bean-quesadillas-82d6b-1",
+    "card:new-bbq-pulled-chicken-flatbreads-999c6-1"
+   ],
+   "groups": [
+    "new-bbq-beef-quesadillas-7fee3",
+    "new-sausage-apple-cheddar-wraps-5174e",
+    "new-lemon-pepper-tuna-melt-flatbreads-9088f",
+    "new-spicy-bacon-bean-quesadillas-82d6b",
+    "new-bbq-pulled-chicken-flatbreads-999c6"
+   ],
+   "dishes": [
+    "BBQ Beef Quesadillas",
+    "Sausage, Apple & Cheddar Wraps",
+    "Lemon Pepper Tuna Melt Flatbreads",
+    "Spicy Bacon & Bean Quesadillas",
+    "BBQ Pulled Chicken Flatbreads"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, three-quarter view from the corner of the car park",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    416,
+    772
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "theme": {
+    "collection": "handheld",
+    "angle": "tired",
+    "label": "wraps, flatbreads and quesadillas",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which one would you try first? Pick 1–5 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Wraps & Quesadillas for When You're Knackered 😩",
+     "subline": "Zero faff, big flavour 😋",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi Flatbreads & Wraps to DM Your Other Half 😂",
+     "subline": "Dinner sorted even when you're knackered 😴",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi LAZY Wraps & Quesadillas — Properly No Effort 😴",
+     "subline": "Minimal cooking, max cosy vibes 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Wraps for Nights You're Too Tired to Cook 😭",
+     "subline": "Fast to make, big comfort 😋",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi Flatbreads & Quesadillas Your Group Chat Needs 😂",
+     "subline": "Send this to your mates RN 😂",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-01T03:34:28+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-01-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-01-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-01-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-01-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-01-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-01-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-01-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-01-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7714173131824367638",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-01T03:35:49+00:00"
   }
  ]
 }

@@ -13387,6 +13387,190 @@
    "publish_id": "p_inbox_url~v2.7713771714659960854",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-11-30T01:38:46+00:00"
+  },
+  {
+   "date": "2026-12-01",
+   "hook": "5 LAZY Aldi Mexican dinners for properly knackered nights 😴🌮",
+   "subline": "Minimal effort, max flavour 😋",
+   "title": "5 LAZY Aldi Mexican dinners for properly knackered nights 😴🌮",
+   "caption": "💾 SAVE this for when you're too wiped to order a takeaway 😩🌮\n\n1. Crispy Chicken Taco Bowls\n2. Smoky Beef Nachos\n3. Zesty Halloumi Quesadillas\n4. Cajun Salmon Tacos\n5. Fiery Black Bean Burritos\n\nWhich one are you making first — tacos, nachos, quesadilla or burrito? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #quesadilla #mexicanfood",
+   "files": [
+    "card:new-crispy-chicken-taco-bowls-4eecb-1",
+    "card:new-smoky-beef-nachos-32578-1",
+    "card:new-zesty-halloumi-quesadillas-230c9-1",
+    "card:new-cajun-salmon-tacos-151e0-1",
+    "card:new-fiery-black-bean-burritos-c98e5-1"
+   ],
+   "groups": [
+    "new-crispy-chicken-taco-bowls-4eecb",
+    "new-smoky-beef-nachos-32578",
+    "new-zesty-halloumi-quesadillas-230c9",
+    "new-cajun-salmon-tacos-151e0",
+    "new-fiery-black-bean-burritos-c98e5"
+   ],
+   "dishes": [
+    "Crispy Chicken Taco Bowls",
+    "Smoky Beef Nachos",
+    "Zesty Halloumi Quesadillas",
+    "Cajun Salmon Tacos",
+    "Fiery Black Bean Burritos"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    340,
+    764
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "theme": {
+    "collection": "mexican",
+    "angle": "tired",
+    "label": "Mexican-style dinners (tacos, quesadillas, burritos, nachos)",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which one are you making first — tacos, nachos, quesadilla or burrito? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Mexican dinners for when you're knackered 😭🌮",
+     "subline": "Tacos, quesadillas & more, no stress 😋",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi Mexican dinners to send your flatmate 😂🌮",
+     "subline": "Stop them ordering takeaway 👀",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Mexican dinners that'll impress with zero effort 😏🌮",
+     "subline": "Dinner that looks fancy, feels easy 😋",
+     "score": 6.3
+    },
+    {
+     "hook": "5 LAZY Aldi Mexican dinners for properly knackered nights 😴🌮",
+     "subline": "Minimal effort, max flavour 😋",
+     "score": 9.2
+    },
+    {
+     "hook": "5 Aldi Mexican dinners that'll save you takeaway cash 💸🌮",
+     "subline": "Big flavour, tiny damage 👀",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Aldi Mexican dinners to make this Tuesday when you're wiped 😩🌮",
+     "subline": "Rescue Tuesday tea, no faff 😴",
+     "score": 6.2
+    }
+   ],
+   "built_at": "2026-12-01T03:20:42+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7714172896796805142",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-01T03:35:12+00:00"
+  },
+  {
+   "date": "2026-12-01",
+   "hook": "5 Aldi Noodle Dinners That Taste Properly Expensive 😏🍜",
+   "subline": "Fakeaway vibes, no delivery drama 🤤",
+   "title": "5 Aldi Noodle Dinners That Taste Properly Expensive 😏🍜",
+   "caption": "💾 SAVE this for the next time you're about to order takeaway 😭🍜\n\n1. Lemon Garlic Prawn Spaghetti\n2. Smoky Peanut Beef Noodles\n3. Satay Chicken Stir Noodles\n4. Crispy Bacon Carbonara Ramen\n5. Peppery Mushroom & Ham Noodles\n\nWhich one are you trying first? Tell us 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #noodles #stirfry",
+   "files": [
+    "card:new-lemon-garlic-prawn-spaghetti-f735f-1",
+    "card:new-smoky-peanut-beef-noodles-e9503-1",
+    "card:new-satay-chicken-stir-noodles-9a706-1",
+    "card:new-crispy-bacon-carbonara-ramen-9a6c8-1",
+    "card:new-peppery-mushroom-ham-noodles-4a153-1"
+   ],
+   "groups": [
+    "new-lemon-garlic-prawn-spaghetti-f735f",
+    "new-smoky-peanut-beef-noodles-e9503",
+    "new-satay-chicken-stir-noodles-9a706",
+    "new-crispy-bacon-carbonara-ramen-9a6c8",
+    "new-peppery-mushroom-ham-noodles-4a153"
+   ],
+   "dishes": [
+    "Lemon Garlic Prawn Spaghetti",
+    "Smoky Peanut Beef Noodles",
+    "Satay Chicken Stir Noodles",
+    "Crispy Bacon Carbonara Ramen",
+    "Peppery Mushroom & Ham Noodles"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle from the car park looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    208,
+    664
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "theme": {
+    "collection": "noodles",
+    "angle": "takeaway",
+    "label": "noodle dinners",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which one are you trying first? Tell us 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Noodle Dinners for When You're Too Knackered 😩🍜",
+     "subline": "Ready in 30 minutes or less ⏰",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Noodle Dinners to SEND to your other half 😂🍜",
+     "subline": "The group chat needs this 👇",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi Noodle Dinners That Taste Properly Expensive 😏🍜",
+     "subline": "Fakeaway vibes, no delivery drama 🤤",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi Noodle Dinners to Rescue Midweek Cravings 😩🍜",
+     "subline": "Quick, saucy and bang on for tea 😋",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-01T03:24:01+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-01-2/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7714173048211408918",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-01T03:35:24+00:00"
   }
  ]
 }
