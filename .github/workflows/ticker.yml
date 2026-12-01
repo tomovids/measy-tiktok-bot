@@ -1,0 +1,57 @@
+name: Ticker
+
+# GitHub's own schedule is unreliable for this repo: on 30 Nov - 1 Dec it ran the draft check 5 times
+# in 24 hours and then not at all for 12 hours, so drafts never went out. This workflow keeps one job
+# running that starts the draft check (daily.yml) every 30 minutes, and hands over to a fresh copy of
+# itself before GitHub's 6-hour job limit. The occasional schedule below only restarts the chain if it
+# ever breaks. (The repo is public, so these minutes are free.) To stop it: disable this workflow.
+on:
+  schedule:
+    - cron: "7 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      handover:
+        description: "Started by the previous ticker (skips the already-running check)"
+        type: boolean
+        default: false
+
+permissions:
+  actions: write
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Is a ticker already running?
+        id: check
+        run: |
+          if [ "${{ inputs.handover }}" = "true" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          others=$(gh run list --workflow ticker.yml --status in_progress --json databaseId \
+                   --jq "map(select(.databaseId != ${{ github.run_id }})) | length")
+          if [ "$others" -gt 0 ]; then
+            echo "A ticker is already running; nothing to do."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Start the draft check every 30 minutes
+        if: steps.check.outputs.run == 'true'
+        run: |
+          for i in $(seq 1 11); do
+            gh workflow run daily.yml || echo "Couldn't start the draft check this time"
+            sleep 1800
+          done
+
+      - name: Hand over to the next ticker
+        if: always() && steps.check.outputs.run == 'true'
+        run: |
+          for i in 1 2 3 4 5; do
+            gh workflow run ticker.yml -f handover=true && exit 0
+            sleep 30
+          done
+          exit 1
