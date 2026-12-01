@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 75,
+ "scored_posts": 76,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -92,8 +92,8 @@
    },
    "under-2": {
     "mult": 2.0,
-    "posts": 3,
-    "avg_ratio": 3.3
+    "posts": 4,
+    "avg_ratio": 2.93
    },
    "cheesy": {
     "mult": 0.81,
@@ -163,9 +163,9 @@
     "avg_ratio": 1.03
    },
    "repeat": {
-    "mult": 0.88,
-    "posts": 2,
-    "avg_ratio": 0.71
+    "mult": 1.04,
+    "posts": 3,
+    "avg_ratio": 1.09
    },
    "plan-today": {
     "mult": 0.97,
@@ -315,9 +315,9 @@
     "avg_ratio": 0.43
    },
    "cheesy-bbq-loaded-potatoes": {
-    "mult": 1.16,
-    "posts": 4,
-    "avg_ratio": 1.28
+    "mult": 1.25,
+    "posts": 5,
+    "avg_ratio": 1.39
    },
    "creamy-peri-peri-chicken-pasta": {
     "mult": 0.86,
