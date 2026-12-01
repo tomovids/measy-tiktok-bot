@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 65,
+ "scored_posts": 66,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -66,9 +66,9 @@
     "avg_ratio": 1.17
    },
    "mexican": {
-    "mult": 1.01,
-    "posts": 3,
-    "avg_ratio": 1.01
+    "mult": 1.02,
+    "posts": 4,
+    "avg_ratio": 1.04
    },
    "beef": {
     "mult": 1.05,
@@ -173,9 +173,9 @@
     "avg_ratio": 1.55
    },
    "cosy": {
-    "mult": 1.42,
-    "posts": 6,
-    "avg_ratio": 1.62
+    "mult": 1.39,
+    "posts": 7,
+    "avg_ratio": 1.55
    },
    "taste-cheap": {
     "mult": 1.23,
@@ -383,6 +383,11 @@
     "mult": 0.94,
     "posts": 1,
     "avg_ratio": 0.76
+   },
+   "new-smoky-chipotle-pork-tacos-8570a": {
+    "mult": 1.03,
+    "posts": 1,
+    "avg_ratio": 1.12
    }
   }
  },
