@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 78,
+ "scored_posts": 79,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -86,9 +86,9 @@
     "avg_ratio": 1.04
    },
    "beef": {
-    "mult": 1.53,
-    "posts": 5,
-    "avg_ratio": 1.84
+    "mult": 1.55,
+    "posts": 6,
+    "avg_ratio": 1.82
    },
    "under-2": {
     "mult": 2.0,
@@ -143,8 +143,8 @@
     "avg_ratio": 1.28
    },
    "payday": {
-    "mult": 1.54,
-    "posts": 8,
+    "mult": 1.55,
+    "posts": 9,
     "avg_ratio": 1.74
    },
    "sunday-reset": {
@@ -280,9 +280,9 @@
     "avg_ratio": 0.89
    },
    "cheesy-beef-taco-pasta": {
-    "mult": 1.69,
-    "posts": 2,
-    "avg_ratio": 2.73
+    "mult": 1.7,
+    "posts": 3,
+    "avg_ratio": 2.4
    },
    "buffalo-chicken-quesadillas": {
     "mult": 1.02,
