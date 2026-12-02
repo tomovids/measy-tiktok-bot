@@ -2,9 +2,9 @@ name: Ticker
 
 # GitHub's own schedule is unreliable for this repo: on 30 Nov - 1 Dec it ran the draft check 5 times
 # in 24 hours and then not at all for 12 hours, so drafts never went out. This workflow keeps one job
-# running that starts the draft check (daily.yml) every 30 minutes, and hands over to a fresh copy of
-# itself before GitHub's 6-hour job limit. The occasional schedule below only restarts the chain if it
-# ever breaks. (The repo is public, so these minutes are free.) To stop it: disable this workflow.
+# running that starts the draft check (daily.yml) just before each post time (and hourly between),
+# and hands over to a fresh copy of itself before GitHub's 6-hour job limit. The occasional schedule
+# below only restarts the chain if it ever breaks. (The repo is public, so these minutes are free.) To stop it: disable this workflow.
 on:
   schedule:
     - cron: "7 */2 * * *"
@@ -39,13 +39,18 @@ jobs:
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Start the draft check every 30 minutes
+      - uses: actions/checkout@v7
         if: steps.check.outputs.run == 'true'
-        run: |
-          for i in $(seq 1 11); do
-            gh workflow run daily.yml || echo "Couldn't start the draft check this time"
-            sleep 1800
-          done
+      - uses: actions/setup-python@v7
+        if: steps.check.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+
+      # 30 minutes before each account's post time (config.toml post_times; the draft is built, held
+      # and sent AT its time), again 8 minutes before in case that start was lost, and hourly between
+      - name: Start the draft check before each post time
+        if: steps.check.outputs.run == 'true'
+        run: python -m measybot.ticker --minutes 330
 
       - name: Hand over to the next ticker
         if: always() && steps.check.outputs.run == 'true'

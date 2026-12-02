@@ -136,7 +136,10 @@ def build_due(args, cfg: dict, acct: config.Account, hists: dict[str, History]) 
         post = build_post(day, cfg, hist, stage.post_folder(day, name=name), openai_client(required=True),
                           log=log, extra=args.again, slot=slot_name(index, cfg), index=index, others=others)
         hist.add({**post, "status": SENT})       # in memory only: `send` records the real result
-        return {"account": acct.id, "date": day.isoformat(), "post": name}
+        entry = {"account": acct.id, "date": day.isoformat(), "post": name}
+        if not args.again:
+            entry["send_at"] = at(day, index).astimezone(timezone.utc).isoformat()
+        return entry
 
     if args.again:
         done = hist.count_on(today)
@@ -145,15 +148,16 @@ def build_due(args, cfg: dict, acct: config.Account, hists: dict[str, History]) 
         log(f"{who}: extra test draft, it won't count as one of today's scheduled posts.")
         return [build(today, index, f"{today.isoformat()}-{now:%H%M%S}")]
 
-    # Drafts are posted by hand at their times, so each one is sent early enough to be waiting in the
-    # inbox: [schedule] send_early_hours before its time (the morning one the evening before). GitHub
-    # runs the hourly check late or skips it, so a draft sent exactly on time would arrive hours late.
-    early = cfg["schedule"].get("send_early_hours") or [0]
+    # Each draft arrives in the inbox AT its time: it's built [schedule] build_ahead_minutes before
+    # (the cover and photos take a few minutes) and `send` holds it back until the time.
+    ahead = timedelta(minutes=cfg["schedule"].get("build_ahead_minutes", 30))
+
+    def at(day: date, i: int) -> datetime:
+        h, m = times[i]
+        return datetime(day.year, day.month, day.day, h, m, tzinfo=now.tzinfo)
 
     def opens(day: date, i: int) -> datetime:
-        h, m = times[i]
-        return (datetime(day.year, day.month, day.day, h, m, tzinfo=now.tzinfo)
-                - timedelta(hours=early[min(i, len(early) - 1)]))
+        return at(day, i) - ahead
 
     def due_count(day: date) -> int:
         n = 0
@@ -185,9 +189,27 @@ def build_due(args, cfg: dict, acct: config.Account, hists: dict[str, History]) 
             log(f"{who}: all {len(times)} of today's drafts ({today}) were sent. Nothing to do.")
         else:
             nxt = times[done]
-            log(f"{who}: it's {now:%H:%M}; the {nxt[0]:02d}:{nxt[1]:02d} draft goes out from "
-                f"{opens(today, done):%H:%M}. Nothing to do yet.")
+            log(f"{who}: it's {now:%H:%M}; the {nxt[0]:02d}:{nxt[1]:02d} draft is built from "
+                f"{opens(today, done):%H:%M} and sent at {nxt[0]:02d}:{nxt[1]:02d}. Nothing to do yet.")
     return out
+
+
+MAX_HOLD_MIN = 60
+
+
+def hold_until(send_at: str | None, who: str, now=None, sleep=time.sleep) -> None:
+    """Waits until a draft's time (send_at, UTC) so it lands in the inbox at its time, not early.
+    Overdue drafts go straight away; never waits more than MAX_HOLD_MIN."""
+    if not send_at:
+        return
+    now = now or datetime.now(timezone.utc)
+    wait = (datetime.fromisoformat(send_at) - now).total_seconds()
+    if wait <= 0:
+        return
+    wait = min(wait, MAX_HOLD_MIN * 60)
+    log(f"{who}: ready; holding it until its time ({datetime.fromisoformat(send_at):%H:%M} UTC, "
+        f"{wait / 60:.0f} min).")
+    sleep(wait)
 
 
 def cmd_send(args, base_cfg) -> int:
@@ -204,12 +226,15 @@ def cmd_send(args, base_cfg) -> int:
     tt = TikTok(secret("TIKTOK_CLIENT_KEY"), secret("TIKTOK_CLIENT_SECRET"))
     key = secret("TOKEN_KEY")
     failed, inbox_full = 0, set()
+    # soonest first, each one sent at its own time
+    entries = sorted(entries, key=lambda e: e.get("send_at") or "")
     for e in entries:
         acct = config.get_account(base_cfg, e["account"])
         if acct.id in inbox_full:
             log(f"\n{label(acct)}: inbox still full, {e['post']} waits for a later run.")
             continue
         cfg = switch(acct, base_cfg)
+        hold_until(e.get("send_at"), label(acct))
         log(f"\n== Sending to {label(acct)} ==")
         try:
             post = stage.load_post(stage.post_folder(date.fromisoformat(e["date"]), name=e["post"]))

@@ -1,17 +1,13 @@
 # Measy TikTok slideshow bot settings. Edit freely; the next run picks them up.
 
 [schedule]
-# Measy's drafts: one per time (UK time). The GitHub workflow checks once an hour (GitHub often runs it late), so a draft
-# can arrive a while after its time; a late run sends every draft that is due.
+# Measy's drafts: one per time (UK time), sent to the TikTok inbox at that time.
 post_times = ["06:30", "16:00"]
-# The drafts are posted by hand at those times, so each is sent this many hours BEFORE its time to be
-# waiting in the inbox. GitHub runs the bot late and sometimes skips it for 9+ hours (29 Nov: no runs
-# from 03:42 to 13:17 UTC, so Ethan's 12:00 draft arrived at 13:29; on 29-30 Nov none from 21:42 to
-# 01:24 UTC), so every draft goes out from 18:00 UK the evening before, once all of that day's posts
-# are up: the 06:30 one 12.5 hours ahead, the 16:00 one 22. That leaves the whole evening and night of
-# hourly runs to get it there. One number per draft; accounts with fewer drafts use the
-# first ones (the last number covers any extra).
-send_early_hours = [12.5, 22]
+# Each draft arrives in the account's TikTok inbox AT its time: it's built this many minutes before
+# (making the cover and photos takes a few minutes) and held back until the time, then sent. The
+# ticker workflow (.github/workflows/ticker.yml) starts the bot just before each time, because
+# GitHub's own schedule runs late or not at all. A run that's late sends anything overdue at once.
+build_ahead_minutes = 30
 timezone = "Europe/London"
 
 [store_rotation]
@@ -240,7 +236,6 @@ region = "us"
 timezone = "Europe/London"
 post_times = ["16:00"]
 store_plan = ["rotate"]
-send_early_hours = [22]            # from 18:00 UK the evening before
 stores = ["walmart", "aldius", "traderjoes"]
 
 [[accounts]]
@@ -250,7 +245,6 @@ handle = "@ethaniscookingdaily"
 # One a day at 12:00, Aldi like Measy (Aldi drives the traffic).
 post_times = ["12:00"]
 store_plan = ["aldi"]
-send_early_hours = [18]            # from 18:00 UK the evening before
 stores = ["tesco", "sainsburys", "asda", "aldi", "lidl"]
 
 # ---- US audience (accounts with region = "us") --------------------------------------------------

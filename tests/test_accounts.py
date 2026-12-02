@@ -149,7 +149,7 @@ def test_waits_after_tiktok_inbox_is_full():
     assert inbox_full_wait(hist, datetime(2026, 10, 9, 15, 1, tzinfo=timezone.utc)) == 0
 
 
-THREE_A_DAY = {"post_times": ["06:30", "12:00", "16:00"], "send_early_hours": [8, 3, 3],
+THREE_A_DAY = {"post_times": ["06:30", "12:00", "16:00"], "build_ahead_minutes": 30,
                "timezone": "Europe/London"}
 
 
@@ -195,44 +195,71 @@ def test_early_run_sends_yesterdays_missing_drafts(cfg, monkeypatch, restore_acc
     hists["measy"].add({"date": "2026-10-12", "status": SENT})          # only 1 of 3 went out yesterday
     args = argparse.Namespace(date=None, force=False, again=False, slot=None)
     out = m.build_due(args, acfg, acct, hists)
-    # yesterday's two missing drafts, and today's 06:30 one (it's sent the evening before)
-    assert [e["post"] for e in out] == ["2026-10-12-2", "2026-10-12-3", "2026-10-13-1"]
+    # yesterday's two missing drafts (overdue: sent straight away); today's 06:30 one isn't due yet
+    assert [e["post"] for e in out] == ["2026-10-12-2", "2026-10-12-3"]
 
 
-def test_drafts_go_out_early_enough_to_be_waiting(cfg, monkeypatch, restore_account):
+def test_each_draft_is_built_just_before_its_time_and_sent_at_it(cfg, monkeypatch, restore_account):
     import argparse
     args = argparse.Namespace(date=None, force=False, again=False, slot=None)
     acct = config.get_account(cfg, "measy")
-    # 22:45 UK: today's three are done; tomorrow's 06:30 draft is sent tonight
+    # 22:45 UK: today's three are done; tomorrow's 06:30 draft is NOT sent the night before
     m, made = _fake_build(monkeypatch, "2026-10-13T22:45:00+01:00")
     acfg = m.switch(acct, cfg)
     acfg["schedule"] = dict(THREE_A_DAY)
     hists = {a.id: History() for a in config.accounts(cfg)}
     for i in range(3):
         hists["measy"].add({"date": "2026-10-13", "status": SENT})
-    assert [e["post"] for e in m.build_due(args, acfg, acct, hists)] == ["2026-10-14-1"]
-    # 09:10 next day: the 12:00 draft is already out (from 09:00), the 16:00 one isn't yet (from 13:00)
-    m, made = _fake_build(monkeypatch, "2026-10-14T09:10:00+01:00")
-    assert [e["post"] for e in m.build_due(args, acfg, acct, hists)] == ["2026-10-14-2"]
-    m, made = _fake_build(monkeypatch, "2026-10-14T13:05:00+01:00")
-    assert [e["post"] for e in m.build_due(args, acfg, acct, hists)] == ["2026-10-14-3"]
+    assert m.build_due(args, acfg, acct, hists) == []
+    m, made = _fake_build(monkeypatch, "2026-10-14T05:55:00+01:00")    # before 06:00: not yet
+    assert m.build_due(args, acfg, acct, hists) == []
+    m, made = _fake_build(monkeypatch, "2026-10-14T06:01:00+01:00")    # built from 06:00, sent at 06:30
+    out = m.build_due(args, acfg, acct, hists)
+    assert [(e["post"], e["send_at"]) for e in out] == [("2026-10-14-1", "2026-10-14T05:30:00+00:00")]
+    m, made = _fake_build(monkeypatch, "2026-10-14T11:10:00+01:00")    # 12:00 one not before 11:30
+    assert m.build_due(args, acfg, acct, hists) == []
+    m, made = _fake_build(monkeypatch, "2026-10-14T11:35:00+01:00")
+    assert [e["send_at"] for e in m.build_due(args, acfg, acct, hists)] == ["2026-10-14T11:00:00+00:00"]
 
 
-def test_every_account_sends_tomorrows_drafts_the_evening_before(cfg, monkeypatch, restore_account):
-    """GitHub can skip the schedule for 9+ hours, so every draft is in the inbox by the night before."""
+def test_every_account_gets_its_draft_at_its_own_time(cfg, monkeypatch, restore_account):
+    """Measy 06:30 and 16:00, @mealswithmeasy 16:00, Ethan 12:00 (UK): each one is built 30 minutes
+    before and sent at the time, never the evening before."""
     import argparse
+    from datetime import datetime, timedelta
     args = argparse.Namespace(date=None, force=False, again=False, slot=None)
     for acct in config.accounts(cfg):
-        m, made = _fake_build(monkeypatch, "2026-11-29T18:10:00+00:00")    # 18:10 UK
+        m, made = _fake_build(monkeypatch, "2026-11-29T18:10:00+00:00")
         acfg = m.switch(acct, cfg)
         hists = {a.id: History() for a in config.accounts(cfg)}
         for _ in acfg["schedule"]["post_times"]:
             hists[acct.id].add({"date": "2026-11-29", "status": SENT})
-        n = len(acfg["schedule"]["post_times"])
-        out = m.build_due(args, acfg, acct, hists)
-        assert [e["post"] for e in out] == [f"2026-11-30-{i + 1}" for i in range(n)], acct.id
-        m, made = _fake_build(monkeypatch, "2026-11-29T17:50:00+00:00")    # not before 18:00
-        hists = {a.id: History() for a in config.accounts(cfg)}
-        for _ in acfg["schedule"]["post_times"]:
-            hists[acct.id].add({"date": "2026-11-29", "status": SENT})
-        assert m.build_due(args, acfg, acct, hists) == [], acct.id
+        assert m.build_due(args, acfg, acct, hists) == [], acct.id      # nothing the evening before
+        for i, t in enumerate(acfg["schedule"]["post_times"]):
+            at = datetime.fromisoformat(f"2026-11-30T{t}:00+00:00")          # UK = UTC in winter
+            m, made = _fake_build(monkeypatch, (at - timedelta(minutes=31)).isoformat())
+            assert m.build_due(args, acfg, acct, hists) == [], (acct.id, t)
+            m, made = _fake_build(monkeypatch, (at - timedelta(minutes=29)).isoformat())
+            out = m.build_due(args, acfg, acct, hists)
+            assert [(e["post"], e["send_at"]) for e in out] == [(f"2026-11-30-{i + 1}", at.isoformat())], acct.id
+
+
+def test_send_holds_a_draft_until_its_time():
+    from datetime import datetime, timezone
+    import measybot.__main__ as m
+    slept = []
+    now = datetime(2026, 11, 30, 15, 40, tzinfo=timezone.utc)
+    m.hold_until("2026-11-30T16:00:00+00:00", "Measy", now=now, sleep=slept.append)
+    assert slept == [20 * 60]
+    m.hold_until("2026-11-30T15:00:00+00:00", "Measy", now=now, sleep=slept.append)    # overdue: no wait
+    m.hold_until(None, "Measy", now=now, sleep=slept.append)
+    assert slept == [20 * 60]
+
+
+def test_ticker_starts_the_bot_just_before_every_post_time(cfg):
+    from datetime import datetime, timezone
+    from measybot import ticker
+    start = datetime(2026, 11, 30, 0, 0, tzinfo=timezone.utc)
+    moments = [f"{t:%H:%M}" for t, why in ticker.plan(cfg, start, 24 * 60) if why == "post time"]
+    # 06:30 (Measy), 12:00 (Ethan), 16:00 (Measy and @mealswithmeasy): 30 and 8 minutes before
+    assert moments == ["06:00", "06:22", "11:30", "11:52", "15:30", "15:52"]

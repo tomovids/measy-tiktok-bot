@@ -2,22 +2,14 @@ name: Daily TikTok draft
 
 on:
   schedule:
-    # Once an hour: each run builds every draft that's due (config.toml post_times, each account in its
-    # own time zone) and not yet sent, so a run GitHub skips or delays is made up by the next one.
-    # Runs with nothing due finish in under a minute.
+    # The ticker workflow (ticker.yml) starts this just before each post time, because GitHub's own
+    # schedule runs late or not at all. This hourly schedule is only a backup: each run builds every
+    # draft that's due and not yet sent (config.toml post_times, each account in its own time zone),
+    # holds it until its time and sends it. Runs with nothing due finish in under a minute.
     - cron: "17 * * * *"
-    # plus just after the send window opens (config.toml send_early_hours: every account's drafts for
-    # the next day go out from 18:00 UK the evening before), in summer and winter time, and a few more
-    # through the evening and night at odd minutes in case GitHub skips those (it often does)
-    - cron: "35 17 * * *"
-    - cron: "35 18 * * *"
-    - cron: "52 19 * * *"
-    - cron: "44 21 * * *"
-    - cron: "40 1 * * *"
-    - cron: "40 3 * * *"
   workflow_dispatch:
     inputs:
-      # Manual or outside-timer runs only send what's due (config.toml send_early_hours) unless force is ticked.
+      # Manual or ticker runs only send what's due (built 30 min before its time, sent at it) unless force is ticked.
       force:
         description: "Make ALL of today's drafts now, even before their times"
         type: boolean
