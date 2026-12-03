@@ -8673,6 +8673,83 @@
    "publish_id": "p_inbox_url~v2.7714403053239027734",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-01T18:25:01+00:00"
+  },
+  {
+   "date": "2026-12-03",
+   "hook": "5 Aldi Spicy Dinners to Warm Your Dark Nights 🔥",
+   "subline": "Cosy, punchy and proper comforting 😋",
+   "title": "5 Aldi Spicy Dinners to Warm Your Dark Nights 🔥",
+   "caption": "💾 SAVE this for the coming weekend — cosy spicy dinners 😋🛒\n\n1. Fiery Chicken Fajita Rice Bowl\n2. Sriracha Honey Salmon Noodles\n3. Spiced Sausage & Potato Smash Traybake\n4. Red-Hot Halloumi & Pepper Pitas\n5. Chipotle Beef Pasta Bake\n\nWhich one are you trying first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #spicyfood #fakeaway",
+   "files": [
+    "card:new-fiery-chicken-fajita-rice-bowl-e9c9f-1",
+    "card:new-sriracha-honey-salmon-noodles-14cb8-1",
+    "card:new-spiced-sausage-potato-smash-traybake-f2794-1",
+    "card:new-red-hot-halloumi-pepper-pitas-f9bcf-1",
+    "card:new-chipotle-beef-pasta-bake-b463c-1"
+   ],
+   "groups": [
+    "new-fiery-chicken-fajita-rice-bowl-e9c9f",
+    "new-sriracha-honey-salmon-noodles-14cb8",
+    "new-spiced-sausage-potato-smash-traybake-f2794",
+    "new-red-hot-halloumi-pepper-pitas-f9bcf",
+    "new-chipotle-beef-pasta-bake-b463c"
+   ],
+   "dishes": [
+    "Fiery Chicken Fajita Rice Bowl",
+    "Sriracha Honey Salmon Noodles",
+    "Spiced Sausage & Potato Smash Traybake",
+    "Red-Hot Halloumi & Pepper Pitas",
+    "Chipotle Beef Pasta Bake"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on view from across the car park, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    748,
+    1000
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "theme": {
+    "collection": "spicy",
+    "angle": "cosy",
+    "label": "dinners with a kick (spicy)",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which one are you trying first? 👇",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Spicy Dinners to Warm Your Dark Nights 🔥",
+     "subline": "Cosy, punchy and proper comforting 😋",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi Dinners — top one's £2.61 a portion 😳",
+     "subline": "Big flavour, tiny faff for cosy nights 🫶",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-03T11:36:03+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-03-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-03-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-03-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-03-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-03-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-03-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-03-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-03-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7715046327139387414",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-03T12:00:14+00:00"
   }
  ]
 }
