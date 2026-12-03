@@ -8735,6 +8735,93 @@
    "publish_id": "p_inbox_url~v2.7714402916018292758",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-01T18:24:49+00:00"
+  },
+  {
+   "date": "2026-12-03",
+   "hook": "5 Trader Joe's Dinners You Can Pull Together in 20 Minutes 😋⏰",
+   "subline": "Perfect for weeknights you're wiped 😴",
+   "title": "5 Trader Joe's Dinners You Can Pull Together in 20 Minutes 😋⏰",
+   "caption": "💾 SAVE this for the nights you have NO idea what to cook 😭⏰\n\n1. Steak Fajita Tortilla Pizzas\n2. Maple-Bacon Beef Sliders\n3. Creamy Dijon Chicken Penne\n4. Chipotle Salmon Tacos\n5. One-Pan Cheesy Sausage & Beans\n\nWhich one would you make first? Tell us below 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #quickdinner #20minutemeals",
+   "files": [
+    "card:new-steak-fajita-tortilla-pizzas-6dcd8-1",
+    "card:new-maple-bacon-beef-sliders-0d861-1",
+    "card:new-creamy-dijon-chicken-penne-ffc7b-1",
+    "card:new-chipotle-salmon-tacos-9e14b-1",
+    "card:new-one-pan-cheesy-sausage-beans-414a0-1"
+   ],
+   "groups": [
+    "new-steak-fajita-tortilla-pizzas-6dcd8",
+    "new-maple-bacon-beef-sliders-0d861",
+    "new-creamy-dijon-chicken-penne-ffc7b",
+    "new-chipotle-salmon-tacos-9e14b",
+    "new-one-pan-cheesy-sausage-beans-414a0"
+   ],
+   "dishes": [
+    "Steak Fajita Tortilla Pizzas",
+    "Maple-Bacon Beef Sliders",
+    "Creamy Dijon Chicken Penne",
+    "Chipotle Salmon Tacos",
+    "One-Pan Cheesy Sausage & Beans"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, straight-on view from across the parking lot, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    980,
+    1044
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "traderjoes",
+   "theme": {
+    "collection": "quick",
+    "angle": "no-idea",
+    "label": "dinners ready in 20 minutes or less",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one would you make first? Tell us below 😋",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Trader Joe's Dinners to Send the Group Chat 😂🤤",
+     "subline": "Perfect for 'what's for dinner?' nights 🙌",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Trader Joe's Dinners That Make Takeout Look LAZY 😏🍜",
+     "subline": "Comfort food you can actually pull off 😋",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Trader Joe's Dinners You Can Pull Together in 20 Minutes 😋⏰",
+     "subline": "Perfect for weeknights you're wiped 😴",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Trader Joe's One-Pan & Ready-Quick Dinners for Weeknights 🙌⏰",
+     "subline": "Dinner, one pan, zero drama 😋",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-03T15:37:50+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-03-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-03-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-03-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-03-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-03-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-03-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-03-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-03-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7715108213158365206",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-03T16:00:26+00:00"
   }
  ]
 }

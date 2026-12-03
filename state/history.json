@@ -13847,6 +13847,98 @@
    "publish_id": "p_inbox_url~v2.7714960711130269718",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-03T06:30:12+00:00"
+  },
+  {
+   "date": "2026-12-03",
+   "hook": "5 LAZY Aldi chicken dinners for nights you're knackered 😴🍗",
+   "subline": "No faff, max comfort 😏",
+   "title": "5 LAZY Aldi chicken dinners for nights you're knackered 😴🍗",
+   "caption": "💾 SAVE this for when you're halfway through the week and utterly knackered 😭🛒\n\n1. Honey-Soy Chicken Noodle Bowl\n2. Spiced Orange Chicken & Rice\n3. Maple Mustard Chicken Traybake\n4. Honey-Chipotle Chicken Wraps\n5. Herby Garlic Butter Chicken Skillet\n\nWhich one are you making first? Tell us 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #chickenrecipes #chickendinner",
+   "files": [
+    "card:new-honey-soy-chicken-noodle-bowl-61cc9-1",
+    "card:new-spiced-orange-chicken-rice-da598-1",
+    "card:new-maple-mustard-chicken-traybake-7a73e-1",
+    "card:new-honey-chipotle-chicken-wraps-ccdf6-1",
+    "card:new-herby-garlic-butter-chicken-skillet-2a214-1"
+   ],
+   "groups": [
+    "new-honey-soy-chicken-noodle-bowl-61cc9",
+    "new-spiced-orange-chicken-rice-da598",
+    "new-maple-mustard-chicken-traybake-7a73e",
+    "new-honey-chipotle-chicken-wraps-ccdf6",
+    "new-herby-garlic-butter-chicken-skillet-2a214"
+   ],
+   "dishes": [
+    "Honey-Soy Chicken Noodle Bowl",
+    "Spiced Orange Chicken & Rice",
+    "Maple Mustard Chicken Traybake",
+    "Honey-Chipotle Chicken Wraps",
+    "Herby Garlic Butter Chicken Skillet"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1248,
+    1424
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "theme": {
+    "collection": "chicken",
+    "angle": "midweek",
+    "label": "chicken dinners",
+    "angle_text": "midweek slump: you've got nothing left by Wednesday"
+   },
+   "question": "Which one are you making first? Tell us 👇",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi chicken dinners to beat the midweek slump 😩🍗",
+     "subline": "Made for Thursday evening rescue 😩",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi chicken dinners from £1.42 a portion 😳💸",
+     "subline": "Cheap, saucy midweek winners 🍜",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi chicken dinners to send your other half 😂🍗",
+     "subline": "",
+     "score": 4.5
+    },
+    {
+     "hook": "5 LAZY Aldi chicken dinners for nights you're knackered 😴🍗",
+     "subline": "No faff, max comfort 😏",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi chicken dinners I'd make on a knackered Thursday 😭🍗",
+     "subline": "",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-03T15:34:22+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-03-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-03-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-03-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-03-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-03-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-03-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-03-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-03-2/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7715108171362273302",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-03T16:00:14+00:00"
   }
  ]
 }
