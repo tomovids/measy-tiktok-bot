@@ -1,14 +1,14 @@
 {
  "active": true,
- "scored_posts": 66,
+ "scored_posts": 67,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
   "collection": {
    "spicy": {
-    "mult": 1.18,
-    "posts": 4,
-    "avg_ratio": 1.31
+    "mult": 1.15,
+    "posts": 5,
+    "avg_ratio": 1.24
    },
    "under-2": {
     "mult": 1.09,
@@ -208,9 +208,9 @@
     "avg_ratio": 0.24
    },
    "full-week": {
-    "mult": 0.94,
-    "posts": 1,
-    "avg_ratio": 0.76
+    "mult": 0.95,
+    "posts": 2,
+    "avg_ratio": 0.86
    }
   },
   "lead": {
@@ -388,6 +388,11 @@
     "mult": 1.03,
     "posts": 1,
     "avg_ratio": 1.12
+   },
+   "new-spicy-harissa-lamb-couscous-465ad": {
+    "mult": 0.99,
+    "posts": 1,
+    "avg_ratio": 0.97
    }
   }
  },
