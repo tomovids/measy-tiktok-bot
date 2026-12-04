@@ -13939,6 +13939,98 @@
    "publish_id": "p_inbox_url~v2.7715108171362273302",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-03T16:00:14+00:00"
+  },
+  {
+   "date": "2026-12-04",
+   "hook": "5 Aldi cosy dinners to stop you ordering in 😩🍜",
+   "subline": "Comfort food that actually hits 😋",
+   "title": "5 Aldi cosy dinners to stop you ordering in 😩🍜",
+   "caption": "💾 SAVE this for your Friday night in — cosy fakeaways to skip the takeaway 😋🫶\n\n1. Beef & Bean Enchilada Bake\n2. Honey Mustard Chicken & Bacon Pasta\n3. Crispy Lemon Salmon & New Potatoes\n4. Cheesy Chorizo & Pepper Jackets\n5. Smoky Lentil & Sweet Potato Curry\n\nWhich one are you cooking this Friday? Tell us 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #comfortfood #cosydinner",
+   "files": [
+    "card:new-beef-bean-enchilada-bake-0fda1-1",
+    "card:new-honey-mustard-chicken-bacon-pasta-4912b-1",
+    "card:new-crispy-lemon-salmon-new-potatoes-5ea07-1",
+    "card:new-cheesy-chorizo-pepper-jackets-c246b-1",
+    "card:new-smoky-lentil-sweet-potato-curry-8110e-1"
+   ],
+   "groups": [
+    "new-beef-bean-enchilada-bake-0fda1",
+    "new-honey-mustard-chicken-bacon-pasta-4912b",
+    "new-crispy-lemon-salmon-new-potatoes-5ea07",
+    "new-cheesy-chorizo-pepper-jackets-c246b",
+    "new-smoky-lentil-sweet-potato-curry-8110e"
+   ],
+   "dishes": [
+    "Beef & Bean Enchilada Bake",
+    "Honey Mustard Chicken & Bacon Pasta",
+    "Crispy Lemon Salmon & New Potatoes",
+    "Cheesy Chorizo & Pepper Jackets",
+    "Smoky Lentil & Sweet Potato Curry"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle from the car park looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    224,
+    652
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "theme": {
+    "collection": "comfort",
+    "angle": "friday",
+    "label": "cosy comfort food",
+    "angle_text": "Friday night fakeaway / Friday night in"
+   },
+   "question": "Which one are you cooking this Friday? Tell us 👇",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi cosy dinners for a Friday night in 😍🍝",
+     "subline": "Fakeaway vibes, zero delivery drama 🍗",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi cosy meals that fix a cold, rainy evening 🫶🔥",
+     "subline": "Proper comfort food, no faff 😋",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi cosy fakeaways for the weekend 😴🧀",
+     "subline": "Send this to your group chat 🙌",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi cosy dinners to stop you ordering in 😩🍜",
+     "subline": "Comfort food that actually hits 😋",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Aldi cosy meals to cuddle up with tonight 🫶😴",
+     "subline": "Proper tummy-warmer dinners 😍",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-04T06:05:19+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-04-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-04-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-04-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-04-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-04-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-04-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-04-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-04-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7715331632739371030",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-04T06:30:14+00:00"
   }
  ]
 }
