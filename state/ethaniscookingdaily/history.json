@@ -8750,6 +8750,88 @@
    "publish_id": "p_inbox_url~v2.7715046327139387414",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-03T12:00:14+00:00"
+  },
+  {
+   "date": "2026-12-04",
+   "hook": "A full week of Aldi dinners for £29 — cheaper than a takeaway 😏💸",
+   "subline": "No delivery faff — proper tea 🍝",
+   "title": "A full week of Aldi dinners for £29 — cheaper than a takeaway 😏💸",
+   "caption": "💾 SAVE this for the week when you're craving cosy dinners but skint 😭🛒\n\n1. Creamy Honey-Mustard Chicken Orzo\n2. Maple Bacon & Bean Wraps\n3. Herb-Roast Sausage & Greens Traybake\n4. Sausage & Bean Cassoulet\n5. Cajun Turkey Meatball Penne\n\nWhich one are you making first this weekend? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #comfortfood #cosydinner",
+   "files": [
+    "card:new-creamy-honey-mustard-chicken-orzo-0d66f-1",
+    "card:new-maple-bacon-bean-wraps-cc995-1",
+    "card:new-herb-roast-sausage-greens-traybake-5f230-1",
+    "card:new-sausage-bean-cassoulet-6e70a-1",
+    "card:new-cajun-turkey-meatball-penne-c2ed8-1"
+   ],
+   "groups": [
+    "new-creamy-honey-mustard-chicken-orzo-0d66f",
+    "new-maple-bacon-bean-wraps-cc995",
+    "new-herb-roast-sausage-greens-traybake-5f230",
+    "new-sausage-bean-cassoulet-6e70a",
+    "new-cajun-turkey-meatball-penne-c2ed8"
+   ],
+   "dishes": [
+    "Creamy Honey-Mustard Chicken Orzo",
+    "Maple Bacon & Bean Wraps",
+    "Herb-Roast Sausage & Greens Traybake",
+    "Sausage & Bean Cassoulet",
+    "Cajun Turkey Meatball Penne"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, low angle from the car park looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    344,
+    648
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "theme": {
+    "collection": "comfort",
+    "angle": "full-week",
+    "label": "cosy comfort food",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which one are you making first this weekend? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "A full week of Aldi dinners for £29 — cosy comfort 😍🛒",
+     "subline": "Perfect for cosy nights 🫶",
+     "score": 7.5
+    },
+    {
+     "hook": "Full week of Aldi dinners for £29 — when payday's ages away 😭💸",
+     "subline": "Save cash, proper comfort 😋",
+     "score": 8.0
+    },
+    {
+     "hook": "A full week of Aldi dinners for £29 — cheaper than a takeaway 😏💸",
+     "subline": "No delivery faff — proper tea 🍝",
+     "score": 8.5
+    }
+   ],
+   "built_at": "2026-12-04T11:35:23+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-04-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-04-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-04-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-04-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-04-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-04-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-04-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-04-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7715417408604801046",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-04T12:00:13+00:00"
   }
  ]
 }
