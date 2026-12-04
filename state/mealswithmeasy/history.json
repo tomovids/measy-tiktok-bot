@@ -8822,6 +8822,103 @@
    "publish_id": "p_inbox_url~v2.7715108213158365206",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-03T16:00:26+00:00"
+  },
+  {
+   "date": "2026-12-04",
+   "hook": "5 Walmart LAZY Veggie Dinners for When You're Wiped Out 😴",
+   "subline": "Cheesy, saucy, ready for couch mode 😋",
+   "title": "5 Walmart LAZY Veggie Dinners for When You're Wiped Out 😴",
+   "caption": "💾 SAVE this for Friday night when you want takeout vibes at home 😭🍜\n\n1. Smoky Black Bean Loaded Fries\n2. Chickpea & Spinach Coconut Curry\n3. Loaded Mushroom & Spinach Jackets\n4. Buffalo Cauliflower Quesadillas\n5. Smoky Chickpea Mac Skillet\n\nWhich one should I make first this weekend? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #meatfree #vegetarianrecipes",
+   "files": [
+    "card:new-smoky-black-bean-loaded-fries-3ec6a-1",
+    "card:new-chickpea-spinach-coconut-curry-8ef4a-1",
+    "card:new-loaded-mushroom-spinach-jackets-71187-1",
+    "card:new-buffalo-cauliflower-quesadillas-82600-1",
+    "card:new-smoky-chickpea-mac-skillet-a2ac4-1"
+   ],
+   "groups": [
+    "new-smoky-black-bean-loaded-fries-3ec6a",
+    "new-chickpea-spinach-coconut-curry-8ef4a",
+    "new-loaded-mushroom-spinach-jackets-71187",
+    "new-buffalo-cauliflower-quesadillas-82600",
+    "new-smoky-chickpea-mac-skillet-a2ac4"
+   ],
+   "dishes": [
+    "Smoky Black Bean Loaded Fries",
+    "Chickpea & Spinach Coconut Curry",
+    "Loaded Mushroom & Spinach Jackets",
+    "Buffalo Cauliflower Quesadillas",
+    "Smoky Chickpea Mac Skillet"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, three-quarter view from the corner of the parking lot",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    752,
+    1116
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "walmart",
+   "theme": {
+    "collection": "veggie",
+    "angle": "friday",
+    "label": "meat-free dinners",
+    "angle_text": "Friday night fakeaway / Friday night in"
+   },
+   "question": "Which one should I make first this weekend? 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Meat-Free Dinners That Feel Like Takeout 😋",
+     "subline": "Friday night in, but make it fancy 😏",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Walmart Friday Night Takeout Copycats (Meat-Free) 😩🍜",
+     "subline": "Send to the friend who always orders in 😂",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Walmart LAZY Veggie Dinners for When You're Wiped Out 😴",
+     "subline": "Cheesy, saucy, ready for couch mode 😋",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Walmart Meat-Free Meals That Beat Takeout 🤤",
+     "subline": "Better than takeout — no delivery wait 😏",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Walmart Vegetarian Dinners to Rescue Your Friday Night 🙌",
+     "subline": "Cozy, saucy, and perfect for sharing 🫶",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Walmart Saucy Meat-Free Dinners to Stop You Ordering In 😏🍝",
+     "subline": "Big flavor, less fuss — weekend sorted 😩",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-04T15:39:04+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-04-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-04-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-04-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-04-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-04-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-04-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-04-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-04-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7715479278759249942",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-04T16:00:26+00:00"
   }
  ]
 }
