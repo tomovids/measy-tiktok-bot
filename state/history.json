@@ -14210,6 +14210,93 @@
    "publish_id": "p_inbox_url~v2.7715703175130466326",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-05T06:30:13+00:00"
+  },
+  {
+   "date": "2026-12-05",
+   "hook": "5 Aldi Loaded Dinners Cheaper Than a Takeaway 💸😋",
+   "subline": "Big crunch, tiny damage 😋",
+   "title": "5 Aldi Loaded Dinners Cheaper Than a Takeaway 💸😋",
+   "caption": "💾 SAVE this for your weekend cheat night 😏🍔\n\n1. Cajun Salmon Loaded Sweet Potatoes\n2. Chilli Cheese Beef Nachos\n3. Sausage & Cheddar Jackets\n4. Smoky Turkey Sweet Potato Skins\n5. Crunchy Cheesy Beef Fries\n\nWhich one are you trying first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #loadedfries #fakeaway",
+   "files": [
+    "card:new-cajun-salmon-loaded-sweet-potatoes-ab02b-1",
+    "card:new-chilli-cheese-beef-nachos-a6719-1",
+    "card:new-sausage-cheddar-jackets-c460c-1",
+    "card:new-smoky-turkey-sweet-potato-skins-97486-1",
+    "card:new-crunchy-cheesy-beef-fries-18103-1"
+   ],
+   "groups": [
+    "new-cajun-salmon-loaded-sweet-potatoes-ab02b",
+    "new-chilli-cheese-beef-nachos-a6719",
+    "new-sausage-cheddar-jackets-c460c",
+    "new-smoky-turkey-sweet-potato-skins-97486",
+    "new-crunchy-cheesy-beef-fries-18103"
+   ],
+   "dishes": [
+    "Cajun Salmon Loaded Sweet Potatoes",
+    "Chilli Cheese Beef Nachos",
+    "Sausage & Cheddar Jackets",
+    "Smoky Turkey Sweet Potato Skins",
+    "Crunchy Cheesy Beef Fries"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view from the corner of the car park",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    292,
+    716
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "theme": {
+    "collection": "loaded",
+    "angle": "save",
+    "label": "loaded dinners (loaded fries, potatoes, nachos)",
+    "angle_text": "save these for your next {store} shop"
+   },
+   "question": "Which one are you trying first? 👇",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Loaded Dinners When You're Too Tired to Order In 😩🍔",
+     "subline": "Save for your Saturday cheat night 🍔",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners Cheaper Than a Takeaway 💸😋",
+     "subline": "Big crunch, tiny damage 😋",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners That Feel Like a Treat 🤤",
+     "subline": "Proper indulgent, proper cheesy 🤤",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners for This Weekend's Cheat Night 😏🍔",
+     "subline": "Perfect for a Saturday night splurge 😏",
+     "score": 6.8
+    }
+   ],
+   "built_at": "2026-12-05T15:37:45+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/08.jpg"
+   ],
+   "status": "FAILED",
+   "error": "TikTok error app_version_check_failed: Please notice the user to update their TikTok to the latest version to enable this functionality (log id 202612051600010CDDB578A6FAFDA93579)\nUpdate the TikTok app on your phone (version 31.8 or newer is needed for drafts).",
+   "sent_at": "2026-12-05T16:00:01+00:00"
   }
  ]
 }
