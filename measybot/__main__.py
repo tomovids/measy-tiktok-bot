@@ -175,7 +175,10 @@ def build_due(args, cfg: dict, acct: config.Account, hists: dict[str, History]) 
         days.append((today, due_count(today)))
         days.append((today + timedelta(days=1), due_count(today + timedelta(days=1))))
     out = []
+    start = cfg["schedule"].get("schedule_from")         # the current post_times count from this day
     for day, due in days:
+        if start and not (args.force or args.date) and day.isoformat() < start:
+            continue
         while (done := hist.count_on(day)) < due:
             wait = inbox_full_wait(hist)
             if wait:
@@ -228,6 +231,14 @@ def cmd_send(args, base_cfg) -> int:
     failed, inbox_full = 0, set()
     # soonest first, each one sent at its own time
     entries = sorted(entries, key=lambda e: e.get("send_at") or "")
+    start = base_cfg["schedule"].get("schedule_from")
+    if start and not args.post:
+        for e in [e for e in entries if e["date"] < start and e.get("send_at")]:
+            log(f"Not sending {e['account']} {e['post']}: the current post times start on {start}.")
+        entries = [e for e in entries if not (e["date"] < start and e.get("send_at"))]
+        if not entries:
+            log("Nothing to send.")
+            return 0
     for e in entries:
         acct = config.get_account(base_cfg, e["account"])
         if acct.id in inbox_full:
