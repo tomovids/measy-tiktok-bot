@@ -14297,6 +14297,98 @@
    "status": "FAILED",
    "error": "TikTok error app_version_check_failed: Please notice the user to update their TikTok to the latest version to enable this functionality (log id 202612051600010CDDB578A6FAFDA93579)\nUpdate the TikTok app on your phone (version 31.8 or newer is needed for drafts).",
    "sent_at": "2026-12-05T16:00:01+00:00"
+  },
+  {
+   "date": "2026-12-05",
+   "hook": "5 Aldi Loaded Dinners to Send to Your OH Who Orders In 😂",
+   "subline": "Make them cancel the takeaway 🙌",
+   "title": "5 Aldi Loaded Dinners to Send to Your OH Who Orders In 😂",
+   "caption": "💾 SAVE this for the next time you're about to order a takeaway — weekend sorted 🙌🍔\n\n1. Smoky Bacon & Cheddar Fries\n2. Chilli Beef Nachos Supreme\n3. Tangy BBQ Chicken Jackets\n4. Crispy Halloumi & Sweet Fries\n5. Cheesy Sausage & Bean Jackets\n\nWhich one are you cooking first — fries, nachos or jackets? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #loadedfries #fakeaway",
+   "files": [
+    "card:new-smoky-bacon-cheddar-fries-cb25f-1",
+    "card:new-chilli-beef-nachos-supreme-8a91a-1",
+    "card:new-tangy-bbq-chicken-jackets-459f1-1",
+    "card:new-crispy-halloumi-sweet-fries-e6ded-1",
+    "card:new-cheesy-sausage-bean-jackets-a83da-1"
+   ],
+   "groups": [
+    "new-smoky-bacon-cheddar-fries-cb25f",
+    "new-chilli-beef-nachos-supreme-8a91a",
+    "new-tangy-bbq-chicken-jackets-459f1",
+    "new-crispy-halloumi-sweet-fries-e6ded",
+    "new-cheesy-sausage-bean-jackets-a83da"
+   ],
+   "dishes": [
+    "Smoky Bacon & Cheddar Fries",
+    "Chilli Beef Nachos Supreme",
+    "Tangy BBQ Chicken Jackets",
+    "Crispy Halloumi & Sweet Fries",
+    "Cheesy Sausage & Bean Jackets"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view from the corner of the car park",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    212,
+    580
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "theme": {
+    "collection": "loaded",
+    "angle": "save",
+    "label": "loaded dinners (loaded fries, potatoes, nachos)",
+    "angle_text": "save these for your next {store} shop"
+   },
+   "question": "Which one are you cooking first — fries, nachos or jackets? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Loaded Dinners to Swap Your Takeaway Tonight 😏🍔",
+     "subline": "Big taste, tiny damage 💸",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Dinners Piled High with Cheese & Chips 😋",
+     "subline": "Save these for your next Aldi shop 🛒",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Loaded Jackets, Nachos & Fries for the Weekend 🤤",
+     "subline": "",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners to Send to Your OH Who Orders In 😂",
+     "subline": "Make them cancel the takeaway 🙌",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners — Properly Cheesy, Properly Saucy 😋",
+     "subline": "Save this for a cosy Saturday night 🫶",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-05T16:03:21+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/08.jpg"
+   ],
+   "status": "FAILED",
+   "error": "TikTok error app_version_check_failed: Please notice the user to update their TikTok to the latest version to enable this functionality (log id 2026120516035889AC10FDDDC9D5D0E2AD)\nUpdate the TikTok app on your phone (version 31.8 or newer is needed for drafts).",
+   "sent_at": "2026-12-05T16:03:58+00:00"
   }
  ]
 }
