@@ -31,7 +31,10 @@ RULES = """Invent {n} different dinners for this post: {theme}.
   made with everyday {store} ingredients (chicken, mince, sausages, bacon, ham, salmon, pasta, rice,
   potatoes, cheese, tinned tomatoes, wraps). Someone scrolling should instantly know each dish and want
   it. No niche or pricey ingredients (mussels, cod, mackerel, jackfruit, pork belly, polenta, za'atar,
-  miso, tofu) unless the theme asks for them. Every dish must fit the theme and look amazing in a photo.
+  miso, tofu) unless the theme asks for them. Every dish must fit the theme and look amazing in a photo:
+  golden, cheesy, saucy, sticky or crispy, piled high, the kind of food people stop scrolling for.
+- Quick and low-effort: the account's biggest posts (up to 2M views) were "LAZY dinners ready in 20
+  minutes", so make them easy weeknight food, not projects.
 - Not the same dish as one on the "posted recently" list (a familiar dish with a different twist is
   fine, a renamed copy isn't).
 - Make the {n} varied: different proteins and bases where the theme allows, and no two titles starting
@@ -39,7 +42,7 @@ RULES = """Invent {n} different dinners for this post: {theme}.
 - "title": the dish's full everyday name, the way people say it ("Chicken Fajita Rice Bowl"), never cut
   short ("Stir" for "Stir-Fry"); at most 34 characters, no emoji. "subtitle": at most 40 characters, mouth-watering, no emoji,
   prices or numbers.
-- "serves": 2-4. "prep_mins" + "cook_mins": the whole dish ready in 15-45 minutes. "calories": per
+- "serves": 2-4. "prep_mins" + "cook_mins": the whole dish ready in 15-30 minutes (most around 20). "calories": per
   serving, worked out from the ingredients (don't default to a round number).
 - "ingredients": 6-10 items, each {{"item", "qty", "price"}}. "item": the ingredient name only, lower
   case, no preparation words. "qty": the amount bought or used ({units}) or null for pantry staples.

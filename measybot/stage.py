@@ -93,14 +93,15 @@ def stage(folder: Path, day: date, cover: Image.Image, recipes, promo: Path, wor
 
     slides = [folder / "01.jpg"]
     cover.convert("RGB").save(slides[0], "JPEG", quality=92)
-    for i, r in enumerate(recipes, 2):
+    for r in recipes:
         if r.file.startswith("card:"):
-            from .card import render_for
-            dst = folder / f"{i:02d}.jpg"
-            render_for(r.file).save(dst, "JPEG", quality=92)
-            slides.append(dst)
+            from .card import render_slides
+            for img in render_slides(r.file):          # "viral" style: photo slide + recipe slide
+                dst = folder / f"{len(slides) + 1:02d}.jpg"
+                img.save(dst, "JPEG", quality=92)
+                slides.append(dst)
         else:
-            slides.append(copy_slide(r.path, folder / f"{i:02d}"))
+            slides.append(copy_slide(r.path, folder / f"{len(slides) + 1:02d}"))
     if shop is not None:          # drawn for this post's dishes (card.render_shop)
         slides.append(folder / f"{len(slides) + 1:02d}.jpg")
         shop.convert("RGB").save(slides[-1], "JPEG", quality=92)

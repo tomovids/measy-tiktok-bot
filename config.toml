@@ -2,12 +2,12 @@
 
 [schedule]
 # Measy's drafts: one per time (UK time), sent to the TikTok inbox at that time.
-post_times = ["06:30", "16:00"]
+post_times = ["06:30", "12:00", "16:00"]
 # Each draft arrives in the account's TikTok inbox AT its time: it's built this many minutes before
-# (making the cover and photos takes a few minutes) and held back until the time, then sent. The
+# (making the cover and photos takes a few minutes; all three accounts build at the same times) and held back until the time, then sent. The
 # ticker workflow (.github/workflows/ticker.yml) starts the bot just before each time, because
 # GitHub's own schedule runs late or not at all. A run that's late sends anything overdue at once.
-build_ahead_minutes = 30
+build_ahead_minutes = 40
 timezone = "Europe/London"
 
 [store_rotation]
@@ -15,7 +15,7 @@ timezone = "Europe/London"
 # "rotate" (each store in turn). "smart" picks by results: stores whose posts get more views (the
 # daily stats, state/tuning.json) come up more often, every store still gets at least about 1 post in
 # 8 so it keeps being tested, and an account never uses the same store twice in a row.
-plan = ["smart", "smart"]
+plan = ["smart"]
 
 [picker]
 recipes_per_post = 5
@@ -128,26 +128,28 @@ skies = [
   { weight = 8, text = "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky" },
   { weight = 7, text = "Sunny summer evening, warm light on the facade, pastel sky" },
 ]
+# Close and bold like the account's most-viewed covers: the store and its sign fill the frame.
 angles = [
-  "low angle from the car park looking up at the store",
-  "three-quarter view from the corner of the car park",
-  "straight-on view from across the car park, symmetrical",
-  "low angle close to the entrance, wide lens",
+  "low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+  "three-quarter view close to the store front, the sign large and sharp",
+  "straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+  "low angle close to the entrance, wide lens, the sign towering overhead",
 ]
 hook_font = "fonts/TikTokSans36pt-SemiBold.ttf"
 arrow_font = "fonts/TikTokSans36pt-Bold.ttf"
 emoji_font = "fonts/NotoColorEmoji.ttf"
-hook_size = 62
-subline_size = 50
+hook_size = 80
+subline_size = 58
 # Vertical centre of the caption, as a share of the height (0.5 = middle).
 text_y = 0.47
 max_width = 0.88
 
 [cards]
-# How the recipe slides look: "light" = a big photo, the dish name, ready-in / serves / calories and the
-# price per portion, with the full recipe in the Measy app (much less text); "full" = the whole recipe
-# (ingredients and method) on the slide.
-style = "light"
+# How the recipe slides look: "viral" = two slides per dish, the format of the account's most-viewed
+# posts (up to 2M views, Aug-Sep): a big photo with the price per portion, then the whole recipe
+# (priced ingredients and method), so people SAVE and share it. "light" = only the photo slide, with
+# the full recipe in the Measy app; "full" = only the recipe slide.
+style = "viral"
 # Every post gets 5 brand-new dishes, each with a new AI photo (fresh.py), so no picture is ever posted
 # twice: TikTok hides reused pictures as "unoriginal content". About 25-30c a post in photos. false =
 # pick from the recipe library (its 140 photos get reused).
@@ -233,9 +235,9 @@ id = "mealswithmeasy"
 name = "Meals with Measy"
 handle = "@mealswithmeasy"
 region = "us"
-# US audience, but drafts arrive on UK time like the other accounts: one a day at 16:00 UK (11:00 ET).
+# US audience, but drafts arrive on UK time like the other accounts: 06:30, 12:00 and 16:00 UK.
 timezone = "Europe/London"
-post_times = ["16:00"]
+post_times = ["06:30", "12:00", "16:00"]
 store_plan = ["smart"]
 stores = ["walmart", "aldius", "traderjoes"]
 
@@ -243,8 +245,8 @@ stores = ["walmart", "aldius", "traderjoes"]
 id = "ethaniscookingdaily"
 name = "Ethan Is Cooking Daily"
 handle = "@ethaniscookingdaily"
-# One a day at 12:00, picking the supermarket by results like Measy.
-post_times = ["12:00"]
+# Three a day like the others, picking the supermarket by results like Measy.
+post_times = ["06:30", "12:00", "16:00"]
 store_plan = ["smart"]
 stores = ["tesco", "sainsburys", "asda", "aldi", "lidl"]
 

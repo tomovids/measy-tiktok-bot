@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 
 from . import config
 
-BACKUP_AFTER_MIN = 22         # second start, this long after the first (8 min before the time if 30 ahead)
+BACKUP_AFTER_MIN = 22         # second start, this long after the first (18 min before the time if 40 ahead)
 CATCH_UP_MIN = 60             # hourly check in between
 QUIET_AFTER_START_MIN = 45    # no hourly check this soon after a start at a post time
 

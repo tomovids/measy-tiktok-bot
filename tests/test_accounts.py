@@ -36,7 +36,7 @@ def test_second_account_has_its_own_files(cfg, restore_account):
 
 def test_account_settings(cfg):
     acfg = config.account_cfg(cfg, config.get_account(cfg, "ethaniscookingdaily"))
-    assert acfg["schedule"]["post_times"] == ["12:00"]
+    assert acfg["schedule"]["post_times"] == ["06:30", "12:00", "16:00"]
     assert acfg["store_rotation"]["plan"] == ["smart"]
     assert {s.id for s in stores.load(acfg)} == {"tesco", "sainsburys", "asda", "aldi", "lidl"}
     assert acfg["account"]["primary"] is False
@@ -91,7 +91,7 @@ def test_us_account(cfg):
     acfg = config.account_cfg(cfg, config.get_account(cfg, "mealswithmeasy"))
     assert acfg["region"]["id"] == "us" and acfg["region"]["currency"] == "$"
     assert acfg["schedule"]["timezone"] == "Europe/London"          # drafts on UK time
-    assert acfg["schedule"]["post_times"] == ["16:00"]
+    assert acfg["schedule"]["post_times"] == ["06:30", "12:00", "16:00"]
     assert [s.id for s in stores.load(acfg)] == ["walmart", "aldius", "traderjoes"]
     assert "#ukfood" not in acfg["caption"]["hashtags"]
     assert "parking lot" in acfg["cover"]["prompt"]
@@ -131,7 +131,7 @@ def test_one_dashboard_for_every_account(cfg):
     assert [a["id"] for a in data["accounts"]] == ["measy", "mealswithmeasy", "ethaniscookingdaily"]
     us = data["accounts"][1]
     assert us["currency"] == "$" and us["region"] == "us"
-    assert us["drafts"]["times"] == ["16:00"]
+    assert us["drafts"]["times"] == ["06:30", "12:00", "16:00"]
     assert config.HISTORY_FILE == config.STATE / "history.json"      # back on the first account
 
 
@@ -231,7 +231,7 @@ def test_each_draft_is_built_just_before_its_time_and_sent_at_it(cfg, monkeypatc
 
 
 def test_every_account_gets_its_draft_at_its_own_time(cfg, monkeypatch, restore_account):
-    """Measy 06:30 and 16:00, @mealswithmeasy 16:00, Ethan 12:00 (UK): each one is built 30 minutes
+    """Every account: 06:30, 12:00 and 16:00 (UK), three a day. Each one is built 40 minutes
     before and sent at the time, never the evening before."""
     import argparse
     from datetime import datetime, timedelta
@@ -245,9 +245,9 @@ def test_every_account_gets_its_draft_at_its_own_time(cfg, monkeypatch, restore_
         assert m.build_due(args, acfg, acct, hists) == [], acct.id      # nothing the evening before
         for i, t in enumerate(acfg["schedule"]["post_times"]):
             at = datetime.fromisoformat(f"2026-11-30T{t}:00+00:00")          # UK = UTC in winter
-            m, made = _fake_build(monkeypatch, (at - timedelta(minutes=31)).isoformat())
+            m, made = _fake_build(monkeypatch, (at - timedelta(minutes=41)).isoformat())
             assert m.build_due(args, acfg, acct, hists) == [], (acct.id, t)
-            m, made = _fake_build(monkeypatch, (at - timedelta(minutes=29)).isoformat())
+            m, made = _fake_build(monkeypatch, (at - timedelta(minutes=39)).isoformat())
             out = m.build_due(args, acfg, acct, hists)
             assert [(e["post"], e["send_at"]) for e in out] == [(f"2026-11-30-{i + 1}", at.isoformat())], acct.id
 
@@ -269,5 +269,5 @@ def test_ticker_starts_the_bot_just_before_every_post_time(cfg):
     from measybot import ticker
     start = datetime(2026, 11, 30, 0, 0, tzinfo=timezone.utc)
     moments = [f"{t:%H:%M}" for t, why in ticker.plan(cfg, start, 24 * 60) if why == "post time"]
-    # 06:30 (Measy), 12:00 (Ethan), 16:00 (Measy and @mealswithmeasy): 30 and 8 minutes before
-    assert moments == ["06:00", "06:22", "11:30", "11:52", "15:30", "15:52"]
+    # 06:30, 12:00 and 16:00 on every account: 40 and 18 minutes before
+    assert moments == ["05:50", "06:12", "11:20", "11:42", "15:20", "15:42"]

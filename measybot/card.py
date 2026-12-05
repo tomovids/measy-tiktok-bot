@@ -360,9 +360,9 @@ LIGHT_PHOTO_H = 1330      # full-bleed photo at the top
 LIGHT_PANEL_TOP = 1250    # the cream panel overlaps the photo a little
 
 
-def render_light(r: CardRecipe, photo: Image.Image) -> Image.Image:
+def render_light(r: CardRecipe, photo: Image.Image, footer: str = "full recipe in the app") -> Image.Image:
     """A big full-bleed photo, the dish name, three quick facts and the price; the full recipe is in
-    the app. Far less to read than the full card."""
+    the app (or, in the "viral" style, on the next slide). Far less to read than the full card."""
     img = Image.new("RGB", (W, H), CREAM)
     p = photo.convert("RGB")
     scale = max(W / p.width, LIGHT_PHOTO_H / p.height)
@@ -410,16 +410,24 @@ def render_light(r: CardRecipe, photo: Image.Image) -> Image.Image:
 
     foot = H - 70
     _logo(img, M, foot - 62, 70)
-    d.text((W - M, foot - 12), "full recipe in the app", font=font(CAVEAT, 50), fill=GREEN, anchor="rs")
+    d.text((W - M, foot - 12), footer, font=font(CAVEAT, 50), fill=GREEN, anchor="rs")
     return img
 
 
 def render_for(file: str, style: str | None = None) -> Image.Image:
     """Draws the card for a picked recipe whose file is 'card:<dish>-<n>', in the [cards] style
     from config.toml: "light" (photo, name, quick facts) or "full" (the whole recipe)."""
+    return render_slides(file, style)[0]
+
+
+def render_slides(file: str, style: str | None = None) -> list[Image.Image]:
+    """The slides for one dish. "viral" (the format of the account's most-viewed posts, up to 2M
+    views): the big photo with the price, then the whole recipe, so the post is worth saving."""
     style = style or config.load_config().get("cards", {}).get("style", "full")
-    draw = render_light if style == "light" else render
-    return draw(*load_card(file))
+    r, photo = load_card(file)
+    if style == "viral":
+        return [render_light(r, photo, footer="swipe for the full recipe"), render(r, photo)]
+    return [(render_light if style == "light" else render)(r, photo)]
 
 
 def load_card(file: str) -> tuple[CardRecipe, Image.Image]:

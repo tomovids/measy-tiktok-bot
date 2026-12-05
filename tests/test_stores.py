@@ -25,7 +25,7 @@ def test_smart_picks_better_stores_more_but_tests_them_all(cfg):
     """Measy's stores are picked by results: the best one most often, every one still tested,
     never the same store twice in a row."""
     from collections import Counter
-    assert cfg["store_rotation"]["plan"] == ["smart", "smart"]
+    assert cfg["store_rotation"]["plan"] == ["smart"]
     mults = {"aldi": 1.5, "tesco": 1.2, "lidl": 1.0, "asda": 0.8, "sainsburys": 0.8}
     hist, picks = History(), []
     for d in range(400):
