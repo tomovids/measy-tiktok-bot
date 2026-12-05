@@ -239,6 +239,7 @@ def test_every_account_gets_its_draft_at_its_own_time(cfg, monkeypatch, restore_
     for acct in config.accounts(cfg):
         m, made = _fake_build(monkeypatch, "2026-11-29T18:10:00+00:00")
         acfg = m.switch(acct, cfg)
+        acfg["schedule"].pop("schedule_from", None)
         hists = {a.id: History() for a in config.accounts(cfg)}
         for _ in acfg["schedule"]["post_times"]:
             hists[acct.id].add({"date": "2026-11-29", "status": SENT})
@@ -271,3 +272,19 @@ def test_ticker_starts_the_bot_just_before_every_post_time(cfg):
     moments = [f"{t:%H:%M}" for t, why in ticker.plan(cfg, start, 24 * 60) if why == "post time"]
     # 06:30, 12:00 and 16:00 on every account: 40 and 18 minutes before
     assert moments == ["05:50", "06:12", "11:20", "11:42", "15:20", "15:42"]
+
+
+def test_days_before_the_schedule_start_are_not_made_up(cfg, monkeypatch, restore_account):
+    """Going to three a day on 6 Dec: 5 Dec isn't "missing" its extra drafts."""
+    import argparse
+    args = argparse.Namespace(date=None, force=False, again=False, slot=None)
+    m, made = _fake_build(monkeypatch, "2026-12-05T19:02:00+00:00")
+    acct = config.get_account(cfg, "ethaniscookingdaily")
+    acfg = m.switch(acct, cfg)
+    assert acfg["schedule"]["schedule_from"] == "2026-12-06"
+    hists = {a.id: History() for a in config.accounts(cfg)}
+    hists[acct.id].add({"date": "2026-12-05", "status": SENT})
+    assert m.build_due(args, acfg, acct, hists) == []
+    m, made = _fake_build(monkeypatch, "2026-12-06T05:51:00+00:00")       # tomorrow's 06:30 is built
+    assert [e["post"] for e in m.build_due(args, acfg, acct, hists)] == ["2026-12-06-1"]
+
