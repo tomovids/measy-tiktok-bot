@@ -14123,6 +14123,93 @@
    "publish_id": "p_inbox_url~v2.7715479255584507906",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-04T16:00:13+00:00"
+  },
+  {
+   "date": "2026-12-05",
+   "hook": "5 Aldi Quesadillas & Wraps That Stretch Your Shop 💸",
+   "subline": "Feed more, spend less 🛒",
+   "title": "5 Aldi Quesadillas & Wraps That Stretch Your Shop 💸",
+   "caption": "💾 SAVE this for the weekend when the takeaway temptation hits 😭🍜\n\n1. Cheesy Tex-Mex Beef Quesadillas\n2. Honey Mustard Chicken Flatbreads\n3. Crispy Bacon & Cheddar Wraps\n4. Smoky Salmon & Spinach Quesadillas\n5. Sausage, Pepper & Onion Flatbread\n\nWhich one are you trying first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #wraps #flatbread",
+   "files": [
+    "card:new-cheesy-tex-mex-beef-quesadillas-d4f5c-1",
+    "card:new-honey-mustard-chicken-flatbreads-66381-1",
+    "card:new-crispy-bacon-cheddar-wraps-dd9dc-1",
+    "card:new-smoky-salmon-spinach-quesadillas-7ded0-1",
+    "card:new-sausage-pepper-onion-flatbread-1562e-1"
+   ],
+   "groups": [
+    "new-cheesy-tex-mex-beef-quesadillas-d4f5c",
+    "new-honey-mustard-chicken-flatbreads-66381",
+    "new-crispy-bacon-cheddar-wraps-dd9dc",
+    "new-smoky-salmon-spinach-quesadillas-7ded0",
+    "new-sausage-pepper-onion-flatbread-1562e"
+   ],
+   "dishes": [
+    "Cheesy Tex-Mex Beef Quesadillas",
+    "Honey Mustard Chicken Flatbreads",
+    "Crispy Bacon & Cheddar Wraps",
+    "Smoky Salmon & Spinach Quesadillas",
+    "Sausage, Pepper & Onion Flatbread"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on view from across the car park, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    480,
+    816
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "theme": {
+    "collection": "handheld",
+    "angle": "weekly-shop",
+    "label": "wraps, flatbreads and quesadillas",
+    "angle_text": "plan your weekly {store} shop around these"
+   },
+   "question": "Which one are you trying first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Flatbreads That Feel EXPENSIVE 😋",
+     "subline": "Fancy-feel, tiny damage 🛒",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Quesadillas to Send Your OH 😂",
+     "subline": "Your group chat will thank you 🧀",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi Flatbreads to Plan Into Your Weekly Shop 🛒",
+     "subline": "Weekly dinners, zero moaning 😏",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Aldi Quesadillas & Wraps That Stretch Your Shop 💸",
+     "subline": "Feed more, spend less 🛒",
+     "score": 9.0
+    }
+   ],
+   "built_at": "2026-12-05T06:02:55+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-1/08.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7715703175130466326",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-05T06:30:13+00:00"
   }
  ]
 }
