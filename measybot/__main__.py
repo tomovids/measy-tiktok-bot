@@ -16,7 +16,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import catalogue, config, stage, tokens
+from . import catalogue, config, notify, stage, tokens
 from .config import ConfigError, load_config, load_dotenv, secret
 from .history import SENT, History
 from .openai_api import OpenAI, OpenAIError
@@ -200,6 +200,13 @@ def build_due(args, cfg: dict, acct: config.Account, hists: dict[str, History]) 
 MAX_HOLD_MIN = 60
 
 
+def draft_time(entry: dict, cfg: dict) -> str:
+    """The draft's post time in the account's time zone ("12:00"), or its name for test drafts."""
+    if not entry.get("send_at"):
+        return "test"
+    return datetime.fromisoformat(entry["send_at"]).astimezone(ZoneInfo(cfg["schedule"]["timezone"])).strftime("%H:%M")
+
+
 def hold_until(send_at: str | None, who: str, now=None, sleep=time.sleep) -> None:
     """Waits until a draft's time (send_at, UTC) so it lands in the inbox at its time, not early.
     Overdue drafts go straight away; never waits more than MAX_HOLD_MIN."""
@@ -247,9 +254,14 @@ def cmd_send(args, base_cfg) -> int:
         cfg = switch(acct, base_cfg)
         hold_until(e.get("send_at"), label(acct))
         log(f"\n== Sending to {label(acct)} ==")
+        when = draft_time(e, cfg)
+        post = {}
         try:
             post = stage.load_post(stage.post_folder(date.fromisoformat(e["date"]), name=e["post"]))
             send_post(post, cfg, History.load(), tt, key, log=log)
+            notify.send(f"{label(acct)}: {when} draft is in the inbox",
+                        f"{post.get('hook', '')}\n\nOpen {label(acct)} in TikTok, add a sound and post it.",
+                        tags="white_check_mark", log=log)
         except (TikTokError, tokens.TokenError, FileNotFoundError) as err:
             if "too_many_pending" in str(err):
                 # not a fault: the account has 5 drafts waiting. The bot retries later and the
@@ -257,8 +269,14 @@ def cmd_send(args, base_cfg) -> int:
                 inbox_full.add(acct.id)
                 log(f"::warning::{label(acct)}: TikTok's inbox is full (5 drafts waiting). Post or delete "
                     "some in TikTok; the bot tries again in 2 hours.")
+                notify.send(f"{label(acct)}: inbox full, {when} draft not sent",
+                            f"5 drafts are waiting in {label(acct)}'s TikTok inbox. Post or delete some; "
+                            "the bot tries again in about 2 hours.", tags="warning", priority="high", log=log)
                 continue
             log(f"ERROR sending to {label(acct)}: {err}")
+            notify.send(f"{label(acct)}: {when} draft FAILED",
+                        f"{post.get('hook', e['post'])}\n\n{str(err).splitlines()[0][:300]}\n"
+                        "The bot tries again on its next check.", tags="x", priority="high", log=log)
             failed += 1
     return 1 if failed else 0
 

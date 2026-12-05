@@ -288,3 +288,34 @@ def test_days_before_the_schedule_start_are_not_made_up(cfg, monkeypatch, restor
     m, made = _fake_build(monkeypatch, "2026-12-06T05:51:00+00:00")       # tomorrow's 06:30 is built
     assert [e["post"] for e in m.build_due(args, acfg, acct, hists)] == ["2026-12-06-1"]
 
+
+
+def test_phone_notification():
+    from measybot import notify
+
+    class Http:
+        def __init__(self):
+            self.calls = []
+
+        def post(self, url, data, headers, timeout):
+            self.calls.append((url, data.decode(), headers))
+
+            class R:
+                def raise_for_status(self):
+                    pass
+            return R()
+
+    http = Http()
+    assert notify.send("Measy: 12:00 draft is in the inbox 😋", "5 Aldi dinners 🛒", topic="", http=http) is False
+    assert notify.send("Measy: 12:00 draft is in the inbox 😋", "5 Aldi dinners 🛒", tags="white_check_mark",
+                       topic="abc", http=http) is True
+    url, body, headers = http.calls[0]
+    assert url == "https://ntfy.sh/abc" and body == "5 Aldi dinners 🛒"
+    assert headers["Title"] == "Measy: 12:00 draft is in the inbox"      # no emoji in headers
+
+
+def test_draft_time_is_the_post_time_in_uk_time(cfg):
+    import measybot.__main__ as m
+    assert m.draft_time({"send_at": "2026-07-01T11:00:00+00:00"}, cfg) == "12:00"     # BST
+    assert m.draft_time({"send_at": "2026-12-06T12:00:00+00:00"}, cfg) == "12:00"
+    assert m.draft_time({}, cfg) == "test"
