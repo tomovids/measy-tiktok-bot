@@ -1,5 +1,6 @@
 import copy
 import random
+from datetime import date, timedelta
 
 import pytest
 
@@ -14,14 +15,39 @@ FIVE = [Recipe(f"{i}.webp", f"Dish {i}", f"dish-{i}", "chicken", "rice", "GBP", 
 
 @pytest.fixture
 def tester_cfg(cfg):
-    """A plan with a tester slot (Measy is all Aldi now; the rotation still works for plans that use it)."""
+    """A plan with a tester slot (accounts use "smart" now; the rotation still works for plans that use it)."""
     c = copy.deepcopy(cfg)
     c["store_rotation"]["plan"] = ["aldi", "rotate", "aldi"]
     return c
 
 
-def test_measy_is_all_aldi(cfg):
-    assert [stores.choose(History(), cfg, random.Random(1), i).id for i in range(2)] == ["aldi", "aldi"]
+def test_smart_picks_better_stores_more_but_tests_them_all(cfg):
+    """Measy's stores are picked by results: the best one most often, every one still tested,
+    never the same store twice in a row."""
+    from collections import Counter
+    assert cfg["store_rotation"]["plan"] == ["smart", "smart"]
+    mults = {"aldi": 1.5, "tesco": 1.2, "lidl": 1.0, "asda": 0.8, "sainsburys": 0.8}
+    hist, picks = History(), []
+    for d in range(400):
+        s = stores.choose(hist, cfg, random.Random(d), d % 2, mults=mults)
+        if picks:
+            assert s.id != picks[-1]
+        picks.append(s.id)
+        day = date(2026, 1, 1) + timedelta(days=d // 2)
+        hist.add({"date": day.isoformat(), "sent_at": f"{day}T{6 + 10 * (d % 2):02d}:30", "store": s.id,
+                  "status": SENT})
+    n = Counter(picks)
+    assert n.most_common(1)[0][0] == "aldi"
+    assert set(n) == {"aldi", "tesco", "lidl", "asda", "sainsburys"}
+    assert min(n.values()) >= 0.08 * len(picks)
+
+
+def test_smart_weights_have_a_floor():
+    pool = [stores.Store(i, i, "", [i]) for i in ("a", "b", "c")]
+    w = stores.smart_weights(pool, {"a": 2.0, "b": 0.5, "c": 0.5})
+    assert abs(sum(w.values()) - 1) < 1e-9
+    assert w["a"] > w["b"] and min(w.values()) >= stores.SMART_FLOOR - 1e-9
+    assert stores.smart_weights(pool, {}) == {"a": 1 / 3, "b": 1 / 3, "c": 1 / 3}
 
 
 def test_plan_two_aldi_one_tester(tester_cfg):

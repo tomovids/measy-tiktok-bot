@@ -2,7 +2,9 @@
 
 The recipe cards stay the same for every store; the hook, the cover's store front and the
 hashtags change. Stores without `price_claims` get no £ claims in their hooks (the card prices
-are Aldi prices). The stores take turns: the one posted about longest ago goes next.
+are Aldi prices). With plan "smart" (the default) each post's store is picked by results: stores
+whose posts get more views (state/tuning.json, "store") come up more often, but every store keeps
+a share so it's still being tested, and an account doesn't use the same store twice in a row.
 """
 from __future__ import annotations
 
@@ -49,24 +51,55 @@ def by_id(cfg: dict, store_id: str) -> Store:
     return next((s for s in load(cfg) if s.id == store_id), default())
 
 
+SMART_FLOOR = 0.12      # every store keeps at least this share of posts, so it keeps being tested
+
+
+def smart_weights(stores: list[Store], mults: dict[str, float]) -> dict[str, float]:
+    """Each store's chance: its view multiplier (relative to the others) squared, with a floor."""
+    m = {s.id: float(mults.get(s.id, 1.0)) for s in stores}
+    mean = sum(m.values()) / len(m)
+    w = {k: (v / mean) ** 2 for k, v in m.items()}
+    total = sum(w.values())
+    w = {k: v / total for k, v in w.items()}
+    floored: set[str] = set()
+    while True:     # stores under the floor get exactly the floor; the rest share what's left
+        low = {k for k, v in w.items() if k not in floored and v < SMART_FLOOR}
+        if not low or len(floored | low) == len(w):
+            break
+        floored |= low
+        rest = {k: v for k, v in w.items() if k not in floored}
+        share = 1 - SMART_FLOOR * len(floored)
+        total = sum(rest.values())
+        w = {k: (SMART_FLOOR if k in floored else rest[k] / total * share) for k in w}
+    return w
+
+
 def choose(hist: History, cfg: dict, rng: random.Random, index: int = 0,
-           taken: set[str] | frozenset = frozenset()) -> Store:
+           taken: set[str] | frozenset = frozenset(), mults: dict[str, float] | None = None) -> Store:
     """The store for the day's post number `index` (0-based) from [store_rotation] plan.
 
-    A fixed id gives that store; "rotate" (or no plan) gives the next store in turn: the one whose
-    last post is oldest, never-used first, from the stores the plan doesn't fix. `taken`: stores
-    another account already posted about today; "rotate" picks one of those only if nothing else is left.
+    A fixed id gives that store. "smart" picks by results (`mults`: store id -> view multiplier
+    from tuning): better stores more often, every store at least SMART_FLOOR of the time, never
+    the store this account used last. "rotate" gives the next store in turn: the one whose last
+    post is oldest, never-used first, from the stores the plan doesn't fix. `taken`: stores
+    another account already posted about today, used only if nothing else is left.
     """
     stores = load(cfg)
     plan = cfg.get("store_rotation", {}).get("plan") or []
-    entry = plan[index % len(plan)] if plan else "rotate"
-    if entry != "rotate":
+    entry = plan[index % len(plan)] if plan else "smart"
+    if entry not in ("rotate", "smart"):
         return by_id(cfg, entry)
-    fixed = {e for e in plan if e != "rotate"}
+    fixed = {e for e in plan if e not in ("rotate", "smart")}
     stores = [s for s in stores if s.id not in fixed] or stores
     # scheduled posts only: test drafts never shift the rotation
     posts = sorted((p for p in hist.accepted() if not p.get("extra")),
                    key=lambda p: (p["date"], p.get("sent_at", "")))
+    if entry == "smart":
+        pool = [s for s in stores if s.id not in taken] or stores
+        if len(pool) > 2 and posts:
+            pool = [s for s in pool if s.id != posts[-1].get("store")] or pool
+        w = smart_weights(pool, mults or {})
+        return rng.choices(pool, weights=[w[s.id] for s in pool])[0]
     last = {}
     for i, p in enumerate(posts):
         last[p.get("store", "aldi")] = i

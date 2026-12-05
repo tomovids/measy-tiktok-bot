@@ -11,10 +11,11 @@ build_ahead_minutes = 30
 timezone = "Europe/London"
 
 [store_rotation]
-# Which supermarket each of the day's posts is about, in post_times order: a store id, or "rotate"
-# = the next of the other stores in turn (Tesco, Sainsbury's, Asda, Lidl). Aldi drives the traffic,
-# so both of Measy's posts are Aldi.
-plan = ["aldi", "aldi"]
+# Which supermarket each of the day's posts is about, in post_times order: "smart", a store id, or
+# "rotate" (each store in turn). "smart" picks by results: stores whose posts get more views (the
+# daily stats, state/tuning.json) come up more often, every store still gets at least about 1 post in
+# 8 so it keeps being tested, and an account never uses the same store twice in a row.
+plan = ["smart", "smart"]
 
 [picker]
 recipes_per_post = 5
@@ -235,16 +236,16 @@ region = "us"
 # US audience, but drafts arrive on UK time like the other accounts: one a day at 16:00 UK (11:00 ET).
 timezone = "Europe/London"
 post_times = ["16:00"]
-store_plan = ["rotate"]
+store_plan = ["smart"]
 stores = ["walmart", "aldius", "traderjoes"]
 
 [[accounts]]
 id = "ethaniscookingdaily"
 name = "Ethan Is Cooking Daily"
 handle = "@ethaniscookingdaily"
-# One a day at 12:00, Aldi like Measy (Aldi drives the traffic).
+# One a day at 12:00, picking the supermarket by results like Measy.
 post_times = ["12:00"]
-store_plan = ["aldi"]
+store_plan = ["smart"]
 stores = ["tesco", "sainsburys", "asda", "aldi", "lidl"]
 
 # ---- US audience (accounts with region = "us") --------------------------------------------------

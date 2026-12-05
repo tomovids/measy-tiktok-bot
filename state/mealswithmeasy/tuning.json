@@ -349,6 +349,23 @@
     "posts": 1,
     "avg_ratio": 0.83
    }
+  },
+  "store": {
+   "walmart": {
+    "mult": 1.21,
+    "posts": 24,
+    "avg_ratio": 1.23
+   },
+   "aldius": {
+    "mult": 1.82,
+    "posts": 26,
+    "avg_ratio": 1.92
+   },
+   "traderjoes": {
+    "mult": 1.34,
+    "posts": 24,
+    "avg_ratio": 1.38
+   }
   }
  },
  "top_hooks": [

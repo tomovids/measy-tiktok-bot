@@ -33,7 +33,7 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
                 for g in p.get("groups") or []:
                     avoid[g] = min(ago, avoid.get(g, ago))
         other_hooks += h.recent_hooks(30)
-    store = stores.choose(hist, cfg, random.Random(f"{seed}/store"), index, taken)
+    store = stores.choose(hist, cfg, random.Random(f"{seed}/store"), index, taken, tuning.store_mults())
     dish_tags = tags.all_tags()
     boost = tuning.for_post(random.Random(f"{seed}/tune"))
     theme = themes.choose(day, slot, hist, dish_tags, cfg, random.Random(f"{seed}/theme"), boost=boost,

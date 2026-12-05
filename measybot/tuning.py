@@ -4,8 +4,9 @@ Each scored post (views at 3 days old vs the median of the last 30) feeds a mult
 theme collection, angle and lead dish: the average score, pulled towards 1.0 by a prior of
 `prior_posts` imaginary average posts so one lucky post can't swing it, clamped to 0.5x-2x.
 Nothing changes until `min_posts` posts have been scored. `explore` of posts (1 in 4) ignore the
-tuning so new ideas keep getting tried. Supermarkets are reported, not tuned: they follow the
-fixed test rotation. The best new hooks become examples for the writer.
+tuning so new ideas keep getting tried. Supermarkets get a multiplier too: the "smart" store
+picker (stores.py) uses it for every post, so better stores come up more often while every store
+keeps being tested. The best new hooks become examples for the writer.
 """
 from __future__ import annotations
 
@@ -16,7 +17,7 @@ from pathlib import Path
 
 from . import config, stats
 
-DIMENSIONS = {"collection": "collection", "angle": "angle", "lead": "lead"}
+DIMENSIONS = {"collection": "collection", "angle": "angle", "lead": "lead", "store": "store"}
 
 
 def defaults(cfg: dict) -> dict:
@@ -58,6 +59,12 @@ def load() -> dict:
 def save(t: dict) -> None:
     config.TUNING_FILE.parent.mkdir(parents=True, exist_ok=True)
     config.TUNING_FILE.write_text(json.dumps(t, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def store_mults(t: dict | None = None) -> dict[str, float]:
+    """Store id -> view multiplier, for the store picker (always used, exploring or not)."""
+    t = t if t is not None else load()
+    return {n: v["mult"] for n, v in t.get("multipliers", {}).get("store", {}).items()}
 
 
 def for_post(rng: random.Random, t: dict | None = None) -> dict:

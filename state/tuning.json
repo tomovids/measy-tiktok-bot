@@ -419,6 +419,33 @@
     "posts": 1,
     "avg_ratio": 0.79
    }
+  },
+  "store": {
+   "aldi": {
+    "mult": 1.68,
+    "posts": 58,
+    "avg_ratio": 1.71
+   },
+   "sainsburys": {
+    "mult": 1.02,
+    "posts": 6,
+    "avg_ratio": 1.03
+   },
+   "asda": {
+    "mult": 0.81,
+    "posts": 7,
+    "avg_ratio": 0.73
+   },
+   "lidl": {
+    "mult": 1.0,
+    "posts": 5,
+    "avg_ratio": 1.0
+   },
+   "tesco": {
+    "mult": 1.12,
+    "posts": 7,
+    "avg_ratio": 1.17
+   }
   }
  },
  "top_hooks": [

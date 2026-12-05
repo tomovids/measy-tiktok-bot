@@ -37,7 +37,7 @@ def test_second_account_has_its_own_files(cfg, restore_account):
 def test_account_settings(cfg):
     acfg = config.account_cfg(cfg, config.get_account(cfg, "ethaniscookingdaily"))
     assert acfg["schedule"]["post_times"] == ["12:00"]
-    assert acfg["store_rotation"]["plan"] == ["aldi"]
+    assert acfg["store_rotation"]["plan"] == ["smart"]
     assert {s.id for s in stores.load(acfg)} == {"tesco", "sainsburys", "asda", "aldi", "lidl"}
     assert acfg["account"]["primary"] is False
     # the first account is unchanged
@@ -51,9 +51,17 @@ def test_unknown_account(cfg):
         config.get_account(cfg, "nobody")
 
 
-def test_ethan_leans_on_aldi_and_tests_other_stores(cfg):
+def test_ethan_picks_by_results_and_skips_measys_store(cfg):
     acfg = config.account_cfg(cfg, config.get_account(cfg, "ethaniscookingdaily"))
-    assert stores.choose(History(), acfg, random.Random(1), 0).id == "aldi"
+    hist = History()
+    hist.add({"date": "2026-10-01", "store": "aldi", "status": SENT})
+    for d in range(30):
+        s = stores.choose(hist, acfg, random.Random(d), 0, taken={"tesco"}, mults={"lidl": 1.3})
+        assert s.id not in {"aldi", "tesco"}          # not its last store, not Measy's today
+
+
+def test_rotate_plan_still_works(cfg):
+    acfg = config.account_cfg(cfg, config.get_account(cfg, "ethaniscookingdaily"))
     acfg["store_rotation"]["plan"] = ["aldi", "rotate"]          # with a tester slot, it rotates
     hist = History()
     tested = []
