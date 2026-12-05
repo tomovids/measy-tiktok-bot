@@ -14389,6 +14389,103 @@
    "status": "FAILED",
    "error": "TikTok error app_version_check_failed: Please notice the user to update their TikTok to the latest version to enable this functionality (log id 2026120516035889AC10FDDDC9D5D0E2AD)\nUpdate the TikTok app on your phone (version 31.8 or newer is needed for drafts).",
    "sent_at": "2026-12-05T16:03:58+00:00"
+  },
+  {
+   "date": "2026-12-05",
+   "hook": "5 Aldi Loaded Dinners that ditch the delivery fee 💸",
+   "subline": "Save a tenner, eat better 😳",
+   "title": "5 Aldi Loaded Dinners that ditch the delivery fee 💸",
+   "caption": "💾 SAVE this for your next Aldi shop — loaded dinners when you can't be bothered 😩🛒\n\n1. Crunchy Bacon Jacket Potatoes\n2. Sizzling Chicken Nachos\n3. Honey Soy Salmon Jackets\n4. Fiery Bean & Halloumi Nachos\n5. Loaded Tex-Mex Chicken Nachos\n\nWhich one are you making for Saturday tea? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #loadedfries #fakeaway",
+   "files": [
+    "card:new-crunchy-bacon-jacket-potatoes-02c7c-1",
+    "card:new-sizzling-chicken-nachos-384b8-1",
+    "card:new-honey-soy-salmon-jackets-8d27c-1",
+    "card:new-fiery-bean-halloumi-nachos-03ac7-1",
+    "card:new-loaded-tex-mex-chicken-nachos-64047-1"
+   ],
+   "groups": [
+    "new-crunchy-bacon-jacket-potatoes-02c7c",
+    "new-sizzling-chicken-nachos-384b8",
+    "new-honey-soy-salmon-jackets-8d27c",
+    "new-fiery-bean-halloumi-nachos-03ac7",
+    "new-loaded-tex-mex-chicken-nachos-64047"
+   ],
+   "dishes": [
+    "Crunchy Bacon Jacket Potatoes",
+    "Sizzling Chicken Nachos",
+    "Honey Soy Salmon Jackets",
+    "Fiery Bean & Halloumi Nachos",
+    "Loaded Tex-Mex Chicken Nachos"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view from the corner of the car park",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1276,
+    1444
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "theme": {
+    "collection": "loaded",
+    "angle": "save",
+    "label": "loaded dinners (loaded fries, potatoes, nachos)",
+    "angle_text": "save these for your next {store} shop"
+   },
+   "question": "Which one are you making for Saturday tea? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi LOADED dinners to stop you ordering a takeaway 😏",
+     "subline": "Big flavour, tiny damage 👀",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi Loaded Jacket & Nacho dinners for Properly LAZY nights 😴",
+     "subline": "Feed the flat without drama 🙌",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners that ditch the delivery fee 💸",
+     "subline": "Save a tenner, eat better 😳",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners — SEND to the mate who orders in 😂",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners with proper takeaway vibes 🤤",
+     "subline": "Big, saucy, and ready for tea 🧀",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners to pull together this weekend ⏰",
+     "subline": "Perfect for a lazy Saturday night 😴",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-05T16:59:35+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-05-2/08.jpg"
+   ],
+   "status": "FAILED",
+   "error": "TikTok error app_version_check_failed: Please notice the user to update their TikTok to the latest version to enable this functionality (log id 20261205170016A0BEE4C24A5B27C25BDA)\nUpdate the TikTok app on your phone (version 31.8 or newer is needed for drafts).",
+   "sent_at": "2026-12-05T17:00:17+00:00"
   }
  ]
 }
