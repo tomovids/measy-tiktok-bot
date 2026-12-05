@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 82,
+ "scored_posts": 83,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -66,9 +66,9 @@
     "avg_ratio": 1.67
    },
    "veggie": {
-    "mult": 0.86,
-    "posts": 2,
-    "avg_ratio": 0.66
+    "mult": 0.97,
+    "posts": 3,
+    "avg_ratio": 0.94
    },
    "asian": {
     "mult": 0.97,
@@ -154,8 +154,8 @@
    },
    "no-idea": {
     "mult": 1.49,
-    "posts": 7,
-    "avg_ratio": 1.69
+    "posts": 8,
+    "avg_ratio": 1.67
    },
    "students": {
     "mult": 1.0,
@@ -220,9 +220,9 @@
     "avg_ratio": 2.12
    },
    "crispy-bean-quesadillas": {
-    "mult": 1.3,
-    "posts": 1,
-    "avg_ratio": 2.19
+    "mult": 1.34,
+    "posts": 2,
+    "avg_ratio": 1.85
    },
    "cheesy-bbq-pulled-chicken-nachos": {
     "mult": 1.17,
