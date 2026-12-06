@@ -9021,6 +9021,98 @@
    "publish_id": "p_inbox_url~v2.7716074544989227030",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-06T06:30:41+00:00"
+  },
+  {
+   "date": "2026-12-06",
+   "hook": "5 Tesco Italian Dinners for When You're Skint Till Payday 😭💸",
+   "subline": "Big flavour, tiny faff 👀",
+   "title": "5 Tesco Italian Dinners for When You're Skint Till Payday 😭💸",
+   "caption": "💾 SAVE this for the week before payday 😭💸\n\n1. Baked Ham, Tomato & Mozzarella Orzo\n2. Smoky Chorizo Tomato Gnocchi\n3. Creamy Lemon Salmon Penne\n4. Sausage, Tomato & Mozzarella Gnocchi Bake\n5. Crispy Bacon & Spinach Carbonara Orzo\n\nWhich one are you cooking first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#tesco #tescouk #tescofinds #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:new-baked-ham-tomato-mozzarella-orzo-c29f5-1",
+    "card:new-smoky-chorizo-tomato-gnocchi-a2202-1",
+    "card:new-creamy-lemon-salmon-penne-c03ba-1",
+    "card:new-sausage-tomato-mozzarella-gnocchi-bake-bd1f9-1",
+    "card:new-crispy-bacon-spinach-carbonara-orzo-b06f9-1"
+   ],
+   "groups": [
+    "new-baked-ham-tomato-mozzarella-orzo-c29f5",
+    "new-smoky-chorizo-tomato-gnocchi-a2202",
+    "new-creamy-lemon-salmon-penne-c03ba",
+    "new-sausage-tomato-mozzarella-gnocchi-bake-bd1f9",
+    "new-crispy-bacon-spinach-carbonara-orzo-b06f9"
+   ],
+   "dishes": [
+    "Baked Ham, Tomato & Mozzarella Orzo",
+    "Smoky Chorizo Tomato Gnocchi",
+    "Creamy Lemon Salmon Penne",
+    "Sausage, Tomato & Mozzarella Gnocchi Bake",
+    "Crispy Bacon & Spinach Carbonara Orzo"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    360,
+    584
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "tesco",
+   "theme": {
+    "collection": "italian",
+    "angle": "payday",
+    "label": "Italian-style dinners (pasta, gnocchi, orzo)",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Which one are you cooking first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Tesco Italian Dinners for When You're Skint Till Payday 😭💸",
+     "subline": "Big flavour, tiny faff 👀",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Tesco Italian Dinners That Taste Like Out-Out 😋🍝",
+     "subline": "No delivery, zero faff 🍝",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Tesco Italian Dinners to Send Your Housemate 😂🍝",
+     "subline": "Send to your housemate — thank me later 😂",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Tesco Italian Dinners to Make This Sunday 😋🍝",
+     "subline": "Perfect for a lazy, cosy tea 😴",
+     "score": 5.8
+    }
+   ],
+   "built_at": "2026-12-06T11:32:40+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716159652736059395",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-06T12:00:42+00:00"
   }
  ]
 }

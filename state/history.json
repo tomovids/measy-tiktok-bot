@@ -14665,6 +14665,108 @@
    "publish_id": "p_inbox_url~v2.7716073828731996182",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-06T06:30:14+00:00"
+  },
+  {
+   "date": "2026-12-06",
+   "hook": "5 Aldi creamy dinners — ready in 30 minutes or less ⏰😋",
+   "subline": "Quick, filling and totally worth it 💸",
+   "title": "5 Aldi creamy dinners — ready in 30 minutes or less ⏰😋",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to decide tea tonight 😩🍝\n\n1. Velvety Spinach & Chicken Penne\n2. Cheesy Beef & Spinach Pasta Bake\n3. Smoky Chicken & Cheddar Mash\n4. Savoury Ham & Mushroom Mac\n5. Pepperoni Pizza Pasta Bake\n\nWhich one are you making tonight? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #creamypasta #comfortfood",
+   "files": [
+    "card:new-velvety-spinach-chicken-penne-11e93-1",
+    "card:new-cheesy-beef-spinach-pasta-bake-0379f-1",
+    "card:new-smoky-chicken-cheddar-mash-353f1-1",
+    "card:new-savoury-ham-mushroom-mac-d9a6c-1",
+    "card:new-pepperoni-pizza-pasta-bake-b05e0-1"
+   ],
+   "groups": [
+    "new-velvety-spinach-chicken-penne-11e93",
+    "new-cheesy-beef-spinach-pasta-bake-0379f",
+    "new-smoky-chicken-cheddar-mash-353f1",
+    "new-savoury-ham-mushroom-mac-d9a6c",
+    "new-pepperoni-pizza-pasta-bake-b05e0"
+   ],
+   "dishes": [
+    "Velvety Spinach & Chicken Penne",
+    "Cheesy Beef & Spinach Pasta Bake",
+    "Smoky Chicken & Cheddar Mash",
+    "Savoury Ham & Mushroom Mac",
+    "Pepperoni Pizza Pasta Bake"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1220,
+    1484
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "theme": {
+    "collection": "creamy",
+    "angle": "tonight",
+    "label": "creamy dinners",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one are you making tonight? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi creamy dinners to make tonight 😋🍝",
+     "subline": "No faff, proper comfort 😴",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi creamy dinners that beat a takeaway 😏💸",
+     "subline": "Fakeaway vibes, less cash 🙌",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi creamy dinners to send your other half 😂🛒",
+     "subline": "Peace at tea time, sorted 😏",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi creamy dinners that taste like a restaurant 😍🍝",
+     "subline": "Dinner that feels posh, zero delivery 🤤",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi creamy dinners — ready in 30 minutes or less ⏰😋",
+     "subline": "Quick, filling and totally worth it 💸",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi creamy dinners for a cosy Sunday lunch 😋🧀",
+     "subline": "Save one for the weekend treat 😴",
+     "score": 5.0
+    }
+   ],
+   "built_at": "2026-12-06T11:25:45+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716159584541984790",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-06T12:00:14+00:00"
   }
  ]
 }

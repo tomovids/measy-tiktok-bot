@@ -9088,6 +9088,103 @@
    "publish_id": "p_inbox_url~v2.7716073828732110870",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-06T06:30:27+00:00"
+  },
+  {
+   "date": "2026-12-06",
+   "hook": "5 Aldi Pasta Dinners That Taste Like A Date Night 😍🍝",
+   "subline": "Easy, saucy, and actually impressive 😏",
+   "title": "5 Aldi Pasta Dinners That Taste Like A Date Night 😍🍝",
+   "caption": "💾 SAVE this for when you CANNOT decide what's for dinner tonight 😩🍝\n\n1. Cajun Turkey & Pepper Fusilli\n2. Cheesy Ham & Tomato Orecchiette\n3. Garlic Butter Mushroom & Spinach Penne\n4. Buffalo Chicken Mac\n5. One-Pan Sausage Penne\n\nWhich one are you making tonight — vote 1-5 🍝\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #pastarecipe #pastanight",
+   "files": [
+    "card:new-cajun-turkey-pepper-fusilli-d2317-1",
+    "card:new-cheesy-ham-tomato-orecchiette-41580-1",
+    "card:new-garlic-butter-mushroom-spinach-penne-822f2-1",
+    "card:new-buffalo-chicken-mac-45fa5-1",
+    "card:new-one-pan-sausage-penne-cf483-1"
+   ],
+   "groups": [
+    "new-cajun-turkey-pepper-fusilli-d2317",
+    "new-cheesy-ham-tomato-orecchiette-41580",
+    "new-garlic-butter-mushroom-spinach-penne-822f2",
+    "new-buffalo-chicken-mac-45fa5",
+    "new-one-pan-sausage-penne-cf483"
+   ],
+   "dishes": [
+    "Cajun Turkey & Pepper Fusilli",
+    "Cheesy Ham & Tomato Orecchiette",
+    "Garlic Butter Mushroom & Spinach Penne",
+    "Buffalo Chicken Mac",
+    "One-Pan Sausage Penne"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on view from across the parking lot, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    576,
+    832
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldius",
+   "theme": {
+    "collection": "pasta",
+    "angle": "tonight",
+    "label": "pasta dinners",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one are you making tonight — vote 1-5 🍝",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Pasta Dinners To Decide Dinner NOW 😋🍝",
+     "subline": "Pick tonight's pasta in seconds 😏",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Pasta Dinners When You're BROKE 😭💸",
+     "subline": "Cozy pastas for the weeknight 😋",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi Pasta Dinners To Send Your Roommate 😂🍝",
+     "subline": "For the friend who never decides 😭",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi Pasta Dinners That Taste Like A Date Night 😍🍝",
+     "subline": "Easy, saucy, and actually impressive 😏",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi Pasta Dinners When You Have NO Idea Tonight 😩🍝",
+     "subline": "For that 'what's for dinner' moment 👀",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-06T11:29:46+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716159622570264598",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-06T12:00:29+00:00"
   }
  ]
 }
