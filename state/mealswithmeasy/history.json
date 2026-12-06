@@ -9185,6 +9185,83 @@
    "publish_id": "p_inbox_url~v2.7716159622570264598",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-06T12:00:29+00:00"
+  },
+  {
+   "date": "2026-12-06",
+   "hook": "5 Walmart Dinners to Plan Your Week this Sunday 😋🛒",
+   "subline": "Sort dinners now so weekdays are EASY 😏",
+   "title": "5 Walmart Dinners to Plan Your Week this Sunday 😋🛒",
+   "caption": "💾 SAVE this for your Sunday reset — plan dinners for the week 😋🛒\n\n1. Korean-Style Beef Nacho Fries\n2. Maple Bacon Mac Skillet\n3. Garlic-Butter Salmon Spaghetti\n4. Smoky Chipotle Beef Quesadilla\n5. Cheesy Beef Shepherd's Skillet\n\nWhich one should I make first? Pick your fave 🍝\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #comfortfood #cozydinner",
+   "files": [
+    "card:new-korean-beef-nacho-fries-143f8-1",
+    "card:new-maple-bacon-mac-skillet-d459f-1",
+    "card:new-garlic-butter-salmon-spaghetti-2cf56-1",
+    "card:new-smoky-chipotle-beef-quesadilla-d2b58-1",
+    "card:new-cheesy-s-beef-shepherd-skillet-30d7f-1"
+   ],
+   "groups": [
+    "new-korean-beef-nacho-fries-143f8",
+    "new-maple-bacon-mac-skillet-d459f",
+    "new-garlic-butter-salmon-spaghetti-2cf56",
+    "new-smoky-chipotle-beef-quesadilla-d2b58",
+    "new-cheesy-s-beef-shepherd-skillet-30d7f"
+   ],
+   "dishes": [
+    "Korean-Style Beef Nacho Fries",
+    "Maple Bacon Mac Skillet",
+    "Garlic-Butter Salmon Spaghetti",
+    "Smoky Chipotle Beef Quesadilla",
+    "Cheesy Beef Shepherd's Skillet"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view from the corner of the parking lot",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1348,
+    1476
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "walmart",
+   "theme": {
+    "collection": "comfort",
+    "angle": "sunday-reset",
+    "label": "cosy comfort food",
+    "angle_text": "Sunday reset: sort the week's dinners now"
+   },
+   "question": "Which one should I make first? Pick your fave 🍝",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": null,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Dinners to Plan Your Week this Sunday 😋🛒",
+     "subline": "Sort dinners now so weekdays are EASY 😏",
+     "score": null
+    }
+   ],
+   "built_at": "2026-12-06T15:27:18+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716221456044099606",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-06T16:00:25+00:00"
   }
  ]
 }

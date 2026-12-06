@@ -14767,6 +14767,88 @@
    "publish_id": "p_inbox_url~v2.7716159584541984790",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-06T12:00:14+00:00"
+  },
+  {
+   "date": "2026-12-06",
+   "hook": "5 Tesco Italian dinners cheaper than a takeaway 😏💸",
+   "subline": "Skip delivery — big flavour, no faff 🤤",
+   "title": "5 Tesco Italian dinners cheaper than a takeaway 😏💸",
+   "caption": "💾 SAVE this for cosy Sunday nights when it's dark and you're knackered 🫶🍝\n\n1. Cheesy Italian Sausage Orzo\n2. Crispy Bacon & Tomato Gnocchi\n3. Summer Herb Chicken Penne\n4. Smoky Beef Ragù Rigatoni\n5. Honey Tomato Salmon Orecchiette\n\nWhich one are you cooking first this week? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#tesco #tescouk #tescofinds #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:new-cheesy-italian-sausage-orzo-19745-1",
+    "card:new-crispy-bacon-tomato-gnocchi-f8419-1",
+    "card:new-summer-herb-chicken-penne-2e7d6-1",
+    "card:new-smoky-beef-rag-rigatoni-727df-1",
+    "card:new-honey-tomato-salmon-orecchiette-4249c-1"
+   ],
+   "groups": [
+    "new-cheesy-italian-sausage-orzo-19745",
+    "new-crispy-bacon-tomato-gnocchi-f8419",
+    "new-summer-herb-chicken-penne-2e7d6",
+    "new-smoky-beef-rag-rigatoni-727df",
+    "new-honey-tomato-salmon-orecchiette-4249c"
+   ],
+   "dishes": [
+    "Cheesy Italian Sausage Orzo",
+    "Crispy Bacon & Tomato Gnocchi",
+    "Summer Herb Chicken Penne",
+    "Smoky Beef Ragù Rigatoni",
+    "Honey Tomato Salmon Orecchiette"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    256,
+    672
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "tesco",
+   "theme": {
+    "collection": "italian",
+    "angle": "cosy",
+    "label": "Italian-style dinners (pasta, gnocchi, orzo)",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which one are you cooking first this week? 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Tesco Italian dinners cheaper than a takeaway 😏💸",
+     "subline": "Skip delivery — big flavour, no faff 🤤",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Tesco Italian dinners that taste like a restaurant 😋",
+     "subline": "Fakeaway vibes, proper Tesco-friendly 😏",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-06T15:23:04+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716221426931419158",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-06T16:00:12+00:00"
   }
  ]
 }
