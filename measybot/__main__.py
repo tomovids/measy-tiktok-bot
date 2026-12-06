@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 from . import catalogue, config, notify, stage, tokens
 from .config import ConfigError, load_config, load_dotenv, secret
 from .history import SENT, History
-from .openai_api import OpenAI, OpenAIError
+from .openai_api import OpenAI, OpenAIError, Writer
 from .picker import usable
 from .pipeline import build_post, send_post
 from .tiktok import TikTok, TikTokError
@@ -41,9 +41,22 @@ def local_now(cfg: dict) -> datetime:
     return datetime.now(ZoneInfo(cfg["schedule"]["timezone"]))
 
 
+def writer_service(cfg: dict) -> Writer | None:
+    """config.toml [writer]: the service that writes the hooks, recipes and checks (Grok). None (OpenAI
+    writes) if it's set to "openai" or its key isn't there."""
+    w = cfg.get("writer", {})
+    if w.get("provider", "openai") == "openai":
+        return None
+    key = secret(w["key_env"], required=False)
+    if not key:
+        log(f"No {w['key_env']}: OpenAI is doing the writing.")
+        return None
+    return Writer(w.get("name", w["provider"]), w["api"], key, w["model"])
+
+
 def openai_client(required: bool) -> OpenAI | None:
     key = secret("OPENAI_API_KEY", required=required)
-    return OpenAI(key) if key else None
+    return OpenAI(key, writer=writer_service(load_config()), log=log) if key else None
 
 
 # ---- commands ---------------------------------------------------------------------------------

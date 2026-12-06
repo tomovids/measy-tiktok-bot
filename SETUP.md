@@ -12,6 +12,10 @@ Commands are run in PowerShell from this folder (`C:\Users\tomob\Desktop\measy-t
    gh secret set OPENAI_API_KEY
    ```
 
+3. Grok (xAI) writes the hooks, recipes and checks (config.toml `[writer]`). Make an API key at
+   console.x.ai, put it after `XAI_API_KEY=` in `.env` and add it to GitHub with
+   `gh secret set XAI_API_KEY`. Without it, or whenever Grok fails, OpenAI does the writing.
+
 Check it works with a free-of-TikTok test that builds three days of slides into `out\`:
 
 ```

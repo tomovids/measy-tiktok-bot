@@ -37,6 +37,16 @@ skip_dollar_cards = true
 # ingredients + method card, "ingredients" = ingredients card.
 layouts = ["card"]
 
+# Who writes the hooks, recipes and quality checks. "grok" = xAI's Grok (needs the XAI_API_KEY secret;
+# without it, or if Grok fails, OpenAI writes them with [openai] text_model). "openai" = OpenAI only.
+# The photos are always OpenAI ([openai] image_models).
+[writer]
+provider = "grok"
+name = "Grok"
+api = "https://api.x.ai/v1"
+key_env = "XAI_API_KEY"
+model = "grok-4.7"
+
 [openai]
 text_model = "gpt-5-mini"
 # Tried in order until one works (newest first).

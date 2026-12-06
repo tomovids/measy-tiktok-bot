@@ -60,6 +60,7 @@ jobs:
         run: python -m measybot build ${{ inputs.force && '--force' || '' }} ${{ inputs.again && '--again' || '' }} ${{ inputs.slot && format('--slot {0}', inputs.slot) || '' }} ${{ inputs.account && format('--account {0}', inputs.account) || '' }}
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
 
       - name: Pack the slides for the next job
         if: steps.build.outputs.built == 'true'
