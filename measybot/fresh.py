@@ -90,8 +90,9 @@ def posted_dishes(hists, days: int = RECENT_DAYS, today: date | None = None) -> 
 
 
 def invent(client: OpenAI, cfg: dict, theme: str, store, avoid: list[str], n: int = 5,
-           log=print, loved: list[str] | None = None) -> list[dict]:
-    """`loved`: dishes from the account's most-viewed recent posts: new dishes with the same appeal."""
+           log=print, loved: list[str] | None = None, brief: str = "") -> list[dict]:
+    """`loved`: dishes from the account's most-viewed recent posts: new dishes with the same appeal.
+    `brief`: the trend research's brief for this post (briefs.Brief.for_dishes)."""
     us = config.REGION == "us"
     system = (SYSTEM_US if us else SYSTEM_UK).format(store=store.name)
     rules = RULES.format(n=n, theme=theme, store=store.name,
@@ -110,7 +111,7 @@ def invent(client: OpenAI, cfg: dict, theme: str, store, avoid: list[str], n: in
         need = n - len(got)
         listing = "\n".join(f"- {t}" for t in (avoid[:250] + [g["title"] for g in got]))
         user = (hits + f"Posted recently (don't repeat these dishes):\n{listing}\n\n"
-                + rules.replace(f"Invent {n} ", f"Invent {need} ") + feedback)
+                + rules.replace(f"Invent {n} ", f"Invent {need} ") + brief + feedback)
         data = client.chat_json(cfg["openai"]["text_model"], system, user)
         rejected = []
         for e in (data.get("dishes") or [])[:need]:
@@ -139,9 +140,10 @@ def invent(client: OpenAI, cfg: dict, theme: str, store, avoid: list[str], n: in
 
 
 def make(client: OpenAI, cfg: dict, theme: str, store, avoid: list[str], seed: str,
-         log=print, loved: list[str] | None = None) -> list[Recipe]:
+         log=print, loved: list[str] | None = None, brief: str = "") -> list[Recipe]:
     """Five new dishes with a new photo each, ready to draw as cards."""
-    entries = invent(client, cfg, theme, store, avoid + list(loved or []), log=log, loved=loved)
+    entries = invent(client, cfg, theme, store, avoid + list(loved or []), log=log, loved=loved,
+                     brief=brief)
     rng = random.Random(f"{seed}/fresh")
     for e in entries:
         slug = "-".join(sorted(_words(e["title"]), key=e["title"].lower().find))[:40] or "dish"

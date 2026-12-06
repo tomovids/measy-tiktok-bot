@@ -55,6 +55,11 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
 
+      # Briefs from the Grok Bot researcher (measybot/briefs.py). If the repo can't be reached the
+      # bot builds without briefs, exactly as before.
+      - name: Get the latest briefs
+        run: git clone --depth 1 https://github.com/tomovids/measy-briefs.git .briefs || echo "No briefs this run."
+
       - name: Build today's slides
         id: build
         run: python -m measybot build ${{ inputs.force && '--force' || '' }} ${{ inputs.again && '--again' || '' }} ${{ inputs.slot && format('--slot {0}', inputs.slot) || '' }} ${{ inputs.account && format('--account {0}', inputs.account) || '' }}

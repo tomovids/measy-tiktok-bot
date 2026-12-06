@@ -6,7 +6,7 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import catalogue, cover, fresh, stage, stats, stores, tags, themes, tokens, tuning, writer
+from . import briefs, catalogue, cover, fresh, stage, stats, stores, tags, themes, tokens, tuning, writer
 from .history import History
 from .openai_api import OpenAI, OpenAIError
 from .picker import pick
@@ -34,6 +34,15 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
                     avoid[g] = min(ago, avoid.get(g, ago))
         other_hooks += h.recent_hooks(30)
     store = stores.choose(hist, cfg, random.Random(f"{seed}/store"), index, taken, tuning.store_mults())
+    brief = briefs.pick(acct.get("id", "measy"), day, briefs.used(hist), cfg, log=log)
+    if brief:
+        log(f"Following brief {brief.id}" + (f": {brief.theme}" if brief.theme else ""))
+        if brief.store:
+            named = briefs.store_for(brief, stores.load(cfg))
+            if named:
+                store = named
+            else:
+                log(f"  The brief's store '{brief.store}' isn't one of this account's; keeping {store.name}.")
     dish_tags = tags.all_tags()
     boost = tuning.for_post(random.Random(f"{seed}/tune"))
     theme = themes.choose(day, slot, hist, dish_tags, cfg, random.Random(f"{seed}/theme"), boost=boost,
@@ -47,7 +56,8 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
         try:
             loved = [d for w in stats.winners(stats.load()) for d in w["dishes"]]
             recipes = fresh.make(ai, cfg, f"5 {store.name} {theme.label}", store,
-                                 fresh.posted_dishes([hist, *(others or [])]), seed, log, loved=loved)
+                                 fresh.posted_dishes([hist, *(others or [])]), seed, log, loved=loved,
+                                 brief=brief.for_dishes() if brief else "")
         except Exception as e:      # never lose a post over it: the library is always there
             log(f"New dishes failed ({type(e).__name__}: {e}); using the recipe library instead.")
     if recipes is None:
@@ -57,7 +67,8 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
 
     used = {p["hook"] for p in hist.accepted() if p.get("hook")} | set(other_hooks)
     words = writer.write(recipes, hist.recent_hooks(60) + other_hooks, cfg, ai, random.Random(f"{seed}/words"),
-                         log, day=day, theme=theme, used=used, slot=slot, store=store)
+                         log, day=day, theme=theme, used=used, slot=slot, store=store,
+                         brief=brief.for_hook() if brief else "")
     log(f"Hook ({words.source}{f', score {words.score}' if words.score else ''}): {words.hook}"
         + (f"  /  {words.subline}" if words.subline else ""))
     caption = writer.caption(words, recipes, cfg, theme, random.Random(f"{seed}/caption"), store)
@@ -73,7 +84,8 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
     shop = _shop_slide(recipes, store, log)
     promo = hist.next_promo(catalogue.promo_files())          # the app promo is always the last slide
     meta = {"scene": words.scene, "background": source, "image_model": model, "sign": sign, "extra": extra,
-            "slot": slot, "store": store.id, "theme": theme.record(), "question": words.question,
+            "slot": slot, "store": store.id, "brief": brief.id if brief else None,
+            "theme": theme.record(), "question": words.question,
             "tuned": bool(boost), "fresh_dishes": recipes[0].group.startswith("new-"),
             "hook_score": words.score,
             "hook_candidates": words.candidates,

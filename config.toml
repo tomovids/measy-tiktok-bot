@@ -47,6 +47,14 @@ api = "https://api.x.ai/v1"
 key_env = "XAI_API_KEY"
 model = "grok-4.7"
 
+# Briefs from the Grok Bot researcher in the public repo tomovids/measy-briefs (measybot/briefs.py):
+# a post follows the oldest unused brief for its account (theme, hook ideas, dish ideas, store).
+# A brief is live for live_days from the date in its file name. No brief: the bot picks as before.
+[briefs]
+enabled = true
+repo = "tomovids/measy-briefs"
+live_days = 3
+
 [openai]
 text_model = "gpt-5-mini"
 # Tried in order until one works (newest first).

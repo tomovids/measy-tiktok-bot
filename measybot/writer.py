@@ -427,7 +427,8 @@ Return {{"scores": [{{"i": 0, "overall": 7.5, "why": "..."}}, ...], "best": <ind
 
 def write(recipes: list[Recipe], recent: list[str], cfg: dict, client: OpenAI | None,
           rng: random.Random, log=print, day: date | None = None, theme=None,
-          used: set[str] | None = None, slot: str | None = None, store: Store | None = None) -> Words:
+          used: set[str] | None = None, slot: str | None = None, store: Store | None = None,
+          brief: str = "") -> Words:
     store = store or stores.default()
     facts = facts_for(recipes)
     if not store.price_claims:  # card prices are Aldi prices: no £ claims for other stores
@@ -435,6 +436,7 @@ def write(recipes: list[Recipe], recent: list[str], cfg: dict, client: OpenAI | 
     if client is not None:
         examples = load_examples()
         system, user = _prompt(recipes, facts, examples, recent, theme, cfg, day, slot, store)
+        user += brief           # the trend research's brief for this post, if any (briefs.py)
         feedback = ""
         for attempt in range(3):
             try:
