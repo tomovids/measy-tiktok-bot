@@ -9006,6 +9006,88 @@
    "publish_id": "p_inbox_url~v2.7715850343992559638",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-05T16:00:13+00:00"
+  },
+  {
+   "date": "2026-12-06",
+   "hook": "5 Walmart Rice Bowls Ready in 23 Minutes or Less ⏰🍜",
+   "subline": "Weeknight winners when you're wiped out 😴",
+   "title": "5 Walmart Rice Bowls Ready in 23 Minutes or Less ⏰🍜",
+   "caption": "💾 SAVE this for when you need dinner sorted before work 😭⏰\n\n1. Sizzling Sesame Beef Rice Bowl\n2. Honey Lime Chicken Rice Bowl\n3. Garlic Butter Sausage Fried Rice\n4. Chipotle Beef & Corn Rice Bowl\n5. Ranch BBQ Chicken Rice Bowl\n\nWhich one are you making first this week? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #ricebowl #copycatrecipes",
+   "files": [
+    "card:new-sizzling-sesame-beef-rice-bowl-0a278-1",
+    "card:new-honey-lime-chicken-rice-bowl-07d93-1",
+    "card:new-garlic-butter-sausage-fried-rice-c67c3-1",
+    "card:new-chipotle-beef-corn-rice-bowl-4cea8-1",
+    "card:new-ranch-bbq-chicken-rice-bowl-7aa3e-1"
+   ],
+   "groups": [
+    "new-sizzling-sesame-beef-rice-bowl-0a278",
+    "new-honey-lime-chicken-rice-bowl-07d93",
+    "new-garlic-butter-sausage-fried-rice-c67c3",
+    "new-chipotle-beef-corn-rice-bowl-4cea8",
+    "new-ranch-bbq-chicken-rice-bowl-7aa3e"
+   ],
+   "dishes": [
+    "Sizzling Sesame Beef Rice Bowl",
+    "Honey Lime Chicken Rice Bowl",
+    "Garlic Butter Sausage Fried Rice",
+    "Chipotle Beef & Corn Rice Bowl",
+    "Ranch BBQ Chicken Rice Bowl"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    4,
+    516
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "walmart",
+   "theme": {
+    "collection": "rice",
+    "angle": "plan-today",
+    "label": "rice bowls and rice dinners",
+    "angle_text": "sort tonight's dinner before you even get to work"
+   },
+   "question": "Which one are you making first this week? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Rice Bowls Ready in 23 Minutes or Less ⏰🍜",
+     "subline": "Weeknight winners when you're wiped out 😴",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Walmart Rice Bowls to Choose Before You Clock In 😳🍚",
+     "subline": "Plan tonight's dinner by lunch break 👀",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-06T05:58:47+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-06-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716073828732110870",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-06T06:30:27+00:00"
   }
  ]
 }

@@ -8919,6 +8919,108 @@
    "publish_id": "p_inbox_url~v2.7715788471901866006",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-05T12:00:13+00:00"
+  },
+  {
+   "date": "2026-12-06",
+   "hook": "5 Sainsbury's Rice Bowls for Nights You Can't Be Arsed 😩🍚",
+   "subline": "Big flavour, tiny faff 😋",
+   "title": "5 Sainsbury's Rice Bowls for Nights You Can't Be Arsed 😩🍚",
+   "caption": "💾 SAVE this for the next time you're about to order a takeaway 😭🍜\n\n1. Crispy Parmesan Chicken Rice Bowl\n2. Maple Chorizo & Pepper Rice Bowl\n3. Creamy Tomato Beef & Cheddar Rice\n4. Garlic Butter Prawn & Spinach Rice\n5. Sticky Soy Chicken Thigh Rice\n\nWhich one are you making first? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#sainsburys #sainsburysuk #budgetmeals #easydinner #ukfood #measy #ricebowl #fakeaway",
+   "files": [
+    "card:new-crispy-parmesan-chicken-rice-bowl-6482f-1",
+    "card:new-maple-chorizo-pepper-rice-bowl-52923-1",
+    "card:new-creamy-tomato-beef-cheddar-rice-74f8a-1",
+    "card:new-garlic-butter-prawn-spinach-rice-7f23d-1",
+    "card:new-sticky-soy-chicken-thigh-rice-1ffb0-1"
+   ],
+   "groups": [
+    "new-crispy-parmesan-chicken-rice-bowl-6482f",
+    "new-maple-chorizo-pepper-rice-bowl-52923",
+    "new-creamy-tomato-beef-cheddar-rice-74f8a",
+    "new-garlic-butter-prawn-spinach-rice-7f23d",
+    "new-sticky-soy-chicken-thigh-rice-1ffb0"
+   ],
+   "dishes": [
+    "Crispy Parmesan Chicken Rice Bowl",
+    "Maple Chorizo & Pepper Rice Bowl",
+    "Creamy Tomato Beef & Cheddar Rice",
+    "Garlic Butter Prawn & Spinach Rice",
+    "Sticky Soy Chicken Thigh Rice"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    88,
+    568
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "sainsburys",
+   "theme": {
+    "collection": "rice",
+    "angle": "send",
+    "label": "rice bowls and rice dinners",
+    "angle_text": "send this to someone (partner, housemate, the group chat, your mum) who never knows what to cook"
+   },
+   "question": "Which one are you making first? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Sainsbury's Rice Bowls for Nights You Can't Be Arsed 😩🍚",
+     "subline": "Big flavour, tiny faff 😋",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Sainsbury's Rice Bowls That Stretch a Small Shop 💸🍚",
+     "subline": "Feed the lot without drama 🙌",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Sainsbury's Rice Bowls to Send Your OH 😂🍚",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Sainsbury's Rice Dinners That Beat a Takeaway 😏🍚",
+     "subline": "All ready in 28 minutes or less 🍚",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Sainsbury's Rice Bowls You'd Pay More For 🤯🍚",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Sainsbury's Weekend Rice Bowls for Lazy Sunday Eating 😴🍚",
+     "subline": "Send to the person who never knows 😂",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-06T06:02:20+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-06-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716074544989227030",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-06T06:30:41+00:00"
   }
  ]
 }

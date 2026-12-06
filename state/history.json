@@ -14573,6 +14573,98 @@
    "publish_id": "p_inbox_url~v2.7715880647025330198",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-05T17:58:47+00:00"
+  },
+  {
+   "date": "2026-12-06",
+   "hook": "5 Lidl dinners to feed the lot when money's tight 😩🙌",
+   "subline": "Stretch your shop till payday 🙌",
+   "title": "5 Lidl dinners to feed the lot when money's tight 😩🙌",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Smoky BBQ Chicken & Potato Tray\n2. Sausage, Pepper & Cheddar Pasta\n3. Tuna Melt Rice Bowls\n4. Honey BBQ Meatball Rigatoni\n5. Hawaiian Ham & Cheese Pasta\n\nWhich one would you try first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-smoky-bbq-chicken-potato-tray-00253-1",
+    "card:new-sausage-pepper-cheddar-pasta-86b07-1",
+    "card:new-tuna-melt-rice-bowls-1fca6-1",
+    "card:new-honey-bbq-meatball-rigatoni-01fd5-1",
+    "card:new-hawaiian-ham-cheese-pasta-87cc1-1"
+   ],
+   "groups": [
+    "new-smoky-bbq-chicken-potato-tray-00253",
+    "new-sausage-pepper-cheddar-pasta-86b07",
+    "new-tuna-melt-rice-bowls-1fca6",
+    "new-honey-bbq-meatball-rigatoni-01fd5",
+    "new-hawaiian-ham-cheese-pasta-87cc1"
+   ],
+   "dishes": [
+    "Smoky BBQ Chicken & Potato Tray",
+    "Sausage, Pepper & Cheddar Pasta",
+    "Tuna Melt Rice Bowls",
+    "Honey BBQ Meatball Rigatoni",
+    "Hawaiian Ham & Cheese Pasta"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    336,
+    636
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "lidl",
+   "theme": {
+    "collection": "under-150",
+    "angle": "payday",
+    "label": "dinners under £1.50 a portion",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Which one would you try first? 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl dinners that beat a takeaway — no delivery 😏🍗",
+     "subline": "Proper takeaway vibes, no wait 🍝",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Lidl dinners to send to your OH 😂👀",
+     "subline": "Send this to your other half 😂",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Lidl dinners to feed the lot when money's tight 😩🙌",
+     "subline": "Stretch your shop till payday 🙌",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Lidl fakeaway dinners for the weekend — tiny damage 😏💸",
+     "subline": "Weekend fakeaways that won't break you 😏",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-06T05:54:51+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-06-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716073828731996182",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-06T06:30:14+00:00"
   }
  ]
 }
