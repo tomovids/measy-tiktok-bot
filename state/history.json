@@ -14952,6 +14952,104 @@
    "publish_id": "p_inbox_url~v2.7716443294716135446",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-07T06:30:13+00:00"
+  },
+  {
+   "date": "2026-12-07",
+   "hook": "5 Tesco beef fakeaway dinners that beat a takeaway 🤤💸",
+   "subline": "",
+   "title": "5 Tesco beef fakeaway dinners that beat a takeaway 🤤💸",
+   "caption": "💾 SAVE this for the next time you're about to order takeaway 😭🍜\n\n1. Sizzling Beef & Pepper Wraps\n2. Herby Beef & Potato Traybake\n3. Spicy Beef & Tomato Rice Bowl\n4. One-Pan Cheesy Chilli Mac\n5. Cheeseburger Toasties\n\nWhich one would you try first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#tesco #tescouk #tescofinds #budgetmeals #easydinner #ukfood #measy #mincerecipes #beefrecipes",
+   "files": [
+    "card:new-sizzling-beef-pepper-wraps-84b0c-1",
+    "card:new-herby-beef-potato-traybake-409d4-1",
+    "card:new-spicy-beef-tomato-rice-bowl-041b8-1",
+    "card:new-one-pan-cheesy-chilli-mac-ca805-1",
+    "card:new-cheeseburger-toasties-e7bb6-1"
+   ],
+   "groups": [
+    "new-sizzling-beef-pepper-wraps-84b0c",
+    "new-herby-beef-potato-traybake-409d4",
+    "new-spicy-beef-tomato-rice-bowl-041b8",
+    "new-one-pan-cheesy-chilli-mac-ca805",
+    "new-cheeseburger-toasties-e7bb6"
+   ],
+   "dishes": [
+    "Sizzling Beef & Pepper Wraps",
+    "Herby Beef & Potato Traybake",
+    "Spicy Beef & Tomato Rice Bowl",
+    "One-Pan Cheesy Chilli Mac",
+    "Cheeseburger Toasties"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    328,
+    540
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "tesco",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "takeaway",
+    "label": "beef mince and beef dinners",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which one would you try first? 👇",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Tesco beef dinners that beat a takeaway 😏🍔",
+     "subline": "Proper takeaway vibes, no delivery 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Tesco LAZY beef dinners for knackered nights 😴🧀",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Tesco beef dinners to send your OH 😂🍚",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Tesco beef dinners ready in 35 minutes or less 😳⏰",
+     "subline": "Five dinners, proper flavour 👀",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Tesco beef fakeaway dinners that beat a takeaway 🤤💸",
+     "subline": "",
+     "score": 9.0
+    }
+   ],
+   "built_at": "2026-12-07T11:23:51+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-07-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716530667932321814",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-07T12:00:14+00:00"
   }
  ]
 }

@@ -9288,6 +9288,94 @@
    "publish_id": "p_inbox_url~v2.7716445695141529622",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-07T06:30:39+00:00"
+  },
+  {
+   "date": "2026-12-07",
+   "hook": "5 Lidl fakeaways to make tonight — no takeaway faff 😏🍜",
+   "subline": "Big flavour, zero delivery faff 😋",
+   "title": "5 Lidl fakeaways to make tonight — no takeaway faff 😏🍜",
+   "caption": "💾 SAVE this for the next time you're about to order takeaway 😭🍜\n\n1. Sticky Maple Pork Noodle Bowl\n2. Smoky Beef & Cheese Flatbreads\n3. Creamy Bacon & Mushroom Penne Bake\n4. Tangy Lemon Salmon Jackets\n5. Crispy Katsu Chicken Bowl\n\nWhich one are you making first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:new-sticky-maple-pork-noodle-bowl-30f02-1",
+    "card:new-smoky-beef-cheese-flatbreads-ec555-1",
+    "card:new-creamy-bacon-mushroom-penne-bake-74f4b-1",
+    "card:new-tangy-lemon-salmon-jackets-487e8-1",
+    "card:new-crispy-katsu-chicken-bowl-d2ebf-1"
+   ],
+   "groups": [
+    "new-sticky-maple-pork-noodle-bowl-30f02",
+    "new-smoky-beef-cheese-flatbreads-ec555",
+    "new-creamy-bacon-mushroom-penne-bake-74f4b",
+    "new-tangy-lemon-salmon-jackets-487e8",
+    "new-crispy-katsu-chicken-bowl-d2ebf"
+   ],
+   "dishes": [
+    "Sticky Maple Pork Noodle Bowl",
+    "Smoky Beef & Cheese Flatbreads",
+    "Creamy Bacon & Mushroom Penne Bake",
+    "Tangy Lemon Salmon Jackets",
+    "Crispy Katsu Chicken Bowl"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    428,
+    692
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "tonight",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one are you making first? 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl fakeaways to make tonight — no takeaway faff 😏🍜",
+     "subline": "Big flavour, zero delivery faff 😋",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Lidl fakeaways to send your housemate 😂🍔",
+     "subline": "End the 'what's for tea' war 👀",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Lidl fakeaways better than a takeaway 😏🍜",
+     "subline": "Same sauce, less delivery drama 🤤",
+     "score": 7.5
+    }
+   ],
+   "built_at": "2026-12-07T11:31:02+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716530768285386774",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-07T12:00:42+00:00"
   }
  ]
 }
