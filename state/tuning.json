@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 84,
+ "scored_posts": 85,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -101,9 +101,9 @@
     "avg_ratio": 0.5
    },
    "chicken": {
-    "mult": 1.05,
-    "posts": 6,
-    "avg_ratio": 1.07
+    "mult": 1.03,
+    "posts": 7,
+    "avg_ratio": 1.05
    },
    "quick": {
     "mult": 0.95,
@@ -189,8 +189,8 @@
    },
    "midweek": {
     "mult": 0.93,
-    "posts": 3,
-    "avg_ratio": 0.86
+    "posts": 4,
+    "avg_ratio": 0.87
    },
    "cosy": {
     "mult": 1.28,
@@ -423,13 +423,18 @@
     "mult": 1.16,
     "posts": 1,
     "avg_ratio": 1.63
+   },
+   "new-honey-soy-chicken-noodle-bowl-61cc9": {
+    "mult": 0.97,
+    "posts": 1,
+    "avg_ratio": 0.9
    }
   },
   "store": {
    "aldi": {
-    "mult": 1.63,
-    "posts": 59,
-    "avg_ratio": 1.66
+    "mult": 1.61,
+    "posts": 60,
+    "avg_ratio": 1.65
    },
    "sainsburys": {
     "mult": 1.0,
