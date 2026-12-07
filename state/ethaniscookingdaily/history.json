@@ -9195,6 +9195,99 @@
    "publish_id": "p_inbox_url~v2.7716221512461649942",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-06T16:00:37+00:00"
+  },
+  {
+   "date": "2026-12-07",
+   "hook": "5 Asda dinners students actually make on weeknights 😋⏰",
+   "subline": "Quick, filling and zero faff 🍝",
+   "title": "5 Asda dinners students actually make on weeknights 😋⏰",
+   "caption": "💾 SAVE this for living-alone weeknights — when you're skint, knackered or short on time 😭🛒\n\n1. Three-Cheese Chicken Penne Bake\n2. Teriyaki Bacon & Pineapple Rice Bowl\n3. Crispy Halloumi & Roasted Pepper Wraps\n4. Smoky Chipotle Beef Taco Bowl\n5. Honey-Mustard Pork & Apple Skillet\n\nWhich one are you making first? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#asda #asdauk #asdafinds #budgetmeals #easydinner #ukfood #measy #quickdinner #20minutemeals",
+   "files": [
+    "card:new-three-cheese-chicken-penne-bake-490c8-1",
+    "card:new-teriyaki-bacon-pineapple-rice-bowl-cfd52-1",
+    "card:new-crispy-halloumi-roasted-pepper-wraps-2905d-1",
+    "card:new-smoky-chipotle-beef-taco-bowl-04665-1",
+    "card:new-honey-mustard-pork-apple-skillet-844a3-1"
+   ],
+   "groups": [
+    "new-three-cheese-chicken-penne-bake-490c8",
+    "new-teriyaki-bacon-pineapple-rice-bowl-cfd52",
+    "new-crispy-halloumi-roasted-pepper-wraps-2905d",
+    "new-smoky-chipotle-beef-taco-bowl-04665",
+    "new-honey-mustard-pork-apple-skillet-844a3"
+   ],
+   "dishes": [
+    "Three-Cheese Chicken Penne Bake",
+    "Teriyaki Bacon & Pineapple Rice Bowl",
+    "Crispy Halloumi & Roasted Pepper Wraps",
+    "Smoky Chipotle Beef Taco Bowl",
+    "Honey-Mustard Pork & Apple Skillet"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    120,
+    520
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "asda",
+   "brief": null,
+   "theme": {
+    "collection": "quick",
+    "angle": "students",
+    "label": "dinners ready in 20 minutes or less",
+    "angle_text": "students / first flat / living alone on a budget"
+   },
+   "question": "Which one are you making first? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Asda dinners for your first flat — proper quick 😋🛒",
+     "subline": "No faff, no washing up 😩",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Asda dinners to send your flatmate who never knows 😂🛒",
+     "subline": "Make dinner decisions easier 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Asda dinners students actually make on weeknights 😋⏰",
+     "subline": "Quick, filling and zero faff 🍝",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Asda dinners for when you're living alone and skint 😭💸",
+     "subline": "Big flavour, tiny fuss 😋",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-07T05:59:53+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716445695141529622",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-07T06:30:39+00:00"
   }
  ]
 }
