@@ -9443,6 +9443,94 @@
    "publish_id": "p_inbox_url~v2.7716530693983193110",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-07T12:00:29+00:00"
+  },
+  {
+   "date": "2026-12-07",
+   "hook": "5 Trader Joe's Beef Dinners to Pick Dinner NOW 😳🍔",
+   "subline": "Ready in 30 minutes or less 🍝",
+   "title": "5 Trader Joe's Beef Dinners to Pick Dinner NOW 😳🍔",
+   "caption": "💾 SAVE this for the next time you're about to order takeout 😭🍜\n\n1. Smashed Cheddar Beef Burgers\n2. BBQ Beef Sweet Potato Jackets\n3. Creamy Beef & Mushroom Orzo\n4. Sloppy Joe Cheddar Melts\n5. Tater Tot Taco Bake\n\nWhich one would you make first? Tell us your pick 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #groundbeefrecipes #beefrecipes",
+   "files": [
+    "card:new-smashed-cheddar-beef-burgers-b8dfe-1",
+    "card:new-bbq-beef-sweet-potato-jackets-88a60-1",
+    "card:new-creamy-beef-mushroom-orzo-30b20-1",
+    "card:new-sloppy-joe-cheddar-melts-3ef0a-1",
+    "card:new-tater-tot-taco-bake-bdaf1-1"
+   ],
+   "groups": [
+    "new-smashed-cheddar-beef-burgers-b8dfe",
+    "new-bbq-beef-sweet-potato-jackets-88a60",
+    "new-creamy-beef-mushroom-orzo-30b20",
+    "new-sloppy-joe-cheddar-melts-3ef0a",
+    "new-tater-tot-taco-bake-bdaf1"
+   ],
+   "dishes": [
+    "Smashed Cheddar Beef Burgers",
+    "BBQ Beef Sweet Potato Jackets",
+    "Creamy Beef & Mushroom Orzo",
+    "Sloppy Joe Cheddar Melts",
+    "Tater Tot Taco Bake"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    724,
+    856
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "tonight",
+    "label": "beef mince and beef dinners",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one would you make first? Tell us your pick 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Trader Joe's Beef Dinners to Pick Dinner NOW 😳🍔",
+     "subline": "Ready in 30 minutes or less 🍝",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Trader Joe's Dinners When Your Wallet Says NO 😭💸",
+     "subline": "Big flavor, zero fuss 👀",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Trader Joe's Dinners That Make Dinner DECISIONS EASY 😍🍝",
+     "subline": "5 meals, one grocery run 💚",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-07T15:29:43+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-07-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716592564899743766",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-07T16:00:30+00:00"
   }
  ]
 }

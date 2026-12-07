@@ -9376,6 +9376,94 @@
    "publish_id": "p_inbox_url~v2.7716530768285386774",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-07T12:00:42+00:00"
+  },
+  {
+   "date": "2026-12-07",
+   "hook": "5 Sainsbury's LAZY dinners that actually save dinner 😩🙌",
+   "subline": "Ready with zero faff 😋",
+   "title": "5 Sainsbury's LAZY dinners that actually save dinner 😩🙌",
+   "caption": "💾 SAVE this for Monday nights when you CANNOT be bothered to cook 😩⏰\n\n1. One-Pan Cheesy Beef Penne\n2. Sausage, Tomato & Mozzarella Orzo\n3. Crispy Cajun Chicken Fries\n4. Tangy Tuna & Tomato Penne Skillet\n5. Baked Cheesy Bacon & Pea Jackets\n\nWhich one are you making first this week? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#sainsburys #sainsburysuk #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-one-pan-cheesy-beef-penne-8cfac-1",
+    "card:new-sausage-tomato-mozzarella-orzo-a5d87-1",
+    "card:new-crispy-cajun-chicken-fries-66106-1",
+    "card:new-tangy-tuna-tomato-penne-skillet-c476e-1",
+    "card:new-baked-cheesy-bacon-pea-jackets-9b465-1"
+   ],
+   "groups": [
+    "new-one-pan-cheesy-beef-penne-8cfac",
+    "new-sausage-tomato-mozzarella-orzo-a5d87",
+    "new-crispy-cajun-chicken-fries-66106",
+    "new-tangy-tuna-tomato-penne-skillet-c476e",
+    "new-baked-cheesy-bacon-pea-jackets-9b465"
+   ],
+   "dishes": [
+    "One-Pan Cheesy Beef Penne",
+    "Sausage, Tomato & Mozzarella Orzo",
+    "Crispy Cajun Chicken Fries",
+    "Tangy Tuna & Tomato Penne Skillet",
+    "Baked Cheesy Bacon & Pea Jackets"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    244,
+    512
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "sainsburys",
+   "brief": null,
+   "theme": {
+    "collection": "under-150",
+    "angle": "tired",
+    "label": "dinners under £1.50 a portion",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which one are you making first this week? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Sainsbury's Dinners to Send Your OH When They're Knackered 😂🍚",
+     "subline": "No takeaway panic, proper dinner 😋",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Sainsbury's LAZY dinners that actually save dinner 😩🙌",
+     "subline": "Ready with zero faff 😋",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Sainsbury's Dinners That Stretch a Small Shop 😳🛒",
+     "subline": "More meal, less faff 😋",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-07T15:32:37+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-07-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716592600875026454",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-07T16:00:44+00:00"
   }
  ]
 }
