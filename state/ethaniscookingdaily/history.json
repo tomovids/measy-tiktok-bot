@@ -9464,6 +9464,94 @@
    "publish_id": "p_inbox_url~v2.7716592600875026454",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-07T16:00:44+00:00"
+  },
+  {
+   "date": "2026-12-08",
+   "hook": "5 Lidl Dinners That Stretch Your Shop Till Payday 💸😏",
+   "subline": "Big flavour, tiny faff 😋",
+   "title": "5 Lidl Dinners That Stretch Your Shop Till Payday 💸😏",
+   "caption": "💾 SAVE this for when Wednesday hits and you've got nothing left for tea 😭🛒\n\n1. Chipotle Chicken Jackets\n2. One-Pan Cheesy Taco Rice\n3. Honey-Mustard Salmon Rice Bowl\n4. One-Pan Ham, Leek & Cheese Penne\n5. Crispy Chorizo & Peppers Wraps\n\nWhich one are you cooking first? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #dinnerideas #mealideas",
+   "files": [
+    "card:new-chipotle-chicken-jackets-4da13-1",
+    "card:new-one-pan-cheesy-taco-rice-7fcf2-1",
+    "card:new-honey-mustard-salmon-rice-bowl-fb7af-1",
+    "card:new-one-pan-ham-leek-cheese-penne-40d02-1",
+    "card:new-crispy-chorizo-peppers-wraps-c4f21-1"
+   ],
+   "groups": [
+    "new-chipotle-chicken-jackets-4da13",
+    "new-one-pan-cheesy-taco-rice-7fcf2",
+    "new-honey-mustard-salmon-rice-bowl-fb7af",
+    "new-one-pan-ham-leek-cheese-penne-40d02",
+    "new-crispy-chorizo-peppers-wraps-c4f21"
+   ],
+   "dishes": [
+    "Chipotle Chicken Jackets",
+    "One-Pan Cheesy Taco Rice",
+    "Honey-Mustard Salmon Rice Bowl",
+    "One-Pan Ham, Leek & Cheese Penne",
+    "Crispy Chorizo & Peppers Wraps"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    236,
+    628
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "anything",
+    "angle": "midweek",
+    "label": "a mix of the best dinners",
+    "angle_text": "midweek slump: you've got nothing left by Wednesday"
+   },
+   "question": "Which one are you cooking first? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl Dinners to Rescue Your Midweek Slump 😩🍚",
+     "subline": "Nothing left by Wednesday? Dinner sorted 😋",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Lidl Dinners That Stretch Your Shop Till Payday 💸😏",
+     "subline": "Big flavour, tiny faff 😋",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Lidl Dinners to Send Your Housemate RN 😂",
+     "subline": "They can cook one, you keep the sofa 🙌",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-08T06:02:05+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716816763132037123",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-08T06:30:43+00:00"
   }
  ]
 }
