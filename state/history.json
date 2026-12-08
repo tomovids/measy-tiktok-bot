@@ -15334,6 +15334,99 @@
    "publish_id": "p_inbox_url~v2.7716901752834082838",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-08T12:00:14+00:00"
+  },
+  {
+   "date": "2026-12-08",
+   "hook": "5 Lidl Dinners That Taste Way More Expensive Than They Are 😏🤤",
+   "subline": "Impress without the big shop 😳",
+   "title": "5 Lidl Dinners That Taste Way More Expensive Than They Are 😏🤤",
+   "caption": "💾 SAVE this for when you have NO idea what's for tea 😩🍚\n\n1. Loaded Bacon & Cheddar Fries\n2. Honey-Chilli Halloumi Rice Bowl\n3. Maple-Mustard Sausage Orzo\n4. Garlicky Bacon & Spinach Flatbreads\n5. Maple-Soy Turkey Rice Bowl\n\nWhich one would you make first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #dinnerideas #mealideas",
+   "files": [
+    "card:new-loaded-bacon-cheddar-fries-f55c4-1",
+    "card:new-honey-chilli-halloumi-rice-bowl-fea05-1",
+    "card:new-maple-mustard-sausage-orzo-ad8d7-1",
+    "card:new-garlicky-bacon-spinach-flatbreads-3b076-1",
+    "card:new-maple-soy-turkey-rice-bowl-9eacf-1"
+   ],
+   "groups": [
+    "new-loaded-bacon-cheddar-fries-f55c4",
+    "new-honey-chilli-halloumi-rice-bowl-fea05",
+    "new-maple-mustard-sausage-orzo-ad8d7",
+    "new-garlicky-bacon-spinach-flatbreads-3b076",
+    "new-maple-soy-turkey-rice-bowl-9eacf"
+   ],
+   "dishes": [
+    "Loaded Bacon & Cheddar Fries",
+    "Honey-Chilli Halloumi Rice Bowl",
+    "Maple-Mustard Sausage Orzo",
+    "Garlicky Bacon & Spinach Flatbreads",
+    "Maple-Soy Turkey Rice Bowl"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    200,
+    572
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "anything",
+    "angle": "no-idea",
+    "label": "a mix of the best dinners",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one would you make first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl dinners that stop you ordering a takeaway 💸🍜",
+     "subline": "No delivery drama 😋",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Lidl Meals I'd Make If I Had NO Money Till Payday 😭🛒",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Lidl Dinners That Taste Way More Expensive Than They Are 😏🤤",
+     "subline": "Impress without the big shop 😳",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Lidl dinners that'll end the 'what's for tea?' chat 😂👇",
+     "subline": "Tag your other half 👀",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-08T15:25:04+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-08-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716963599067105302",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-08T16:00:15+00:00"
   }
  ]
 }

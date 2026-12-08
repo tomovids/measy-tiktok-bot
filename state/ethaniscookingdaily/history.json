@@ -9650,6 +9650,99 @@
    "publish_id": "p_inbox_url~v2.7716901833998043158",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-08T12:00:41+00:00"
+  },
+  {
+   "date": "2026-12-08",
+   "hook": "5 Aldi Chicken Dinners When You're Skint but Want FLAVOUR 😭💸",
+   "subline": "Big taste, tiny faff 😋",
+   "title": "5 Aldi Chicken Dinners When You're Skint but Want FLAVOUR 😭💸",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to decide what to cook tonight 😩🍗\n\n1. Quick Chicken Tikka Masala\n2. Pesto Chicken & Tomato Flatbreads\n3. Smoky Maple Chicken & Sweet Potato Skillet\n4. Creamy Chicken Mornay Bake\n5. Maple-Chilli Crispy Chicken Bowl\n\nWhich one are you cooking tonight? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #chickenrecipes #chickendinner",
+   "files": [
+    "card:new-quick-chicken-tikka-masala-1b3e8-1",
+    "card:new-pesto-chicken-tomato-flatbreads-87f40-1",
+    "card:new-smoky-maple-chicken-sweet-potato-skillet-8e2a3-1",
+    "card:new-creamy-chicken-mornay-bake-684ef-1",
+    "card:new-maple-chilli-crispy-chicken-bowl-4f599-1"
+   ],
+   "groups": [
+    "new-quick-chicken-tikka-masala-1b3e8",
+    "new-pesto-chicken-tomato-flatbreads-87f40",
+    "new-smoky-maple-chicken-sweet-potato-skillet-8e2a3",
+    "new-creamy-chicken-mornay-bake-684ef",
+    "new-maple-chilli-crispy-chicken-bowl-4f599"
+   ],
+   "dishes": [
+    "Quick Chicken Tikka Masala",
+    "Pesto Chicken & Tomato Flatbreads",
+    "Smoky Maple Chicken & Sweet Potato Skillet",
+    "Creamy Chicken Mornay Bake",
+    "Maple-Chilli Crispy Chicken Bowl"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    156,
+    652
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "chicken",
+    "angle": "tonight",
+    "label": "chicken dinners",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one are you cooking tonight? 👇",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Chicken Dinners to Decide Tonight 😩🍗",
+     "subline": "Too knackered to think? Dinner sorted 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners When You're Skint but Want FLAVOUR 😭💸",
+     "subline": "Big taste, tiny faff 😋",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners Your Housemate Needs 😂🍗",
+     "subline": "Send it to the flat chat 👇",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners To Rescue Tonight 😭🍗",
+     "subline": "Less faff, more flavour 👀",
+     "score": 7.5
+    }
+   ],
+   "built_at": "2026-12-08T15:32:54+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716963670294693910",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-08T16:00:42+00:00"
   }
  ]
 }

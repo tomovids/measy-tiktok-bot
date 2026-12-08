@@ -9727,6 +9727,94 @@
    "publish_id": "p_inbox_url~v2.7716901791341955094",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-08T12:00:28+00:00"
+  },
+  {
+   "date": "2026-12-08",
+   "hook": "5 LAZY Walmart creamy dinners for nights you can't even 😴🧀",
+   "subline": "ready in 25 minutes or less ⏰",
+   "title": "5 LAZY Walmart creamy dinners for nights you can't even 😴🧀",
+   "caption": "💾 SAVE this for when midweek hits and you've got zero dinner ideas 😩🍝\n\n1. Buffalo Ranch Turkey Rice Bowl\n2. Skillet Cheesy Sausage Potatoes\n3. Parmesan Beef & Broccoli Rice\n4. Sun-Dried Tomato Chicken Penne\n5. Creamy Maple Sausage Gnocchi\n\nWhich one are you trying first? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #creamypasta #comfortfood",
+   "files": [
+    "card:new-buffalo-ranch-turkey-rice-bowl-26d42-1",
+    "card:new-skillet-cheesy-sausage-potatoes-cf5c8-1",
+    "card:new-parmesan-beef-broccoli-rice-b29db-1",
+    "card:new-sun-dried-tomato-chicken-penne-8d0b8-1",
+    "card:new-creamy-maple-sausage-gnocchi-133a4-1"
+   ],
+   "groups": [
+    "new-buffalo-ranch-turkey-rice-bowl-26d42",
+    "new-skillet-cheesy-sausage-potatoes-cf5c8",
+    "new-parmesan-beef-broccoli-rice-b29db",
+    "new-sun-dried-tomato-chicken-penne-8d0b8",
+    "new-creamy-maple-sausage-gnocchi-133a4"
+   ],
+   "dishes": [
+    "Buffalo Ranch Turkey Rice Bowl",
+    "Skillet Cheesy Sausage Potatoes",
+    "Parmesan Beef & Broccoli Rice",
+    "Sun-Dried Tomato Chicken Penne",
+    "Creamy Maple Sausage Gnocchi"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1128,
+    1376
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "creamy",
+    "angle": "midweek",
+    "label": "creamy dinners",
+    "angle_text": "midweek slump: you've got nothing left by Wednesday"
+   },
+   "question": "Which one are you trying first? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart creamy dinners that beat ordering takeout 😏🍜",
+     "subline": "better than takeout, no delivery 😏",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Walmart creamy dinners that'll feel like a cheat meal 😋🤤",
+     "subline": "comfort food that feels fancy 🤤",
+     "score": 7.0
+    },
+    {
+     "hook": "5 LAZY Walmart creamy dinners for nights you can't even 😴🧀",
+     "subline": "ready in 25 minutes or less ⏰",
+     "score": 9.0
+    }
+   ],
+   "built_at": "2026-12-08T15:29:07+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716963640737269782",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-08T16:00:29+00:00"
   }
  ]
 }
