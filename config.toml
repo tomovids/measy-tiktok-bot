@@ -19,6 +19,10 @@ timezone = "Europe/London"
 # daily stats, state/tuning.json) come up more often, every store still gets at least about 1 post in
 # 8 so it keeps being tested, and an account never uses the same store twice in a row.
 plan = ["smart"]
+# "smart" keeps Aldi (the best performer by far) at about 65% of posts and never lets an account go
+# 3 posts in a row without it; the other stores share the rest by results, so they keep being tested.
+anchor = "aldi"
+anchor_share = 0.65
 
 [picker]
 recipes_per_post = 5

@@ -52,12 +52,18 @@ def test_unknown_account(cfg):
 
 
 def test_ethan_picks_by_results_and_skips_measys_store(cfg):
+    """Aldi can come up any time (the anchor); the other stores skip the account's last store and
+    the store Measy used today."""
     acfg = config.account_cfg(cfg, config.get_account(cfg, "ethaniscookingdaily"))
     hist = History()
-    hist.add({"date": "2026-10-01", "store": "aldi", "status": SENT})
-    for d in range(30):
+    hist.add({"date": "2026-09-30", "store": "aldi", "status": SENT})
+    hist.add({"date": "2026-10-01", "store": "lidl", "status": SENT})
+    seen = set()
+    for d in range(60):
         s = stores.choose(hist, acfg, random.Random(d), 0, taken={"tesco"}, mults={"lidl": 1.3})
-        assert s.id not in {"aldi", "tesco"}          # not its last store, not Measy's today
+        assert s.id not in {"lidl", "tesco"}           # not its last store, not Measy's today
+        seen.add(s.id)
+    assert "aldi" in seen and len(seen) >= 3
 
 
 def test_rotate_plan_still_works(cfg):

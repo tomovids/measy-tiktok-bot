@@ -78,7 +78,8 @@ def choose(hist: History, cfg: dict, rng: random.Random, index: int = 0,
            taken: set[str] | frozenset = frozenset(), mults: dict[str, float] | None = None) -> Store:
     """The store for the day's post number `index` (0-based) from [store_rotation] plan.
 
-    A fixed id gives that store. "smart" picks by results (`mults`: store id -> view multiplier
+    A fixed id gives that store. "smart": the [store_rotation] anchor store (Aldi) for its
+    anchor_share of posts and never 3 posts in a row without it; the rest picked by results (`mults`: store id -> view multiplier
     from tuning): better stores more often, every store at least SMART_FLOOR of the time, never
     the store this account used last. "rotate" gives the next store in turn: the one whose last
     post is oldest, never-used first, from the stores the plan doesn't fix. `taken`: stores
@@ -95,6 +96,15 @@ def choose(hist: History, cfg: dict, rng: random.Random, index: int = 0,
     posts = sorted((p for p in hist.accepted() if not p.get("extra")),
                    key=lambda p: (p["date"], p.get("sent_at", "")))
     if entry == "smart":
+        rot = cfg.get("store_rotation", {})
+        anchor, share = rot.get("anchor"), float(rot.get("anchor_share", 0) or 0)
+        if anchor and share > 0 and any(s.id == anchor for s in stores):
+            # the anchor store (Aldi): its fixed share of posts, and never 3 posts in a row without it
+            # (it may repeat, and other accounts posting it the same day doesn't matter)
+            recent = [p.get("store", "aldi") for p in posts[-2:]]
+            if rng.random() < share or (len(recent) == 2 and anchor not in recent):
+                return by_id(cfg, anchor)
+            stores = [s for s in stores if s.id != anchor] or stores
         pool = [s for s in stores if s.id not in taken] or stores
         if len(pool) > 2 and posts:
             pool = [s for s in pool if s.id != posts[-1].get("store")] or pool

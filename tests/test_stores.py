@@ -22,24 +22,28 @@ def tester_cfg(cfg):
 
 
 def test_smart_picks_better_stores_more_but_tests_them_all(cfg):
-    """Measy's stores are picked by results: the best one most often, every one still tested,
-    never the same store twice in a row."""
+    """Aldi (the anchor) about 65% of posts and never 3 posts in a row without it; the other stores
+    picked by results, every one still tested, and none of them twice in a row."""
     from collections import Counter
     assert cfg["store_rotation"]["plan"] == ["smart"]
     mults = {"aldi": 1.5, "tesco": 1.2, "lidl": 1.0, "asda": 0.8, "sainsburys": 0.8}
     hist, picks = History(), []
     for d in range(400):
         s = stores.choose(hist, cfg, random.Random(d), d % 2, mults=mults)
-        if picks:
+        if picks and s.id != "aldi":
             assert s.id != picks[-1]
+        if len(picks) >= 2:
+            assert "aldi" in (picks[-2], picks[-1], s.id)
         picks.append(s.id)
         day = date(2026, 1, 1) + timedelta(days=d // 2)
         hist.add({"date": day.isoformat(), "sent_at": f"{day}T{6 + 10 * (d % 2):02d}:30", "store": s.id,
                   "status": SENT})
     n = Counter(picks)
-    assert n.most_common(1)[0][0] == "aldi"
+    assert 0.6 <= n["aldi"] / len(picks) <= 0.85
     assert set(n) == {"aldi", "tesco", "lidl", "asda", "sainsburys"}
-    assert min(n.values()) >= 0.08 * len(picks)
+    others = {k: v for k, v in n.items() if k != "aldi"}
+    assert max(others, key=others.get) == "tesco"            # the best of the rest comes up most
+    assert min(n.values()) >= 0.02 * len(picks)
 
 
 def test_smart_weights_have_a_floor():
@@ -114,3 +118,4 @@ def test_caption_uses_store_hashtags_and_save_line(cfg):
     text = writer.caption(w, FIVE, cfg, store=lidl, rng=random.Random(0))
     assert "#lidl" in text and "#aldi" not in text and "#measy" in text
     assert "Aldi" not in text
+
