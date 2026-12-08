@@ -9552,6 +9552,104 @@
    "publish_id": "p_inbox_url~v2.7716816763132037123",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-08T06:30:43+00:00"
+  },
+  {
+   "date": "2026-12-08",
+   "hook": "5 Aldi Cheesy Dinners to End 'What's For Tea?' 😂🧀",
+   "subline": "Send to the one who never decides 👇",
+   "title": "5 Aldi Cheesy Dinners to End 'What's For Tea?' 😂🧀",
+   "caption": "💾 SAVE this for when your housemate texts 'what's for tea?' 😂🧀\n\n1. Mozzarella Salmon & Spinach Pasta\n2. Smoky Sausage & Pepper Traybake\n3. Ham, Cheese & Egg Jacket Boats\n4. BBQ Meatball Cheddar Subs\n5. Toasted Turkey & Cheddar Melt\n\nWhich one would you make first — and who are you sending this to? 😂\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheesy #comfortfood",
+   "files": [
+    "card:new-mozzarella-salmon-spinach-pasta-9dd7c-1",
+    "card:new-smoky-sausage-pepper-traybake-6ad4f-1",
+    "card:new-ham-cheese-egg-jacket-boats-4bde8-1",
+    "card:new-bbq-meatball-cheddar-subs-009a9-1",
+    "card:new-toasted-turkey-cheddar-melt-c1ec7-1"
+   ],
+   "groups": [
+    "new-mozzarella-salmon-spinach-pasta-9dd7c",
+    "new-smoky-sausage-pepper-traybake-6ad4f",
+    "new-ham-cheese-egg-jacket-boats-4bde8",
+    "new-bbq-meatball-cheddar-subs-009a9",
+    "new-toasted-turkey-cheddar-melt-c1ec7"
+   ],
+   "dishes": [
+    "Mozzarella Salmon & Spinach Pasta",
+    "Smoky Sausage & Pepper Traybake",
+    "Ham, Cheese & Egg Jacket Boats",
+    "BBQ Meatball Cheddar Subs",
+    "Toasted Turkey & Cheddar Melt"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    316,
+    648
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "cheesy",
+    "angle": "send",
+    "label": "cheesy dinners",
+    "angle_text": "send this to someone (partner, housemate, the group chat, your mum) who never knows what to cook"
+   },
+   "question": "Which one would you make first — and who are you sending this to? 😂",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Cheesy Dinners for When You're Knackered 😩🧀",
+     "subline": "Send to the mate who never cooks 😂",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners — Send to Your Housemate 😂🧀",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners That Beat a Takeaway 🧀😋",
+     "subline": "Melty, better, cheaper 💸",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners I'd Make Every Week 😍🧀",
+     "subline": "No faff, all melty joy 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners to End 'What's For Tea?' 😂🧀",
+     "subline": "Send to the one who never decides 👇",
+     "score": 9.0
+    }
+   ],
+   "built_at": "2026-12-08T11:31:00+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-08-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716901833998043158",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-08T12:00:41+00:00"
   }
  ]
 }

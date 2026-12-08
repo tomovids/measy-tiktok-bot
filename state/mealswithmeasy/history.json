@@ -9624,6 +9624,109 @@
    "publish_id": "p_inbox_url~v2.7716816738692057110",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-08T06:30:29+00:00"
+  },
+  {
+   "date": "2026-12-08",
+   "hook": "5 Aldi Wraps That Stretch Your Grocery Run Before Payday 💸",
+   "subline": "Save dinner without stressing the wallet 👀",
+   "title": "5 Aldi Wraps That Stretch Your Grocery Run Before Payday 💸",
+   "caption": "💾 SAVE this for when you HAVE NO IDEA what's for dinner this week 😭🛒\n\n1. Loaded BBQ Beef Nachos\n2. Garlic Butter Flatbreads\n3. Crispy Bean Quesadillas\n4. Cheesy Cajun Chicken Wraps\n5. Cheesy Pepperoni Pizza Wraps\n\nWhich one are you making tonight? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #wraps #flatbread",
+   "files": [
+    "card:loaded-bbq-beef-nachos-2",
+    "card:garlic-butter-flatbreads-1",
+    "card:crispy-bean-quesadillas-2",
+    "card:cheesy-cajun-chicken-wraps-1",
+    "card:cheesy-pepperoni-pizza-wraps-2"
+   ],
+   "groups": [
+    "loaded-bbq-beef-nachos",
+    "garlic-butter-flatbreads",
+    "crispy-bean-quesadillas",
+    "cheesy-cajun-chicken-wraps",
+    "cheesy-pepperoni-pizza-wraps"
+   ],
+   "dishes": [
+    "Loaded BBQ Beef Nachos",
+    "Garlic Butter Flatbreads",
+    "Crispy Bean Quesadillas",
+    "Cheesy Cajun Chicken Wraps",
+    "Cheesy Pepperoni Pizza Wraps"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1104,
+    1288
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "handheld",
+    "angle": "no-idea",
+    "label": "wraps, flatbreads and quesadillas",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one are you making tonight? 😋",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Wraps & Quesadillas for When You Have NO Idea 😩",
+     "subline": "Send this to the friend who never plans 👀",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Quesadillas & Wraps to Rescue Your Midweek Dinner 😳",
+     "subline": "Ready in 20 minutes or less ⏰",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Wraps That Stretch Your Grocery Run Before Payday 💸",
+     "subline": "Save dinner without stressing the wallet 👀",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi Wraps to Text Your Roommate When You're Too Tired 😂",
+     "subline": "Send this before someone orders takeout 😋",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Wraps Better Than a Takeout Date 😏",
+     "subline": "Big flavor, zero delivery drama 🍔",
+     "score": 5.5
+    },
+    {
+     "hook": "5 LAZY Aldi Wraps for Nights You're Too Tired to Cook 😴",
+     "subline": "No-fuss, cheesy wins for the fam 🧀",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-08T11:27:14+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-08-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7716901791341955094",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-08T12:00:28+00:00"
   }
  ]
 }
