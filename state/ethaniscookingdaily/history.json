@@ -9743,6 +9743,99 @@
    "publish_id": "p_inbox_url~v2.7716963670294693910",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-08T16:00:42+00:00"
+  },
+  {
+   "date": "2026-12-09",
+   "hook": "5 Asda Weeknight Bakes That Beat a Takeaway 🤤🛒",
+   "subline": "Ready to feed the lot without drama 🛒",
+   "title": "5 Asda Weeknight Bakes That Beat a Takeaway 🤤🛒",
+   "caption": "💾 SAVE this for the next time you're about to order a takeaway 😭🍜\n\n1. BBQ Beef & Cheddar Pasta Bake\n2. Creamy Ham & Mushroom Penne\n3. Crispy Garlic Salmon Rice Bowl\n4. Buffalo Turkey Mac & Cheese\n5. Cheesy Chicken & Bacon Bake\n\nWhich one are you making first? Tell us 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#asda #asdauk #asdafinds #budgetmeals #easydinner #ukfood #measy #comfortfood #cosydinner",
+   "files": [
+    "card:new-bbq-beef-cheddar-pasta-bake-e30d2-1",
+    "card:new-creamy-ham-mushroom-penne-ceade-1",
+    "card:new-crispy-garlic-salmon-rice-bowl-5d9d7-1",
+    "card:new-buffalo-turkey-mac-cheese-a3924-1",
+    "card:new-cheesy-chicken-bacon-bake-44cde-1"
+   ],
+   "groups": [
+    "new-bbq-beef-cheddar-pasta-bake-e30d2",
+    "new-creamy-ham-mushroom-penne-ceade",
+    "new-crispy-garlic-salmon-rice-bowl-5d9d7",
+    "new-buffalo-turkey-mac-cheese-a3924",
+    "new-cheesy-chicken-bacon-bake-44cde"
+   ],
+   "dishes": [
+    "BBQ Beef & Cheddar Pasta Bake",
+    "Creamy Ham & Mushroom Penne",
+    "Crispy Garlic Salmon Rice Bowl",
+    "Buffalo Turkey Mac & Cheese",
+    "Cheesy Chicken & Bacon Bake"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    252,
+    500
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "asda",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "takeaway",
+    "label": "cosy comfort food",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which one are you making first? Tell us 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.3,
+   "hook_candidates": [
+    {
+     "hook": "5 Asda Cosy Dinners Better Than a Takeaway 😋🍝",
+     "subline": "Big flavour, cosy nights in 😋",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Asda Comfort Dinners to Rescue Midweek 😩🍚",
+     "subline": "",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Asda Cheesy Dinners When You're Knackered 🧀😴",
+     "subline": "",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Asda Weeknight Bakes That Beat a Takeaway 🤤🛒",
+     "subline": "Ready to feed the lot without drama 🛒",
+     "score": 8.3
+    }
+   ],
+   "built_at": "2026-12-09T06:05:47+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717187812323346454",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-09T06:30:41+00:00"
   }
  ]
 }

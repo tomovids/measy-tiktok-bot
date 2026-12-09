@@ -9815,6 +9815,99 @@
    "publish_id": "p_inbox_url~v2.7716963640737269782",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-08T16:00:29+00:00"
+  },
+  {
+   "date": "2026-12-09",
+   "hook": "5 Aldi Mexican Dinners That Save Your Weeknight 😍🌮",
+   "subline": "",
+   "title": "5 Aldi Mexican Dinners That Save Your Weeknight 😍🌮",
+   "caption": "💾 SAVE this for the next time you're about to order takeout 😭🌮\n\n1. Zesty Lime Chicken Tacos\n2. Speedy Beef & Rice Burritos\n3. Crispy Black Bean Nachos\n4. Sizzling Sausage Street Tacos\n5. Melty Three-Cheese Quesadillas\n\nWhich one are you making first? Who needs this in your chat? 🌮\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #quesadilla #mexicanfood",
+   "files": [
+    "card:new-zesty-lime-chicken-tacos-977df-1",
+    "card:new-speedy-beef-rice-burritos-0f87e-1",
+    "card:new-crispy-black-bean-nachos-d2c47-1",
+    "card:new-sizzling-sausage-street-tacos-5f356-1",
+    "card:new-melty-three-cheese-quesadillas-25f54-1"
+   ],
+   "groups": [
+    "new-zesty-lime-chicken-tacos-977df",
+    "new-speedy-beef-rice-burritos-0f87e",
+    "new-crispy-black-bean-nachos-d2c47",
+    "new-sizzling-sausage-street-tacos-5f356",
+    "new-melty-three-cheese-quesadillas-25f54"
+   ],
+   "dishes": [
+    "Zesty Lime Chicken Tacos",
+    "Speedy Beef & Rice Burritos",
+    "Crispy Black Bean Nachos",
+    "Sizzling Sausage Street Tacos",
+    "Melty Three-Cheese Quesadillas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    744,
+    1008
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "mexican",
+    "angle": "send",
+    "label": "Mexican-style dinners (tacos, quesadillas, burritos, nachos)",
+    "angle_text": "send this to someone (partner, housemate, the group chat, your mum) who never knows what to cook"
+   },
+   "question": "Which one are you making first? Who needs this in your chat? 🌮",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Mexican Meals for Nights You Can't Decide 😩🌮",
+     "subline": "Send to the friend who never plans 😂",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Mexican Dinners to Send Your Partner 😂🌮",
+     "subline": "Stop the 'what's for dinner?' texts 😂",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Mexican Dinners That Save Your Weeknight 😍🌮",
+     "subline": "",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Aldi Mexican Dinners to Plan for the Weekend 😋🌮",
+     "subline": "Make it your weekend cheat night 😏",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-09T06:00:35+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717187799299983382",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-09T06:30:27+00:00"
   }
  ]
 }
