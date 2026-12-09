@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 72,
+ "scored_posts": 73,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -36,9 +36,9 @@
     "avg_ratio": 1.39
    },
    "noodles": {
-    "mult": 1.1,
-    "posts": 1,
-    "avg_ratio": 1.41
+    "mult": 1.04,
+    "posts": 2,
+    "avg_ratio": 1.11
    },
    "asian": {
     "mult": 1.03,
@@ -158,9 +158,9 @@
     "avg_ratio": 0.86
    },
    "weekly-shop": {
-    "mult": 1.22,
-    "posts": 1,
-    "avg_ratio": 1.88
+    "mult": 1.14,
+    "posts": 2,
+    "avg_ratio": 1.34
    },
    "tired": {
     "mult": 1.18,
@@ -413,6 +413,11 @@
     "mult": 1.0,
     "posts": 1,
     "avg_ratio": 1.0
+   },
+   "new-smoky-bacon-mushroom-noodles-4a976": {
+    "mult": 0.95,
+    "posts": 1,
+    "avg_ratio": 0.8
    }
   },
   "store": {
@@ -437,9 +442,9 @@
     "avg_ratio": 1.01
    },
    "aldi": {
-    "mult": 1.2,
-    "posts": 34,
-    "avg_ratio": 1.22
+    "mult": 1.19,
+    "posts": 35,
+    "avg_ratio": 1.2
    }
   }
  },

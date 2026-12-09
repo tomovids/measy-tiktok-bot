@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 75,
+ "scored_posts": 76,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -56,9 +56,9 @@
     "avg_ratio": 1.11
    },
    "asian": {
-    "mult": 0.93,
-    "posts": 3,
-    "avg_ratio": 0.86
+    "mult": 0.99,
+    "posts": 4,
+    "avg_ratio": 0.98
    },
    "rice": {
     "mult": 1.65,
@@ -148,9 +148,9 @@
     "avg_ratio": 1.68
    },
    "date-night": {
-    "mult": 1.5,
-    "posts": 1,
-    "avg_ratio": 2.99
+    "mult": 1.46,
+    "posts": 2,
+    "avg_ratio": 2.16
    },
    "family": {
     "mult": 1.24,
@@ -353,6 +353,11 @@
     "mult": 1.39,
     "posts": 1,
     "avg_ratio": 2.56
+   },
+   "new-hoisin-beef-ramen-bowl-5b899": {
+    "mult": 1.08,
+    "posts": 1,
+    "avg_ratio": 1.33
    }
   },
   "store": {
@@ -362,9 +367,9 @@
     "avg_ratio": 1.23
    },
    "aldius": {
-    "mult": 1.82,
-    "posts": 26,
-    "avg_ratio": 1.92
+    "mult": 1.81,
+    "posts": 27,
+    "avg_ratio": 1.9
    },
    "traderjoes": {
     "mult": 1.38,
