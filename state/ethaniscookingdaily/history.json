@@ -9836,6 +9836,109 @@
    "publish_id": "p_inbox_url~v2.7717187812323346454",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-09T06:30:41+00:00"
+  },
+  {
+   "date": "2026-12-09",
+   "hook": "5 Aldi Fiery Dinners That Even Picky Kids Will Eat 😳🔥",
+   "subline": "Feed the lot and save your voice 🙌",
+   "title": "5 Aldi Fiery Dinners That Even Picky Kids Will Eat 😳🔥",
+   "caption": "💾 SAVE this for when the weekend calls for heat & no moaning 😭🔥\n\n1. Hot Honey BBQ Chicken Flatbreads\n2. Red-Hot Beef & Black Bean Rice\n3. Chilli-Cheese Sausage Jackets\n4. Fiery Halloumi & Pepper Traybake\n5. Spicy Tuna Melt Wraps\n\nWhich one would stop the moaning at your dinner table? 😏\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #spicyfood #fakeaway",
+   "files": [
+    "card:new-hot-honey-bbq-chicken-flatbreads-0e528-1",
+    "card:new-red-hot-beef-black-bean-rice-facfd-1",
+    "card:new-chilli-cheese-sausage-jackets-8fd4d-1",
+    "card:new-fiery-halloumi-pepper-traybake-0da2b-1",
+    "card:new-spicy-tuna-melt-wraps-4c1dc-1"
+   ],
+   "groups": [
+    "new-hot-honey-bbq-chicken-flatbreads-0e528",
+    "new-red-hot-beef-black-bean-rice-facfd",
+    "new-chilli-cheese-sausage-jackets-8fd4d",
+    "new-fiery-halloumi-pepper-traybake-0da2b",
+    "new-spicy-tuna-melt-wraps-4c1dc"
+   ],
+   "dishes": [
+    "Hot Honey BBQ Chicken Flatbreads",
+    "Red-Hot Beef & Black Bean Rice",
+    "Chilli-Cheese Sausage Jackets",
+    "Fiery Halloumi & Pepper Traybake",
+    "Spicy Tuna Melt Wraps"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    512,
+    928
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "spicy",
+    "angle": "family",
+    "label": "dinners with a kick (spicy)",
+    "angle_text": "feeding the whole family without the moaning"
+   },
+   "question": "Which one would stop the moaning at your dinner table? 😏",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Dinners With a Kick to Stop 'What's for Tea?' 🔥",
+     "subline": "Feed the whole lot without the moaning 😋",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi Spicy Dinners That Don't Break the Bank 💸🔥",
+     "subline": "Big heat, tiny budget 👀",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Meals to Send to Your Housemate Who Complains 😂🔥",
+     "subline": "Spicy, family-friendly and zero moaning 🙌",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi Dinners That Beat a Takeaway — With Heat 😏🔥",
+     "subline": "More flavour than delivery, less faff 👀",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Aldi Fiery Dinners That Even Picky Kids Will Eat 😳🔥",
+     "subline": "Feed the lot and save your voice 🙌",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi Spicy Dinners to Make This Weekend 🔥🛒",
+     "subline": "Saturday night heat, no moaning 😏",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-09T11:36:11+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717272926378625046",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-09T12:00:43+00:00"
   }
  ]
 }

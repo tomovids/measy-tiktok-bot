@@ -15525,6 +15525,109 @@
    "publish_id": "p_inbox_url~v2.7717186984669923350",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-09T06:30:14+00:00"
+  },
+  {
+   "date": "2026-12-09",
+   "hook": "5 Aldi dinners that beat a takeaway when you're knackered 😏🍔",
+   "subline": "Send to your OH — dinner sorted 👀",
+   "title": "5 Aldi dinners that beat a takeaway when you're knackered 😏🍔",
+   "caption": "💾 SAVE this for when you CANNOT be bothered after a long day 😭⏰\n\n1. Cheesy BBQ Loaded Fries\n2. Cheesy Tomato Pasta\n3. Crispy Beef Burrito Bowls\n4. Creamy Garlic Chicken Orzo\n5. Creamy Pesto Chicken Gnocchi\n\nWhich one are you making first tonight? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #quickdinner #20minutemeals",
+   "files": [
+    "card:cheesy-bbq-chicken-loaded-fries-2",
+    "card:cheesy-tomato-pasta-1",
+    "card:crispy-beef-burrito-bowls-1",
+    "card:creamy-garlic-chicken-orzo-2",
+    "card:creamy-pesto-chicken-gnocchi-1"
+   ],
+   "groups": [
+    "cheesy-bbq-chicken-loaded-fries",
+    "cheesy-tomato-pasta",
+    "crispy-beef-burrito-bowls",
+    "creamy-garlic-chicken-orzo",
+    "creamy-pesto-chicken-gnocchi"
+   ],
+   "dishes": [
+    "Cheesy BBQ Loaded Fries",
+    "Cheesy Tomato Pasta",
+    "Crispy Beef Burrito Bowls",
+    "Creamy Garlic Chicken Orzo",
+    "Creamy Pesto Chicken Gnocchi"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    108,
+    680
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "quick",
+    "angle": "tired",
+    "label": "dinners ready in 20 minutes or less",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which one are you making first tonight? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 LAZY Aldi dinners ready in 20 minutes or less 😴🍝",
+     "subline": "No faff, proper tea in 20 mins 😩",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi dinners that beat a takeaway when you're knackered 😏🍔",
+     "subline": "Send to your OH — dinner sorted 👀",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi dinners to pull together when you're proper wiped 😩🛒",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi dinners to stop you ordering takeaway tonight 😩🍜",
+     "subline": "Ready in 20 minutes or less ⏰",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi cheesy dinners for nights you can't be bothered 😋🧀",
+     "subline": "All on your plate in 20 minutes ⏰",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi dinners for when payday is ages away 😭💸",
+     "subline": "Cheap, quick and actually tasty 👀",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-09T11:26:29+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717272838163859479",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-09T12:00:14+00:00"
   }
  ]
 }

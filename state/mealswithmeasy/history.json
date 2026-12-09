@@ -9908,6 +9908,99 @@
    "publish_id": "p_inbox_url~v2.7717187799299983382",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-09T06:30:27+00:00"
+  },
+  {
+   "date": "2026-12-09",
+   "hook": "5 Walmart Dinners That Feel Like Takeout 😏🍜",
+   "subline": "No delivery, just cozy comfort 🤤",
+   "title": "5 Walmart Dinners That Feel Like Takeout 😏🍜",
+   "caption": "💾 SAVE this for when the nights get colder and you're too tired to deal with takeout 😭🍜\n\n1. Cheesy Tex-Mex Turkey Skillet\n2. Smoky Bacon Mac & Cheese\n3. Crispy Honey-Chili Salmon Wraps\n4. Spicy Garlic Beef Noodles\n5. Creamy Beef Stroganoff Pasta\n\nWhich one are you cooking first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #mealideas",
+   "files": [
+    "card:new-cheesy-tex-mex-turkey-skillet-2c4ed-1",
+    "card:new-smoky-bacon-mac-cheese-642f2-1",
+    "card:new-crispy-honey-chili-salmon-wraps-666f4-1",
+    "card:new-spicy-garlic-beef-noodles-ce6ba-1",
+    "card:new-creamy-beef-stroganoff-pasta-26d20-1"
+   ],
+   "groups": [
+    "new-cheesy-tex-mex-turkey-skillet-2c4ed",
+    "new-smoky-bacon-mac-cheese-642f2",
+    "new-crispy-honey-chili-salmon-wraps-666f4",
+    "new-spicy-garlic-beef-noodles-ce6ba",
+    "new-creamy-beef-stroganoff-pasta-26d20"
+   ],
+   "dishes": [
+    "Cheesy Tex-Mex Turkey Skillet",
+    "Smoky Bacon Mac & Cheese",
+    "Crispy Honey-Chili Salmon Wraps",
+    "Spicy Garlic Beef Noodles",
+    "Creamy Beef Stroganoff Pasta"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view from the corner of the parking lot",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    860,
+    960
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "anything",
+    "angle": "cosy",
+    "label": "a mix of the best dinners",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which one are you cooking first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Meals I'd Send My Roommate for Cozy Nights 😂🧀",
+     "subline": "Comfort food that'll actually deliver 😋",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Walmart Dinners That Feel Like Takeout 😏🍜",
+     "subline": "No delivery, just cozy comfort 🤤",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Walmart Cheesy & Saucy Dinners to Save Your Week 😳🧀",
+     "subline": "",
+     "score": 7.8
+    },
+    {
+     "hook": "5 LAZY Walmart Dinners Ready in 28 Minutes or Less ⏰😩",
+     "subline": "Drop this in your Wednesday lunch 😋",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-09T11:32:19+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717272872435288086",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-09T12:00:29+00:00"
   }
  ]
 }
