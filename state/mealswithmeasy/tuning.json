@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 76,
+ "scored_posts": 78,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -31,9 +31,9 @@
     "avg_ratio": 1.64
    },
    "italian": {
-    "mult": 1.31,
-    "posts": 4,
-    "avg_ratio": 1.54
+    "mult": 1.32,
+    "posts": 5,
+    "avg_ratio": 1.51
    },
    "beef": {
     "mult": 1.72,
@@ -47,8 +47,8 @@
    },
    "comfort": {
     "mult": 1.32,
-    "posts": 5,
-    "avg_ratio": 1.52
+    "posts": 6,
+    "avg_ratio": 1.48
    },
    "handheld": {
     "mult": 1.06,
@@ -176,6 +176,16 @@
     "mult": 1.59,
     "posts": 2,
     "avg_ratio": 2.47
+   },
+   "plan-today": {
+    "mult": 1.1,
+    "posts": 1,
+    "avg_ratio": 1.39
+   },
+   "sunday-reset": {
+    "mult": 1.08,
+    "posts": 1,
+    "avg_ratio": 1.31
    }
   },
   "lead": {
@@ -205,9 +215,9 @@
     "avg_ratio": 2.31
    },
    "hot-honey-chicken-flatbread-pizzas": {
-    "mult": 1.12,
-    "posts": 4,
-    "avg_ratio": 1.22
+    "mult": 1.16,
+    "posts": 5,
+    "avg_ratio": 1.25
    },
    "loaded-bbq-beef-nachos": {
     "mult": 1.34,
@@ -358,13 +368,18 @@
     "mult": 1.08,
     "posts": 1,
     "avg_ratio": 1.33
+   },
+   "new-korean-beef-nacho-fries-143f8": {
+    "mult": 1.08,
+    "posts": 1,
+    "avg_ratio": 1.31
    }
   },
   "store": {
    "walmart": {
-    "mult": 1.21,
-    "posts": 24,
-    "avg_ratio": 1.23
+    "mult": 1.22,
+    "posts": 26,
+    "avg_ratio": 1.24
    },
    "aldius": {
     "mult": 1.81,
