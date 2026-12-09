@@ -9939,6 +9939,94 @@
    "publish_id": "p_inbox_url~v2.7717272926378625046",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-09T12:00:43+00:00"
+  },
+  {
+   "date": "2026-12-09",
+   "hook": "5 Lidl Creamy Dinners Your Housemate Needs Right Now 😂🍝",
+   "subline": "Send this to your OH or flatmate 👇",
+   "title": "5 Lidl Creamy Dinners Your Housemate Needs Right Now 😂🍝",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to cook 😭😴\n\n1. Ham & Pea Creamy Pasta\n2. Garlic Mushroom Gnocchi\n3. Bacon & Leek Potato Gratin\n4. Smoky Paprika Chicken Rice\n5. Velvety Pesto Chicken Fusilli\n\nWhich one are you making first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #creamypasta #comfortfood",
+   "files": [
+    "card:new-ham-pea-creamy-pasta-99621-1",
+    "card:new-garlic-mushroom-gnocchi-9eaca-1",
+    "card:new-bacon-leek-potato-gratin-d3573-1",
+    "card:new-smoky-paprika-chicken-rice-0fd4c-1",
+    "card:new-velvety-pesto-chicken-fusilli-fd0b4-1"
+   ],
+   "groups": [
+    "new-ham-pea-creamy-pasta-99621",
+    "new-garlic-mushroom-gnocchi-9eaca",
+    "new-bacon-leek-potato-gratin-d3573",
+    "new-smoky-paprika-chicken-rice-0fd4c",
+    "new-velvety-pesto-chicken-fusilli-fd0b4"
+   ],
+   "dishes": [
+    "Ham & Pea Creamy Pasta",
+    "Garlic Mushroom Gnocchi",
+    "Bacon & Leek Potato Gratin",
+    "Smoky Paprika Chicken Rice",
+    "Velvety Pesto Chicken Fusilli"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    348,
+    620
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "creamy",
+    "angle": "send",
+    "label": "creamy dinners",
+    "angle_text": "send this to someone (partner, housemate, the group chat, your mum) who never knows what to cook"
+   },
+   "question": "Which one are you making first? 👇",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl Creamy Dinners Your Housemate Needs Right Now 😂🍝",
+     "subline": "Send this to your OH or flatmate 👇",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Lidl Creamy Dinners That Beat a Takeaway 😏🍝",
+     "subline": "Less faff, more comfort 😩",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Lidl Creamy Dinners To Stretch Your Shop 💸🍝",
+     "subline": "Feed the lot without the drama 🙌",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-09T15:40:18+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-09-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717334784594266134",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-09T16:00:41+00:00"
   }
  ]
 }

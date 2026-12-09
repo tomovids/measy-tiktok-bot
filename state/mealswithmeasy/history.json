@@ -10001,6 +10001,104 @@
    "publish_id": "p_inbox_url~v2.7717272872435288086",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-09T12:00:29+00:00"
+  },
+  {
+   "date": "2026-12-09",
+   "hook": "5 Trader Joe's Dinners to Decide RIGHT now 😳🍜",
+   "subline": "Send this to whoever won't pick dinner 👇",
+   "title": "5 Trader Joe's Dinners to Decide RIGHT now 😳🍜",
+   "caption": "💾 SAVE this for the next time you're about to order takeout 😩🍜\n\n1. Sweet-Soy Beef Ramen Bowl\n2. Smoky BBQ Sausage & Potato Skillet\n3. Cheesy Chicken Enchilada Rice Bake\n4. Cajun Shrimp & Cheddar Fries\n5. Maple-Chile Pork Sliders\n\nWhich one are you making tonight? Drop the number 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #copycatrecipes #takeoutathome",
+   "files": [
+    "card:new-sweet-soy-beef-ramen-bowl-f4eaa-1",
+    "card:new-smoky-bbq-sausage-potato-skillet-42b8e-1",
+    "card:new-cheesy-chicken-enchilada-rice-bake-9b6f1-1",
+    "card:new-cajun-shrimp-cheddar-fries-5cc5c-1",
+    "card:new-maple-chile-pork-sliders-e3ed1-1"
+   ],
+   "groups": [
+    "new-sweet-soy-beef-ramen-bowl-f4eaa",
+    "new-smoky-bbq-sausage-potato-skillet-42b8e",
+    "new-cheesy-chicken-enchilada-rice-bake-9b6f1",
+    "new-cajun-shrimp-cheddar-fries-5cc5c",
+    "new-maple-chile-pork-sliders-e3ed1"
+   ],
+   "dishes": [
+    "Sweet-Soy Beef Ramen Bowl",
+    "Smoky BBQ Sausage & Potato Skillet",
+    "Cheesy Chicken Enchilada Rice Bake",
+    "Cajun Shrimp & Cheddar Fries",
+    "Maple-Chile Pork Sliders"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, three-quarter view from the corner of the parking lot",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    424,
+    632
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "tonight",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one are you making tonight? Drop the number 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Trader Joe's Dinners for When You're Too Tired to Order In 😩🍜",
+     "subline": "No takeout drama, just big flavor 👀",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Trader Joe's Dinners to Send Your Roommate Right Now 😂🍜",
+     "subline": "Pick one, cancel the takeout order 👀",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Trader Joe's Takeout-Style Dinners That Beat Delivery 😏🍜",
+     "subline": "All doable tonight with one grocery run 👀",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Trader Joe's Dinners to Decide RIGHT now 😳🍜",
+     "subline": "Send this to whoever won't pick dinner 👇",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Trader Joe's Flavor-Packed Dinners for a Takeout Mood 🤤🍜",
+     "subline": "Comfort flavors, no delivery wait 😋",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-09T15:32:23+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-09-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717334722942257174",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-09T16:00:28+00:00"
   }
  ]
 }

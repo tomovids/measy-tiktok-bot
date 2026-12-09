@@ -15628,6 +15628,99 @@
    "publish_id": "p_inbox_url~v2.7717272838163859479",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-09T12:00:14+00:00"
+  },
+  {
+   "date": "2026-12-09",
+   "hook": "5 Aldi cosy comfort meals to plan into your week 😍",
+   "subline": "Midweek cosy vibes? Save these 😴",
+   "title": "5 Aldi cosy comfort meals to plan into your week 😍",
+   "caption": "💾 SAVE this for cosy midweek meals when you're knackered and need proper comfort 😭🛒\n\n1. Loaded BBQ Beef Jacket Potatoes\n2. Golden Garlic Chicken Melts\n3. One-Pan Turkey, Tomato & Cheese Orzo\n4. Fish Finger Jacket Melts\n5. Maple-Glazed Sausage Penne\n\nWhich one are you cooking first this week? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #comfortfood #cosydinner",
+   "files": [
+    "card:new-loaded-bbq-beef-jacket-potatoes-58c31-1",
+    "card:new-golden-garlic-chicken-melts-30b5d-1",
+    "card:new-one-pan-turkey-tomato-cheese-orzo-66beb-1",
+    "card:new-fish-finger-jacket-melts-760d3-1",
+    "card:new-maple-glazed-sausage-penne-eed8c-1"
+   ],
+   "groups": [
+    "new-loaded-bbq-beef-jacket-potatoes-58c31",
+    "new-golden-garlic-chicken-melts-30b5d",
+    "new-one-pan-turkey-tomato-cheese-orzo-66beb",
+    "new-fish-finger-jacket-melts-760d3",
+    "new-maple-glazed-sausage-penne-eed8c"
+   ],
+   "dishes": [
+    "Loaded BBQ Beef Jacket Potatoes",
+    "Golden Garlic Chicken Melts",
+    "One-Pan Turkey, Tomato & Cheese Orzo",
+    "Fish Finger Jacket Melts",
+    "Maple-Glazed Sausage Penne"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    332,
+    716
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "weekly-shop",
+    "label": "cosy comfort food",
+    "angle_text": "plan your weekly {store} shop around these"
+   },
+   "question": "Which one are you cooking first this week? 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi cosy dinners for proper comfort tonight 😋",
+     "subline": "Plan your week around these cosy hits 🍗",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi dinners that feel like a hug in a bowl 🫶",
+     "subline": "Save this for a cosy weekend in 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi loaded dinners to stop you ordering takeaway 😏🍔",
+     "subline": "Big flavour, tiny fuss 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi cosy comfort meals to plan into your week 😍",
+     "subline": "Midweek cosy vibes? Save these 😴",
+     "score": 8.0
+    }
+   ],
+   "built_at": "2026-12-09T15:26:37+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-09-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717333111180412950",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-09T16:00:13+00:00"
   }
  ]
 }
