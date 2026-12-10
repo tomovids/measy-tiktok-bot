@@ -15917,6 +15917,89 @@
    "publish_id": "p_inbox_url~v2.7717643921563764758",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-10T12:00:13+00:00"
+  },
+  {
+   "date": "2026-12-10",
+   "hook": "Full week of Aldi dinners for £20 — ready when knackered 😩💸",
+   "subline": "",
+   "title": "Full week of Aldi dinners for £20 — ready when knackered 😩💸",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Smoky Beef & Bean Jackets\n2. Crunchy Bacon Mac Bake\n3. Halloumi & Pepper Rice Skillet\n4. Piri-Piri Chicken Wraps\n5. Honey-Balsamic Chicken Penne\n\nWhich one would you make first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-smoky-beef-bean-jackets-3bbbd-1",
+    "card:new-crunchy-bacon-mac-bake-1a77b-1",
+    "card:new-halloumi-pepper-rice-skillet-7f964-1",
+    "card:new-piri-chicken-wraps-238b4-1",
+    "card:new-honey-balsamic-chicken-penne-b0617-1"
+   ],
+   "groups": [
+    "new-smoky-beef-bean-jackets-3bbbd",
+    "new-crunchy-bacon-mac-bake-1a77b",
+    "new-halloumi-pepper-rice-skillet-7f964",
+    "new-piri-chicken-wraps-238b4",
+    "new-honey-balsamic-chicken-penne-b0617"
+   ],
+   "dishes": [
+    "Smoky Beef & Bean Jackets",
+    "Crunchy Bacon Mac Bake",
+    "Halloumi & Pepper Rice Skillet",
+    "Piri-Piri Chicken Wraps",
+    "Honey-Balsamic Chicken Penne"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    112,
+    516
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "under-150",
+    "angle": "full-week",
+    "label": "dinners under £1.50 a portion",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which one would you make first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "Full week of Aldi dinners for £20 — ready when knackered 😩💸",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "A full week of Aldi dinners for £20 — proper tasty, no faff 😍🙌",
+     "subline": "Big flavour, tiny damage 🙌",
+     "score": 7.5
+    }
+   ],
+   "built_at": "2026-12-10T15:26:41+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717705622531704854",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-10T16:00:12+00:00"
   }
  ]
 }
