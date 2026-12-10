@@ -15814,6 +15814,109 @@
    "publish_id": "p_inbox_url~v2.7717558625706854422",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-10T06:30:13+00:00"
+  },
+  {
+   "date": "2026-12-10",
+   "hook": "5 Lidl fakeaway dinners to save your midweek tea 😭🍝",
+   "subline": "Cheap, saucy and proper tasty 😋",
+   "title": "5 Lidl fakeaway dinners to save your midweek tea 😭🍝",
+   "caption": "💾 SAVE this for the next time you're about to order takeaway 😭🍜\n\n1. Sticky Garlic Beef Loaded Fries\n2. Garlic Parmesan Chicken Flatbreads\n3. Cheesy Beef & Pepper Stuffed Flatbreads\n4. Loaded Taco Jacket Potato\n5. Sweet Chilli Chicken Noodles\n\nWhich fakeaway are you cooking first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:sticky-garlic-beef-loaded-fries-2",
+    "card:garlic-parmesan-chicken-flatbreads-2",
+    "card:cheesy-beef-pepper-stuffed-flatbreads-1",
+    "card:loaded-taco-jacket-potato-1",
+    "card:sweet-chilli-chicken-noodles-1"
+   ],
+   "groups": [
+    "sticky-garlic-beef-loaded-fries",
+    "garlic-parmesan-chicken-flatbreads",
+    "cheesy-beef-pepper-stuffed-flatbreads",
+    "loaded-taco-jacket-potato",
+    "sweet-chilli-chicken-noodles"
+   ],
+   "dishes": [
+    "Sticky Garlic Beef Loaded Fries",
+    "Garlic Parmesan Chicken Flatbreads",
+    "Cheesy Beef & Pepper Stuffed Flatbreads",
+    "Loaded Taco Jacket Potato",
+    "Sweet Chilli Chicken Noodles"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    316,
+    660
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "midweek",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "midweek slump: you've got nothing left by Wednesday"
+   },
+   "question": "Which fakeaway are you cooking first? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl fakeaways for when Wednesday eats your energy 😩🍜",
+     "subline": "Midweek rescue to stop a takeaway 😋",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Lidl LAZY fakeaways when you're proper knackered 😴🍔",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Lidl dinners that beat a takeaway on a school-night 😏💸",
+     "subline": "Send this to your housemate 👇",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Lidl fakeaway dinners to save your midweek tea 😭🍝",
+     "subline": "Cheap, saucy and proper tasty 😋",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Lidl meals I'd make if payday's ages away 😭🛒",
+     "subline": "",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Lidl fakeaways to stop you ordering in this Thursday 😏🍜",
+     "subline": "Weekend-level comfort, weeknight speed 😍",
+     "score": 7.5
+    }
+   ],
+   "built_at": "2026-12-10T11:25:34+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-10-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717643921563764758",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-10T12:00:13+00:00"
   }
  ]
 }

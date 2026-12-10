@@ -10125,6 +10125,100 @@
    "publish_id": "p_inbox_url~v2.7717558882813904918",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-10T06:30:39+00:00"
+  },
+  {
+   "date": "2026-12-10",
+   "hook": "5 Aldi LAZY Beef Dinners — Dinner Sorted Tonight 😴",
+   "subline": "Ready before you miss the telly 😋",
+   "title": "5 Aldi LAZY Beef Dinners — Dinner Sorted Tonight 😴",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to cook after a long day 😭⏰\n\n1. Cheesy Beef & Onion Mac\n2. Quick Beef Keema & Spinach\n3. BBQ Beef & Pepper Traybake\n4. One-Pan Cottage-Style Beef Pie\n5. Beef Ragu Cheese Jackets\n\nWhich one would you make first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #mincerecipes #beefrecipes",
+   "files": [
+    "card:new-cheesy-beef-onion-mac-404ea-1",
+    "card:new-quick-beef-keema-spinach-aa2e2-1",
+    "card:new-bbq-beef-pepper-traybake-a8304-1",
+    "card:new-one-pan-cottage-beef-pie-61c04-1",
+    "card:new-beef-ragu-cheese-jackets-43712-1"
+   ],
+   "groups": [
+    "new-cheesy-beef-onion-mac-404ea",
+    "new-quick-beef-keema-spinach-aa2e2",
+    "new-bbq-beef-pepper-traybake-a8304",
+    "new-one-pan-cottage-beef-pie-61c04",
+    "new-beef-ragu-cheese-jackets-43712"
+   ],
+   "dishes": [
+    "Cheesy Beef & Onion Mac",
+    "Quick Beef Keema & Spinach",
+    "BBQ Beef & Pepper Traybake",
+    "One-Pan Cottage-Style Beef Pie",
+    "Beef Ragu Cheese Jackets"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    232,
+    572
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "tired",
+    "label": "beef mince and beef dinners",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which one would you make first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Beef Dinners to Send Your OH When You're Done 😂",
+     "subline": "Dinner fixed, no moaning 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Beef Dinners Better Than Ordering In 😏",
+     "subline": "All big flavour, minimal effort 😋",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi LAZY Beef Dinners — Dinner Sorted Tonight 😴",
+     "subline": "Ready before you miss the telly 😋",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi Beef Dinners to Rescue Your Thursday Night 😩",
+     "subline": "Quick-ish recipes, proper comfort 😋",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-10T11:33:24+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717643989649917974",
+   "status": "FAILED",
+   "error": "TikTok error photo_pull_failed: TikTok could not make the draft\nTikTok couldn't download the slides from GitHub Pages. Run the workflow again; if it keeps happening, check the Pages site is up.",
+   "sent_at": "2026-12-10T12:00:37+00:00"
   }
  ]
 }
