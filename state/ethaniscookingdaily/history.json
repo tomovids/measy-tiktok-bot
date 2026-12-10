@@ -10027,6 +10027,104 @@
    "publish_id": "p_inbox_url~v2.7717334784594266134",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-09T16:00:41+00:00"
+  },
+  {
+   "date": "2026-12-10",
+   "hook": "5 Aldi Pasta Dinners That Beat a Takeaway 😏🍝",
+   "subline": "Weekend dinner, no delivery faff 🙌",
+   "title": "5 Aldi Pasta Dinners That Beat a Takeaway 😏🍝",
+   "caption": "💾 SAVE this for the weekend when you want fuss-free pasta nights 😋🍝\n\n1. Honey-Soy Chicken & Mushroom Penne\n2. Crispy Bacon & Broccoli Mac\n3. Tomato Beef & Basil Spaghetti\n4. Smoky Salmon & Pea Penne\n5. Cheesy Ham & Spinach Fusilli\n\nWhich one would you make first? Rate them out of 10 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:new-honey-soy-chicken-mushroom-penne-4598a-1",
+    "card:new-crispy-bacon-broccoli-mac-d9788-1",
+    "card:new-tomato-beef-basil-spaghetti-3c38b-1",
+    "card:new-smoky-salmon-pea-penne-42d74-1",
+    "card:new-cheesy-ham-spinach-fusilli-f6e8a-1"
+   ],
+   "groups": [
+    "new-honey-soy-chicken-mushroom-penne-4598a",
+    "new-crispy-bacon-broccoli-mac-d9788",
+    "new-tomato-beef-basil-spaghetti-3c38b",
+    "new-smoky-salmon-pea-penne-42d74",
+    "new-cheesy-ham-spinach-fusilli-f6e8a"
+   ],
+   "dishes": [
+    "Honey-Soy Chicken & Mushroom Penne",
+    "Crispy Bacon & Broccoli Mac",
+    "Tomato Beef & Basil Spaghetti",
+    "Smoky Salmon & Pea Penne",
+    "Cheesy Ham & Spinach Fusilli"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    168,
+    548
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "pasta",
+    "angle": "repeat",
+    "label": "pasta dinners",
+    "angle_text": "dinners I'd make on repeat / always go down well"
+   },
+   "question": "Which one would you make first? Rate them out of 10 👇",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Pasta Dinners I'd Make on Repeat 😋🍝",
+     "subline": "Proper repeat-worthy dinners 😍",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Pasta Dinners Your Housemate Will Steal 😂🍝",
+     "subline": "Simple, cheesy, no faff 😂",
+     "score": 8.0
+    },
+    {
+     "hook": "5 LAZY Aldi Pasta Dinners — Ready in 28 Minutes or Less ⏰🍝",
+     "subline": "For nights you're proper knackered 😴",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Pasta Dinners That Beat a Takeaway 😏🍝",
+     "subline": "Weekend dinner, no delivery faff 🙌",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Aldi Pasta Dinners That ALWAYS Go Down Well 😋🍝",
+     "subline": "Dinner the whole flat will agree on 👇",
+     "score": 7.5
+    }
+   ],
+   "built_at": "2026-12-10T06:06:25+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-10-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717558882813904918",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-10T06:30:39+00:00"
   }
  ]
 }

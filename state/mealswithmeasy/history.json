@@ -10099,6 +10099,109 @@
    "publish_id": "p_inbox_url~v2.7717334722942257174",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-09T16:00:28+00:00"
+  },
+  {
+   "date": "2026-12-10",
+   "hook": "5 Walmart Saucy Rice Bowls That DON'T Taste Cheap 😋🍚",
+   "subline": "Serious flavor, zero fuss 😏",
+   "title": "5 Walmart Saucy Rice Bowls That DON'T Taste Cheap 😋🍚",
+   "caption": "💾 SAVE this for when you're about to order takeout — cheaper and faster 😭🍚\n\n1. Cajun Chicken & Corn Rice Bowl\n2. Chipotle Turkey Rice Bowl\n3. Smoky Beef & Cheddar Rice Skillet\n4. Cheesy Sausage & Spinach Rice Bowl\n5. Honey-Sriracha Beef Rice Bowl\n\nWhich bowl are you trying first this week? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #ricebowl #copycatrecipes",
+   "files": [
+    "card:new-cajun-chicken-corn-rice-bowl-1a5f4-1",
+    "card:new-chipotle-turkey-rice-bowl-f1761-1",
+    "card:new-smoky-beef-cheddar-rice-skillet-fcc7a-1",
+    "card:new-cheesy-sausage-spinach-rice-bowl-8578c-1",
+    "card:new-honey-sriracha-beef-rice-bowl-83999-1"
+   ],
+   "groups": [
+    "new-cajun-chicken-corn-rice-bowl-1a5f4",
+    "new-chipotle-turkey-rice-bowl-f1761",
+    "new-smoky-beef-cheddar-rice-skillet-fcc7a",
+    "new-cheesy-sausage-spinach-rice-bowl-8578c",
+    "new-honey-sriracha-beef-rice-bowl-83999"
+   ],
+   "dishes": [
+    "Cajun Chicken & Corn Rice Bowl",
+    "Chipotle Turkey Rice Bowl",
+    "Smoky Beef & Cheddar Rice Skillet",
+    "Cheesy Sausage & Spinach Rice Bowl",
+    "Honey-Sriracha Beef Rice Bowl"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1432,
+    1536
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "rice",
+    "angle": "taste-cheap",
+    "label": "rice bowls and rice dinners",
+    "angle_text": "cheap dinners that don't taste cheap"
+   },
+   "question": "Which bowl are you trying first this week? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Rice Bowls That Save Dinner When You're Broke 😭🍚",
+     "subline": "Big flavor, tiny effort 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Walmart Rice Dinners Cheaper Than Ordering In 💸🍚",
+     "subline": "Send to your takeout group chat 🙌",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Walmart Rice Bowls Your Roommate Will Steal 😂🍚",
+     "subline": "No drama, all flavor 👀",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Walmart Rice Bowls You Can Pull Together Fast 😏🍚",
+     "subline": "Weeknight winners, no fuss 🙌",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Walmart Saucy Rice Bowls That DON'T Taste Cheap 😋🍚",
+     "subline": "Serious flavor, zero fuss 😏",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Walmart Rice Bowls To Make This Weekend 😍🍚",
+     "subline": "Lazy, cozy dinners for the weekend 😴",
+     "score": 5.0
+    }
+   ],
+   "built_at": "2026-12-10T06:02:55+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-10-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717558879789434902",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-10T06:30:26+00:00"
   }
  ]
 }
