@@ -10581,6 +10581,99 @@
    "publish_id": "p_inbox_url~v2.7718015080897644546",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-11T12:00:37+00:00"
+  },
+  {
+   "date": "2026-12-11",
+   "hook": "5 Aldi Rice Bowls to Rescue a Knackered Night 😴🍚",
+   "subline": "Ready in 25 minutes or less ⏰",
+   "title": "5 Aldi Rice Bowls to Rescue a Knackered Night 😴🍚",
+   "caption": "💾 SAVE this for your weekend Aldi shop — plan a week of rice bowls 😍🛒\n\n1. Sweet Chilli Chicken Rice Bowl\n2. Sticky Beef Rice Bowls\n3. Creamy Garlic Chicken Rice\n4. Crispy Beef Burrito Bowls\n5. Crispy Sweet Chilli Chicken Bowls\n\nWhich bowl are you trying first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #ricebowl #fakeaway",
+   "files": [
+    "card:sweet-chilli-chicken-rice-bowl-2",
+    "card:sticky-beef-rice-bowls-1",
+    "card:creamy-garlic-chicken-rice-1",
+    "card:crispy-beef-burrito-bowls-1",
+    "card:crispy-sweet-chilli-chicken-bowls-2"
+   ],
+   "groups": [
+    "sweet-chilli-chicken-rice-bowl",
+    "sticky-beef-rice-bowls",
+    "creamy-garlic-chicken-rice",
+    "crispy-beef-burrito-bowls",
+    "crispy-sweet-chilli-chicken-bowls"
+   ],
+   "dishes": [
+    "Sweet Chilli Chicken Rice Bowl",
+    "Sticky Beef Rice Bowls",
+    "Creamy Garlic Chicken Rice",
+    "Crispy Beef Burrito Bowls",
+    "Crispy Sweet Chilli Chicken Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    28,
+    592
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "rice",
+    "angle": "weekly-shop",
+    "label": "rice bowls and rice dinners",
+    "angle_text": "plan your weekly {store} shop around these"
+   },
+   "question": "Which bowl are you trying first? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Rice Bowls That Stop You Ordering Takeaway 😩🍚",
+     "subline": "Plan your Aldi shop around these 🍜",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi Rice Bowls to Send Your Housemate 😂🍚",
+     "subline": "Send to the group chat — dinner sorted 😂",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Rice Bowls to Rescue a Knackered Night 😴🍚",
+     "subline": "Ready in 25 minutes or less ⏰",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi Rice Bowls from £2.77 a portion 😳🍚",
+     "subline": "Proper fakeaway flavour, tiny cost 💸",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-11T15:32:37+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718076937717057538",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-11T16:00:39+00:00"
   }
  ]
 }

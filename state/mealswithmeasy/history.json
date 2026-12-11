@@ -10579,6 +10579,94 @@
    "publish_id": "p_inbox_url~v2.7718015007267145750",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-11T12:00:25+00:00"
+  },
+  {
+   "date": "2026-12-11",
+   "hook": "5 Walmart Takeout Copycats Ready in 20 Minutes 😋🍜",
+   "subline": "Keep the flavor, skip the delivery 🤤",
+   "title": "5 Walmart Takeout Copycats Ready in 20 Minutes 😋🍜",
+   "caption": "💾 SAVE this for when you can't decide dinner tonight — ready in 20 minutes 😩⏰\n\n1. Honey-Chile Beef Sliders\n2. Crispy Honey Soy Salmon Tacos\n3. Philly-Style Sausage Wraps\n4. Smoky Cheeseburger Mac\n5. Maple-BBQ Beef Rice Bowl\n\nWhich one are you making first tonight? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #quickdinner #20minutemeals",
+   "files": [
+    "card:new-honey-chile-beef-sliders-2fdde-1",
+    "card:new-crispy-honey-soy-salmon-tacos-152ad-1",
+    "card:new-philly-sausage-wraps-d4e64-1",
+    "card:new-smoky-cheeseburger-mac-daf19-1",
+    "card:new-maple-bbq-beef-rice-bowl-f75e9-1"
+   ],
+   "groups": [
+    "new-honey-chile-beef-sliders-2fdde",
+    "new-crispy-honey-soy-salmon-tacos-152ad",
+    "new-philly-sausage-wraps-d4e64",
+    "new-smoky-cheeseburger-mac-daf19",
+    "new-maple-bbq-beef-rice-bowl-f75e9"
+   ],
+   "dishes": [
+    "Honey-Chile Beef Sliders",
+    "Crispy Honey Soy Salmon Tacos",
+    "Philly-Style Sausage Wraps",
+    "Smoky Cheeseburger Mac",
+    "Maple-BBQ Beef Rice Bowl"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, straight-on view from across the parking lot, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    944,
+    1080
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "quick",
+    "angle": "tonight",
+    "label": "dinners ready in 20 minutes or less",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one are you making first tonight? 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.6,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Dinners to Send Your Roommate NOW 😂👇",
+     "subline": "Dinner decisions solved — 20 min or less ⏰",
+     "score": 7.1
+    },
+    {
+     "hook": "5 Walmart Takeout Copycats Ready in 20 Minutes 😋🍜",
+     "subline": "Keep the flavor, skip the delivery 🤤",
+     "score": 8.6
+    },
+    {
+     "hook": "5 Walmart LAZY dinners ready in 20 minutes 😩🧀",
+     "subline": "For nights you're wiped out 🙌",
+     "score": 6.8
+    }
+   ],
+   "built_at": "2026-12-11T15:28:35+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718076890430343190",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-11T16:00:27+00:00"
   }
  ]
 }
