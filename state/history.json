@@ -16000,6 +16000,109 @@
    "publish_id": "p_inbox_url~v2.7717705622531704854",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-10T16:00:12+00:00"
+  },
+  {
+   "date": "2026-12-11",
+   "hook": "5 Aldi meat-free dinners even kids won't moan about 😍",
+   "subline": "Family-approved and proper tasty 🍝",
+   "title": "5 Aldi meat-free dinners even kids won't moan about 😍",
+   "caption": "💾 SAVE this for the weekend — feeding the whole lot without the moaning 😭🛒\n\n1. Sweet Chilli Halloumi Wraps\n2. Garlic Butter Halloumi Couscous\n3. Creamy Tomato Potato Bake\n4. Garlic Butter Flatbreads\n5. Creamy Tomato Pasta\n\nWhich one would you make first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #meatfree #vegetarianrecipes",
+   "files": [
+    "card:sweet-chilli-halloumi-wraps-1",
+    "card:garlic-butter-halloumi-couscous-2",
+    "card:creamy-tomato-potato-bake-1",
+    "card:garlic-butter-flatbreads-1",
+    "card:creamy-tomato-pasta-1"
+   ],
+   "groups": [
+    "sweet-chilli-halloumi-wraps",
+    "garlic-butter-halloumi-couscous",
+    "creamy-tomato-potato-bake",
+    "garlic-butter-flatbreads",
+    "creamy-tomato-pasta"
+   ],
+   "dishes": [
+    "Sweet Chilli Halloumi Wraps",
+    "Garlic Butter Halloumi Couscous",
+    "Creamy Tomato Potato Bake",
+    "Garlic Butter Flatbreads",
+    "Creamy Tomato Pasta"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    280,
+    660
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "veggie",
+    "angle": "family",
+    "label": "meat-free dinners",
+    "angle_text": "feeding the whole family without the moaning"
+   },
+   "question": "Which one would you make first? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi meat-free dinners that end the moaning 😏",
+     "subline": "Feed the whole lot without the moaning 🍝",
+     "score": 7.0
+    },
+    {
+     "hook": "5 LAZY Aldi dinners - meat-free, ready in 20 mins 😴⏰",
+     "subline": "Perfect for the weekend 😏",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi meat-free dinners that beat a takeaway 😋",
+     "subline": "Takeaway vibes, less faff 🍜",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi meat-free meals to send to the fussiest eater 😂",
+     "subline": "Even picky mouths will quieten 🙌",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi meat-free dinners even kids won't moan about 😍",
+     "subline": "Family-approved and proper tasty 🍝",
+     "score": 9.0
+    },
+    {
+     "hook": "5 Aldi budget meat-free dinners that stretch your shop 💸",
+     "subline": "Cheap, filling and no drama 🙌",
+     "score": 7.5
+    }
+   ],
+   "built_at": "2026-12-11T05:54:42+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717929573341562902",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-11T06:30:13+00:00"
   }
  ]
 }

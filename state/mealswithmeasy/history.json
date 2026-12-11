@@ -10393,6 +10393,94 @@
    "publish_id": "p_inbox_url~v2.7717705784126064662",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-10T16:00:24+00:00"
+  },
+  {
+   "date": "2026-12-11",
+   "hook": "5 Walmart Dinners to Plan Your Grocery Run 🛒😏",
+   "subline": "One shopping list, five crowd-pleasers 🍗",
+   "title": "5 Walmart Dinners to Plan Your Grocery Run 🛒😏",
+   "caption": "💾 SAVE this for the week before payday — cozy dinners to plan into your Walmart shop 😭🛒\n\n1. Smoky Maple Beef Fries\n2. One-Skillet BBQ Sausage Rice\n3. Crispy Bacon & Cheddar Jacket Skillet\n4. Tangy Lemon-Garlic Salmon Orzo\n5. Sticky Korean Beef Tostadas\n\nWhich one are you making first? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #comfortfood #cozydinner",
+   "files": [
+    "card:new-smoky-maple-beef-fries-c309e-1",
+    "card:new-one-skillet-bbq-sausage-rice-d5308-1",
+    "card:new-crispy-bacon-cheddar-jacket-skillet-52799-1",
+    "card:new-tangy-lemon-garlic-salmon-orzo-e2a26-1",
+    "card:new-sticky-korean-beef-tostadas-b49a8-1"
+   ],
+   "groups": [
+    "new-smoky-maple-beef-fries-c309e",
+    "new-one-skillet-bbq-sausage-rice-d5308",
+    "new-crispy-bacon-cheddar-jacket-skillet-52799",
+    "new-tangy-lemon-garlic-salmon-orzo-e2a26",
+    "new-sticky-korean-beef-tostadas-b49a8"
+   ],
+   "dishes": [
+    "Smoky Maple Beef Fries",
+    "One-Skillet BBQ Sausage Rice",
+    "Crispy Bacon & Cheddar Jacket Skillet",
+    "Tangy Lemon-Garlic Salmon Orzo",
+    "Sticky Korean Beef Tostadas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, straight-on view from across the parking lot, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1084,
+    1192
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "weekly-shop",
+    "label": "cosy comfort food",
+    "angle_text": "plan your weekly {store} shop around these"
+   },
+   "question": "Which one are you making first? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 9.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Dinners for the End-of-Month Stretch 😭💸",
+     "subline": "Stretch your grocery run with cozy wins 🛒",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Walmart Dinners to Send Your Roommate RN 😂👇",
+     "subline": "End the \"what's for dinner\" panic 🧀",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Walmart Dinners to Plan Your Grocery Run 🛒😏",
+     "subline": "One shopping list, five crowd-pleasers 🍗",
+     "score": 9.0
+    }
+   ],
+   "built_at": "2026-12-11T05:58:56+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-11-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717929573341775894",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-11T06:30:24+00:00"
   }
  ]
 }

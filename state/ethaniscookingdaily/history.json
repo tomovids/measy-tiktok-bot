@@ -10400,6 +10400,104 @@
    "publish_id": "p_inbox_url~v2.7717705840929327126",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-10T16:00:36+00:00"
+  },
+  {
+   "date": "2026-12-11",
+   "hook": "A full week of Aldi noodle dinners for £35 😍🍜",
+   "subline": "All ready in 25 minutes or less ⏰",
+   "title": "A full week of Aldi noodle dinners for £35 😍🍜",
+   "caption": "💾 SAVE this for when you're about to order a takeaway this weekend 😭🍜\n\n1. Cajun Prawn & Sweetcorn Noodles\n2. Sizzled Pork Mince Chow Mein\n3. Crispy Lemon Salmon Noodles\n4. Thai-Style Coconut Chicken Noodles\n5. Smoky Sausage Tomato Noodles\n\nWhich one would you cook first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #noodles #stirfry",
+   "files": [
+    "card:new-cajun-prawn-sweetcorn-noodles-5f5dc-1",
+    "card:new-sizzled-pork-mince-chow-mein-e845e-1",
+    "card:new-crispy-lemon-salmon-noodles-47301-1",
+    "card:new-thai-coconut-chicken-noodles-fbaa6-1",
+    "card:new-smoky-sausage-tomato-noodles-eff29-1"
+   ],
+   "groups": [
+    "new-cajun-prawn-sweetcorn-noodles-5f5dc",
+    "new-sizzled-pork-mince-chow-mein-e845e",
+    "new-crispy-lemon-salmon-noodles-47301",
+    "new-thai-coconut-chicken-noodles-fbaa6",
+    "new-smoky-sausage-tomato-noodles-eff29"
+   ],
+   "dishes": [
+    "Cajun Prawn & Sweetcorn Noodles",
+    "Sizzled Pork Mince Chow Mein",
+    "Crispy Lemon Salmon Noodles",
+    "Thai-Style Coconut Chicken Noodles",
+    "Smoky Sausage Tomato Noodles"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    312,
+    656
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "noodles",
+    "angle": "full-week",
+    "label": "noodle dinners",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which one would you cook first? 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "A full week of Aldi noodle dinners for £35 😍🍜",
+     "subline": "All ready in 25 minutes or less ⏰",
+     "score": 8.5
+    },
+    {
+     "hook": "Full week of Aldi noodle dinners for £36 😏🛒",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "A full week of Aldi noodle dinners for £40 😭💸",
+     "subline": "Big flavour, tiny faff 😋",
+     "score": 6.5
+    },
+    {
+     "hook": "A full week of Aldi noodle dinners for £35 — NO takeaway 😏🍜",
+     "subline": "Perfect for the weekend 😍",
+     "score": 3.5
+    },
+    {
+     "hook": "Full week of Aldi noodle dinners for £38 😳🍜",
+     "subline": "",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-11T06:03:00+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-11-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7717929967220344854",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-11T06:30:37+00:00"
   }
  ]
 }
