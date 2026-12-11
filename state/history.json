@@ -16103,6 +16103,99 @@
    "publish_id": "p_inbox_url~v2.7717929573341562902",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-11T06:30:13+00:00"
+  },
+  {
+   "date": "2026-12-11",
+   "hook": "5 Lidl beef dinners for when your other half has NO idea 😩",
+   "subline": "Send this to the OH who never decides 🙌",
+   "title": "5 Lidl beef dinners for when your other half has NO idea 😩",
+   "caption": "💾 SAVE this for the weekend when no one knows what's for tea 😂🍔\n\n1. Quick Smoky Beef Fajita Pasta\n2. Easy Beef Keema with Peas & Rice\n3. Crispy Beef & Cheddar Toasties\n4. Crunchy Beef & Cheddar Wraps\n5. Skillet Beef Lasagne\n\nWhich beef dinner are you sending to your housemate first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #mincerecipes #beefrecipes",
+   "files": [
+    "card:new-quick-smoky-beef-fajita-pasta-c495f-1",
+    "card:new-easy-beef-keema-peas-rice-9f049-1",
+    "card:new-crispy-beef-cheddar-toasties-d9f89-1",
+    "card:new-crunchy-beef-cheddar-wraps-39c61-1",
+    "card:new-skillet-beef-lasagne-b82a5-1"
+   ],
+   "groups": [
+    "new-quick-smoky-beef-fajita-pasta-c495f",
+    "new-easy-beef-keema-peas-rice-9f049",
+    "new-crispy-beef-cheddar-toasties-d9f89",
+    "new-crunchy-beef-cheddar-wraps-39c61",
+    "new-skillet-beef-lasagne-b82a5"
+   ],
+   "dishes": [
+    "Quick Smoky Beef Fajita Pasta",
+    "Easy Beef Keema with Peas & Rice",
+    "Crispy Beef & Cheddar Toasties",
+    "Crunchy Beef & Cheddar Wraps",
+    "Skillet Beef Lasagne"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    280,
+    664
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "send",
+    "label": "beef mince and beef dinners",
+    "angle_text": "send this to someone (partner, housemate, the group chat, your mum) who never knows what to cook"
+   },
+   "question": "Which beef dinner are you sending to your housemate first? 👇",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl beef dinners for when your other half has NO idea 😩",
+     "subline": "Send this to the OH who never decides 🙌",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Lidl beef dinners that beat a takeaway on price 😏💸",
+     "subline": "Big flavour, tiny damage 👀",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Lidl beef dinners that taste PROPERLY fancy 😋",
+     "subline": "Feel posh without the faff 🙌",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Lidl beef dinners for this weekend when you're knackered 😴",
+     "subline": "",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-11T11:24:17+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-11-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718015005228206102",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-11T12:00:13+00:00"
   }
  ]
 }
