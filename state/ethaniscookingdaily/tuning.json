@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 79,
+ "scored_posts": 80,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -81,9 +81,9 @@
     "avg_ratio": 1.22
    },
    "comfort": {
-    "mult": 1.32,
-    "posts": 3,
-    "avg_ratio": 1.64
+    "mult": 1.29,
+    "posts": 4,
+    "avg_ratio": 1.5
    },
    "veggie": {
     "mult": 1.03,
@@ -193,9 +193,9 @@
     "avg_ratio": 1.08
    },
    "takeaway": {
-    "mult": 0.97,
-    "posts": 2,
-    "avg_ratio": 0.93
+    "mult": 0.99,
+    "posts": 3,
+    "avg_ratio": 0.99
    },
    "friday": {
     "mult": 1.0,
@@ -448,6 +448,11 @@
     "mult": 1.09,
     "posts": 1,
     "avg_ratio": 1.37
+   },
+   "new-bbq-beef-cheddar-pasta-bake-e30d2": {
+    "mult": 1.02,
+    "posts": 1,
+    "avg_ratio": 1.1
    }
   },
   "store": {
@@ -458,8 +463,8 @@
    },
    "asda": {
     "mult": 1.14,
-    "posts": 9,
-    "avg_ratio": 1.19
+    "posts": 10,
+    "avg_ratio": 1.18
    },
    "lidl": {
     "mult": 1.38,

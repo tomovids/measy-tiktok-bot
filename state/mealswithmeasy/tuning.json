@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 81,
+ "scored_posts": 82,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -36,9 +36,9 @@
     "avg_ratio": 1.74
    },
    "beef": {
-    "mult": 1.92,
-    "posts": 4,
-    "avg_ratio": 2.6
+    "mult": 1.82,
+    "posts": 5,
+    "avg_ratio": 2.32
    },
    "mexican": {
     "mult": 1.23,
@@ -168,9 +168,9 @@
     "avg_ratio": 1.99
    },
    "tonight": {
-    "mult": 1.35,
-    "posts": 5,
-    "avg_ratio": 1.56
+    "mult": 1.33,
+    "posts": 6,
+    "avg_ratio": 1.49
    },
    "midweek": {
     "mult": 1.74,
@@ -388,6 +388,11 @@
     "mult": 0.92,
     "posts": 1,
     "avg_ratio": 0.66
+   },
+   "new-smashed-cheddar-beef-burgers-b8dfe": {
+    "mult": 1.04,
+    "posts": 1,
+    "avg_ratio": 1.17
    }
   },
   "store": {
@@ -402,9 +407,9 @@
     "avg_ratio": 2.18
    },
    "traderjoes": {
-    "mult": 1.54,
-    "posts": 27,
-    "avg_ratio": 1.6
+    "mult": 1.53,
+    "posts": 28,
+    "avg_ratio": 1.58
    }
   }
  },
