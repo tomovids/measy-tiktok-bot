@@ -16428,6 +16428,78 @@
    "publish_id": "p_inbox_url~v2.7718386090721724438",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-12T12:00:13+00:00"
+  },
+  {
+   "date": "2026-12-12",
+   "hook": "5 Aldi Dinners for When You're Too Tired to Think 😴",
+   "subline": "",
+   "title": "5 Aldi Dinners for When You're Too Tired to Think 😴",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to cook 😭⏰\n\n1. Honey Chilli Chicken Noodles\n2. Creamy Lemon Chicken Orzo\n3. Sticky BBQ Chicken Rice Bowls\n4. Creamy Harissa Chicken Couscous\n5. Creamy Garlic Chicken Pasta\n\nWhat would you add to number 3? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #chickenrecipes #chickendinner",
+   "files": [
+    "card:honey-chilli-chicken-noodles-1",
+    "card:creamy-lemon-chicken-orzo-1",
+    "card:sticky-bbq-chicken-rice-bowls-2",
+    "card:creamy-harissa-chicken-couscous-2",
+    "card:creamy-garlic-chicken-pasta-1"
+   ],
+   "groups": [
+    "honey-chilli-chicken-noodles",
+    "creamy-lemon-chicken-orzo",
+    "sticky-bbq-chicken-rice-bowls",
+    "creamy-harissa-chicken-couscous",
+    "creamy-garlic-chicken-pasta"
+   ],
+   "dishes": [
+    "Honey Chilli Chicken Noodles",
+    "Creamy Lemon Chicken Orzo",
+    "Sticky BBQ Chicken Rice Bowls",
+    "Creamy Harissa Chicken Couscous",
+    "Creamy Garlic Chicken Pasta"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    228,
+    764
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "chicken",
+    "angle": "family",
+    "label": "chicken dinners",
+    "angle_text": "feeding the whole family without the moaning"
+   },
+   "question": "What would you add to number 3? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-12T15:20:45+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718447887654438934",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-12T16:00:13+00:00"
   }
  ]
 }

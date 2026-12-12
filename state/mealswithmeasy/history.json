@@ -10811,6 +10811,78 @@
    "publish_id": "p_inbox_url~v2.7718386120689993750",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-12T12:00:25+00:00"
+  },
+  {
+   "date": "2026-12-12",
+   "hook": "5 Aldi Dinners for a Cozy Night In 🫶",
+   "subline": "",
+   "title": "5 Aldi Dinners for a Cozy Night In 🫶",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to cook 😭⏰\n\n1. BBQ Sausage Loaded Potatoes\n2. Cheesy BBQ Pulled Chicken Nachos\n3. Creamy Tuscan Chicken Pasta\n4. Creamy Sun-Dried Tomato Chicken Orzo\n5. Crispy Beef Taco Rice Bowls\n\nRate these out of 10 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #cheesy #comfortfood",
+   "files": [
+    "card:bbq-sausage-loaded-potatoes-2",
+    "card:cheesy-bbq-pulled-chicken-nachos-1",
+    "card:creamy-tuscan-chicken-pasta-1",
+    "card:creamy-sun-dried-tomato-chicken-orzo-2",
+    "card:crispy-beef-taco-rice-bowls-2"
+   ],
+   "groups": [
+    "bbq-sausage-loaded-potatoes",
+    "cheesy-bbq-pulled-chicken-nachos",
+    "creamy-tuscan-chicken-pasta",
+    "creamy-sun-dried-tomato-chicken-orzo",
+    "crispy-beef-taco-rice-bowls"
+   ],
+   "dishes": [
+    "BBQ Sausage Loaded Potatoes",
+    "Cheesy BBQ Pulled Chicken Nachos",
+    "Creamy Tuscan Chicken Pasta",
+    "Creamy Sun-Dried Tomato Chicken Orzo",
+    "Crispy Beef Taco Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, three-quarter view from the corner of the parking lot",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    308,
+    764
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "cheesy",
+    "angle": "repeat",
+    "label": "cheesy dinners",
+    "angle_text": "dinners I'd make on repeat / always go down well"
+   },
+   "question": "Rate these out of 10 👀",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-12T15:21:15+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718447971452422166",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-12T16:00:25+00:00"
   }
  ]
 }
