@@ -10746,6 +10746,78 @@
    "publish_id": "p_inbox_url~v2.7718295976812955670",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-12T06:30:44+00:00"
+  },
+  {
+   "date": "2026-12-12",
+   "hook": "5 Lidl Dinners to Send to Someone Who Never Knows What to Cook 😂",
+   "subline": "",
+   "title": "5 Lidl Dinners to Send to Someone Who Never Knows What to Cook 😂",
+   "caption": "💾 SAVE this for your next Lidl shop 🛒\n\n1. Loaded Taco Jacket Potato\n2. Cheesy Buffalo Chicken Potato Skins\n3. Garlic Parmesan Chicken Flatbreads\n4. Cheesy Beef & Pepper Stuffed Flatbreads\n5. Crispy Sweet Chilli Halloumi Burgers\n\nWhat would you add to number 3? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:loaded-taco-jacket-potato-2",
+    "card:cheesy-buffalo-chicken-potato-skins-2",
+    "card:garlic-parmesan-chicken-flatbreads-2",
+    "card:cheesy-beef-pepper-stuffed-flatbreads-1",
+    "card:crispy-sweet-chilli-halloumi-burgers-1"
+   ],
+   "groups": [
+    "loaded-taco-jacket-potato",
+    "cheesy-buffalo-chicken-potato-skins",
+    "garlic-parmesan-chicken-flatbreads",
+    "cheesy-beef-pepper-stuffed-flatbreads",
+    "crispy-sweet-chilli-halloumi-burgers"
+   ],
+   "dishes": [
+    "Loaded Taco Jacket Potato",
+    "Cheesy Buffalo Chicken Potato Skins",
+    "Garlic Parmesan Chicken Flatbreads",
+    "Cheesy Beef & Pepper Stuffed Flatbreads",
+    "Crispy Sweet Chilli Halloumi Burgers"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    300,
+    592
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "no-idea",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "What would you add to number 3? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-12T11:21:54+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718386158002604054",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-12T12:00:37+00:00"
   }
  ]
 }

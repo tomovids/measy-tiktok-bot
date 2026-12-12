@@ -16356,6 +16356,78 @@
    "publish_id": "p_inbox_url~v2.7718300155715504150",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-12T06:30:15+00:00"
+  },
+  {
+   "date": "2026-12-12",
+   "hook": "5 Aldi Fakeaway Dinners You Need This Week 🍔🔥",
+   "subline": "",
+   "title": "5 Aldi Fakeaway Dinners You Need This Week 🍔🔥",
+   "caption": "💾 SAVE this for your next Aldi shop 🛒\n\n1. Loaded BBQ Beef Nachos\n2. Cheesy Pepperoni Pizza Wraps\n3. Creamy Cajun Chicken Flatbreads\n4. Cheesy Cajun Chicken Wraps\n5. Cheesy Taco Quesadillas\n\nRate these out of 10 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #wraps #flatbread",
+   "files": [
+    "card:loaded-bbq-beef-nachos-2",
+    "card:cheesy-pepperoni-pizza-wraps-1",
+    "card:creamy-cajun-chicken-flatbreads-2",
+    "card:cheesy-cajun-chicken-wraps-1",
+    "card:cheesy-taco-quesadillas-2"
+   ],
+   "groups": [
+    "loaded-bbq-beef-nachos",
+    "cheesy-pepperoni-pizza-wraps",
+    "creamy-cajun-chicken-flatbreads",
+    "cheesy-cajun-chicken-wraps",
+    "cheesy-taco-quesadillas"
+   ],
+   "dishes": [
+    "Loaded BBQ Beef Nachos",
+    "Cheesy Pepperoni Pizza Wraps",
+    "Creamy Cajun Chicken Flatbreads",
+    "Cheesy Cajun Chicken Wraps",
+    "Cheesy Taco Quesadillas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    148,
+    616
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "handheld",
+    "angle": "saturday",
+    "label": "wraps, flatbreads and quesadillas",
+    "angle_text": "Saturday night in, better than going out"
+   },
+   "question": "Rate these out of 10 👀",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-12T11:20:54+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718386090721724438",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-12T12:00:13+00:00"
   }
  ]
 }
