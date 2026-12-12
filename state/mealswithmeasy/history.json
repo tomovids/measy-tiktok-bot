@@ -10667,6 +10667,78 @@
    "publish_id": "p_inbox_url~v2.7718076890430343190",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-11T16:00:27+00:00"
+  },
+  {
+   "date": "2026-12-12",
+   "hook": "5 Aldi Dinners for Your Next Grocery Run 🛒💸",
+   "subline": "",
+   "title": "5 Aldi Dinners for Your Next Grocery Run 🛒💸",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to cook 😭⏰\n\n1. Hot Honey Chicken Flatbread Pizzas\n2. Sweet Chili Beef Noodles\n3. Sticky Korean Beef Rice Bowls\n4. Sticky Hoisin Beef Flatbreads\n5. Sticky Honey Garlic Sausage Bowls\n\nRate these out of 10 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #stickychicken #copycatrecipes",
+   "files": [
+    "card:hot-honey-chicken-flatbread-pizzas-1",
+    "card:sweet-chilli-beef-noodles-2",
+    "card:sticky-korean-beef-rice-bowls-2",
+    "card:sticky-hoisin-beef-flatbreads-2",
+    "card:sticky-honey-garlic-sausage-rice-1"
+   ],
+   "groups": [
+    "hot-honey-chicken-flatbread-pizzas",
+    "sweet-chilli-beef-noodles",
+    "sticky-korean-beef-rice-bowls",
+    "sticky-hoisin-beef-flatbreads",
+    "sticky-honey-garlic-sausage-rice"
+   ],
+   "dishes": [
+    "Hot Honey Chicken Flatbread Pizzas",
+    "Sweet Chili Beef Noodles",
+    "Sticky Korean Beef Rice Bowls",
+    "Sticky Hoisin Beef Flatbreads",
+    "Sticky Honey Garlic Sausage Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, straight-on view from across the parking lot, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    328,
+    632
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "sticky",
+    "angle": "students",
+    "label": "sticky, saucy dinners",
+    "angle_text": "students / first flat / living alone on a budget"
+   },
+   "question": "Rate these out of 10 👀",
+   "tuned": false,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-12T05:51:16+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-12-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718301049660704790",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-12T06:30:30+00:00"
   }
  ]
 }

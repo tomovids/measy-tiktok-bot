@@ -16284,6 +16284,78 @@
    "publish_id": "p_inbox_url~v2.7718076849989339158",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-11T16:00:14+00:00"
+  },
+  {
+   "date": "2026-12-12",
+   "hook": "5 Cheap Aldi Dinners That Don't Taste Cheap 👀",
+   "subline": "",
+   "title": "5 Cheap Aldi Dinners That Don't Taste Cheap 👀",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Cheesy BBQ Loaded Potatoes\n2. Chilli Beef Noodles\n3. Honey Soy Beef Noodles\n4. Garlic Butter Chicken & Rice\n5. Sticky Honey Garlic Chicken Rice Bowls\n\nWhich one would you add to your shop this week? 🛒\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:cheesy-bbq-loaded-potatoes-1",
+    "card:chilli-beef-noodles-2",
+    "card:honey-soy-beef-noodles-2",
+    "card:garlic-butter-chicken-and-rice-1",
+    "card:sticky-honey-garlic-chicken-rice-bowls-1"
+   ],
+   "groups": [
+    "cheesy-bbq-loaded-potatoes",
+    "chilli-beef-noodles",
+    "honey-soy-beef-noodles",
+    "garlic-butter-chicken-and-rice",
+    "sticky-honey-garlic-chicken-rice-bowls"
+   ],
+   "dishes": [
+    "Cheesy BBQ Loaded Potatoes",
+    "Chilli Beef Noodles",
+    "Honey Soy Beef Noodles",
+    "Garlic Butter Chicken & Rice",
+    "Sticky Honey Garlic Chicken Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1252,
+    1536
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "under-2",
+    "angle": "weekly-shop",
+    "label": "dinners under £2 a portion",
+    "angle_text": "plan your weekly {store} shop around these"
+   },
+   "question": "Which one would you add to your shop this week? 🛒",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-12T05:50:45+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-12-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718300155715504150",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-12T06:30:15+00:00"
   }
  ]
 }

@@ -10674,6 +10674,78 @@
    "publish_id": "p_inbox_url~v2.7718076937717057538",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-11T16:00:39+00:00"
+  },
+  {
+   "date": "2026-12-12",
+   "hook": "5 Aldi Saturday Night Dinners Better Than a Takeaway 😏",
+   "subline": "",
+   "title": "5 Aldi Saturday Night Dinners Better Than a Takeaway 😏",
+   "caption": "💾 SAVE this for the next time you're about to order a takeaway 😭🍔\n\n1. Sticky Garlic Beef Loaded Fries\n2. Sticky Maple Sausage Traybake\n3. Crispy Sweet Chilli Chicken Noodles\n4. Honey Soy Sausage Noodle Bowls\n5. Sticky Teriyaki Sausage Rice Bowls\n\nWhat would you add to number 3? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #stickychicken #fakeaway",
+   "files": [
+    "card:sticky-garlic-beef-loaded-fries-2",
+    "card:sticky-maple-sausage-traybake-2",
+    "card:crispy-sweet-chilli-chicken-noodles-2",
+    "card:honey-soy-sausage-noodle-bowls-2",
+    "card:sticky-teriyaki-sausage-rice-bowls-2"
+   ],
+   "groups": [
+    "sticky-garlic-beef-loaded-fries",
+    "sticky-maple-sausage-traybake",
+    "crispy-sweet-chilli-chicken-noodles",
+    "honey-soy-sausage-noodle-bowls",
+    "sticky-teriyaki-sausage-rice-bowls"
+   ],
+   "dishes": [
+    "Sticky Garlic Beef Loaded Fries",
+    "Sticky Maple Sausage Traybake",
+    "Crispy Sweet Chilli Chicken Noodles",
+    "Honey Soy Sausage Noodle Bowls",
+    "Sticky Teriyaki Sausage Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    284,
+    764
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "sticky",
+    "angle": "payday",
+    "label": "sticky, saucy dinners",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "What would you add to number 3? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-12T05:51:44+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-12-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718295976812955670",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-12T06:30:44+00:00"
   }
  ]
 }
