@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 97,
+ "scored_posts": 98,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -81,8 +81,8 @@
     "avg_ratio": 0.43
    },
    "fakeaway": {
-    "mult": 0.82,
-    "posts": 5,
+    "mult": 0.8,
+    "posts": 6,
     "avg_ratio": 0.7
    },
    "beef": {
@@ -153,9 +153,9 @@
     "avg_ratio": 0.76
    },
    "no-idea": {
-    "mult": 1.18,
-    "posts": 9,
-    "avg_ratio": 1.24
+    "mult": 1.14,
+    "posts": 10,
+    "avg_ratio": 1.18
    },
    "students": {
     "mult": 0.91,
@@ -220,9 +220,9 @@
     "avg_ratio": 0.95
    },
    "sticky-garlic-beef-loaded-fries": {
-    "mult": 1.4,
-    "posts": 6,
-    "avg_ratio": 1.61
+    "mult": 1.33,
+    "posts": 7,
+    "avg_ratio": 1.47
    },
    "crispy-bean-quesadillas": {
     "mult": 1.16,
@@ -487,9 +487,9 @@
   },
   "store": {
    "aldi": {
-    "mult": 1.26,
-    "posts": 67,
-    "avg_ratio": 1.27
+    "mult": 1.25,
+    "posts": 68,
+    "avg_ratio": 1.26
    },
    "sainsburys": {
     "mult": 0.85,
