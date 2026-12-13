@@ -16572,6 +16572,78 @@
    "publish_id": "p_inbox_url~v2.7718671575381264406",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-13T06:30:14+00:00"
+  },
+  {
+   "date": "2026-12-13",
+   "hook": "5 Lidl Dinners for When You're Sick of Pasta Bake 😩",
+   "subline": "",
+   "title": "5 Lidl Dinners for When You're Sick of Pasta Bake 😩",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to cook 😭⏰\n\n1. Creamy Peri-Peri Chicken Pasta\n2. Creamy Tomato Pasta\n3. Garlic Butter Sausage Pasta\n4. One-Pan Smoky Beef Orzo\n5. One-Pan Tomato Chicken Orzo\n\nWhich one would you add to your shop this week? 🛒\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:creamy-peri-peri-chicken-pasta-2",
+    "card:creamy-tomato-pasta-2",
+    "card:garlic-butter-sausage-pasta-2",
+    "card:one-pan-smoky-beef-orzo-2",
+    "card:one-pan-tomato-chicken-orzo-2"
+   ],
+   "groups": [
+    "creamy-peri-peri-chicken-pasta",
+    "creamy-tomato-pasta",
+    "garlic-butter-sausage-pasta",
+    "one-pan-smoky-beef-orzo",
+    "one-pan-tomato-chicken-orzo"
+   ],
+   "dishes": [
+    "Creamy Peri-Peri Chicken Pasta",
+    "Creamy Tomato Pasta",
+    "Garlic Butter Sausage Pasta",
+    "One-Pan Smoky Beef Orzo",
+    "One-Pan Tomato Chicken Orzo"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    428,
+    836
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "pasta",
+    "angle": "takeaway",
+    "label": "pasta dinners",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which one would you add to your shop this week? 🛒",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-13T11:20:41+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718757177011423254",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-13T12:00:13+00:00"
   }
  ]
 }
