@@ -11027,6 +11027,78 @@
    "publish_id": "p_inbox_url~v2.7718757212130166806",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-13T12:00:27+00:00"
+  },
+  {
+   "date": "2026-12-13",
+   "hook": "5 Walmart Dinners for People Who Hate Meal Planning 😩🛒",
+   "subline": "",
+   "title": "5 Walmart Dinners for People Who Hate Meal Planning 😩🛒",
+   "caption": "💾 SAVE this for the next time you're about to order takeout 😭🍔\n\n1. Sticky Garlic Beef Loaded Fries\n2. Chili Beef Noodles\n3. Cheesy Taco Quesadillas\n4. Sticky Hoisin Beef Flatbreads\n5. Cheesy Beef & Pepper Stuffed Flatbreads\n\nWhich one is going on your grocery list this week? 🛒\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #groundbeefrecipes #beefrecipes",
+   "files": [
+    "card:sticky-garlic-beef-loaded-fries-1",
+    "card:chilli-beef-noodles-2",
+    "card:cheesy-taco-quesadillas-2",
+    "card:sticky-hoisin-beef-flatbreads-1",
+    "card:cheesy-beef-pepper-stuffed-flatbreads-2"
+   ],
+   "groups": [
+    "sticky-garlic-beef-loaded-fries",
+    "chilli-beef-noodles",
+    "cheesy-taco-quesadillas",
+    "sticky-hoisin-beef-flatbreads",
+    "cheesy-beef-pepper-stuffed-flatbreads"
+   ],
+   "dishes": [
+    "Sticky Garlic Beef Loaded Fries",
+    "Chili Beef Noodles",
+    "Cheesy Taco Quesadillas",
+    "Sticky Hoisin Beef Flatbreads",
+    "Cheesy Beef & Pepper Stuffed Flatbreads"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    680,
+    744
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "payday",
+    "label": "beef mince and beef dinners",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Which one is going on your grocery list this week? 🛒",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-13T15:21:14+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-13-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718819055016511510",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-13T16:00:25+00:00"
   }
  ]
 }

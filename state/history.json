@@ -16644,6 +16644,78 @@
    "publish_id": "p_inbox_url~v2.7718757177011423254",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-13T12:00:13+00:00"
+  },
+  {
+   "date": "2026-12-13",
+   "hook": "5 Aldi Dinners for When You're About to Order Takeaway 😩",
+   "subline": "",
+   "title": "5 Aldi Dinners for When You're About to Order Takeaway 😩",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Crispy Bean Quesadillas\n2. Sticky BBQ Beef Rice Bowls\n3. Sticky Beef Rice Bowls\n4. Garlic Butter Halloumi Couscous\n5. Garlic Butter Flatbreads\n\nRate these out of 10 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #dinnerideas #mealideas",
+   "files": [
+    "card:crispy-bean-quesadillas-2",
+    "card:sticky-bbq-beef-rice-bowls-1",
+    "card:sticky-beef-rice-bowls-2",
+    "card:garlic-butter-halloumi-couscous-1",
+    "card:garlic-butter-flatbreads-2"
+   ],
+   "groups": [
+    "crispy-bean-quesadillas",
+    "sticky-bbq-beef-rice-bowls",
+    "sticky-beef-rice-bowls",
+    "garlic-butter-halloumi-couscous",
+    "garlic-butter-flatbreads"
+   ],
+   "dishes": [
+    "Crispy Bean Quesadillas",
+    "Sticky BBQ Beef Rice Bowls",
+    "Sticky Beef Rice Bowls",
+    "Garlic Butter Halloumi Couscous",
+    "Garlic Butter Flatbreads"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    316,
+    636
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "anything",
+    "angle": "save",
+    "label": "a mix of the best dinners",
+    "angle_text": "save these for your next {store} shop"
+   },
+   "question": "Rate these out of 10 👀",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-13T15:20:45+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-13-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718819022476855318",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-13T16:00:13+00:00"
   }
  ]
 }
