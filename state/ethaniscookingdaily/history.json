@@ -10890,6 +10890,78 @@
    "publish_id": "p_inbox_url~v2.7718448013378816022",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-12T16:00:37+00:00"
+  },
+  {
+   "date": "2026-12-13",
+   "hook": "5 Aldi Dinners to Get You Through the Week 🛒",
+   "subline": "",
+   "title": "5 Aldi Dinners to Get You Through the Week 🛒",
+   "caption": "💾 SAVE this for your next Aldi shop 🛒\n\n1. Cheesy BBQ Pulled Chicken Nachos\n2. Cheesy Taco Rice Skillet\n3. Buffalo Chicken Quesadillas\n4. Crispy Beef Burrito Bowls\n5. Cheesy Beef Taco Pasta\n\nWhich one would you add to your shop this week? 🛒\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #quesadilla #mexicanfood",
+   "files": [
+    "card:cheesy-bbq-pulled-chicken-nachos-1",
+    "card:cheesy-taco-rice-skillet-2",
+    "card:buffalo-chicken-quesadillas-1",
+    "card:crispy-beef-burrito-bowls-2",
+    "card:cheesy-beef-taco-pasta-2"
+   ],
+   "groups": [
+    "cheesy-bbq-pulled-chicken-nachos",
+    "cheesy-taco-rice-skillet",
+    "buffalo-chicken-quesadillas",
+    "crispy-beef-burrito-bowls",
+    "cheesy-beef-taco-pasta"
+   ],
+   "dishes": [
+    "Cheesy BBQ Pulled Chicken Nachos",
+    "Cheesy Taco Rice Skillet",
+    "Buffalo Chicken Quesadillas",
+    "Crispy Beef Burrito Bowls",
+    "Cheesy Beef Taco Pasta"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1280,
+    1536
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "mexican",
+    "angle": "full-week",
+    "label": "Mexican-style dinners (tacos, quesadillas, burritos, nachos)",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which one would you add to your shop this week? 🛒",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-13T05:51:43+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-13-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7718672142480574486",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-13T06:30:40+00:00"
   }
  ]
 }
