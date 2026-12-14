@@ -64,9 +64,9 @@ class OpenAI:
                 self.sleep([3, 10, 30][min(attempt, 2)])
         raise last  # type: ignore[misc]
 
-    def chat_json(self, model: str, system: str, user: str) -> dict:
+    def chat_json(self, model: str | list[str], system: str, user: str) -> dict:
         """The writer's JSON answer. With a [writer] service set up, it writes; `model` (an OpenAI
-        model) is the fallback if that service fails."""
+        model, or a list tried in order) is the fallback if that service fails."""
         if self.writer:
             w = self.writer
             try:
@@ -74,7 +74,28 @@ class OpenAI:
                                   name=w.name)
             except OpenAIError as e:
                 self.log(f"{w.name} couldn't write it ({str(e)[:200]}); OpenAI is writing it instead.")
-        return self._chat(model=model, system=system, user=user)
+        return self._chat_models(model, system, user)
+
+    def _chat_models(self, model: str | list[str], system: str, user: str) -> dict:
+        """Tries each OpenAI model in order, skipping ones OpenAI has retired or doesn't offer (a
+        retired model must never quietly stop the new dishes). Remembers the first that works."""
+        models = [model] if isinstance(model, str) else list(model)
+        good = getattr(self, "_good_model", None)
+        if good in models:
+            models = [good] + [m for m in models if m != good]
+        errors = []
+        for m in models:
+            try:
+                out = self._chat(model=m, system=system, user=user)
+            except OpenAIError as e:
+                if e.is_model_problem and m != models[-1]:
+                    errors.append(m)
+                    self.log(f"OpenAI model {m} isn't available ({str(e)[:120]}); trying the next one.")
+                    continue
+                raise
+            self._good_model = m
+            return out
+        raise OpenAIError("None of the text models worked: " + ", ".join(errors))
 
     def _chat(self, model: str, system: str, user: str, api: str = API, key: str | None = None,
               name: str = "OpenAI") -> dict:

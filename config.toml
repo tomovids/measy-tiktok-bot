@@ -60,7 +60,10 @@ repo = "tomovids/measy-briefs"
 live_days = 3
 
 [openai]
-text_model = "gpt-5-mini"
+# Tried in order until one works. gpt-5-mini was retired on 2026-12-11 (OpenAI's replacement is
+# gpt-6.1-terra); when a model is retired the next one takes over instead of the posts quietly
+# falling back to reused library recipes (which TikTok flags as unoriginal).
+text_model = ["gpt-6.1-terra", "gpt-6.2-sol", "gpt-6-luna"]
 # Tried in order until one works (newest first).
 image_models = ["gpt-image-2", "gpt-image-1.5", "gpt-image-1"]
 image_size = "1024x1536"

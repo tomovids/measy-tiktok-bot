@@ -6,7 +6,7 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import briefs, catalogue, cover, fresh, stage, stats, stores, tags, themes, tokens, tuning, writer
+from . import briefs, catalogue, cover, fresh, notify, stage, stats, stores, tags, themes, tokens, tuning, writer
 from .history import History
 from .openai_api import OpenAI, OpenAIError
 from .picker import pick
@@ -60,6 +60,11 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
                                  brief=brief.for_dishes() if brief else "")
         except Exception as e:      # never lose a post over it: the library is always there
             log(f"New dishes failed ({type(e).__name__}: {e}); using the recipe library instead.")
+            # library photos have been posted before: TikTok can flag the post as unoriginal
+            notify.send("New dishes FAILED: this post reuses library photos",
+                        f"{type(e).__name__}: {str(e)[:250]}\n\nThe draft still goes out, but it reuses "
+                        "dish photos already posted, which TikTok can mark ineligible / unoriginal. "
+                        "Ask Claude to check the build log.", tags="warning", priority="high", log=log)
     if recipes is None:
         recipes = pick(catalogue.load_recipes(), hist, day, cfg, random.Random(f"{seed}/picker"),
                        allowed=theme.groups, caps_off=theme.caps_off, lead=lead, avoid=avoid)
