@@ -71,6 +71,8 @@ def clash(title: str, others: list[str]) -> str | None:
 
 
 RECENT_DAYS = 35
+ATTEMPTS = 5        # tries to get 5 new dishes before the post falls back to library photos
+SPARES = 3          # extra dishes asked for each try, so a near-copy or two doesn't cost a retry
 
 
 def posted_dishes(hists, days: int = RECENT_DAYS, today: date | None = None) -> list[str]:
@@ -107,14 +109,18 @@ def invent(client: OpenAI, cfg: dict, theme: str, store, avoid: list[str], n: in
                 + "\n".join(f"- {t}" for t in loved[:25]) + "\n\n")
     got: list[dict] = []
     feedback = ""
-    for attempt in range(3):
+    for attempt in range(ATTEMPTS):
         need = n - len(got)
-        listing = "\n".join(f"- {t}" for t in (avoid[:250] + [g["title"] for g in got]))
+        # the whole list: any dish on it is rejected, so the writer must see all of it (showing only
+        # the newest 250 made it keep suggesting older ones, and posts fell back to library photos)
+        listing = "\n".join(f"- {t}" for t in (avoid + [g["title"] for g in got]))
         user = (hits + f"Posted recently (don't repeat these dishes):\n{listing}\n\n"
-                + rules.replace(f"Invent {n} ", f"Invent {need} ") + brief + feedback)
+                + rules.replace(f"Invent {n} ", f"Invent {need + SPARES} ") + brief + feedback)
         data = client.chat_json(cfg["openai"]["text_model"], system, user)
         rejected = []
-        for e in (data.get("dishes") or [])[:need]:
+        for e in (data.get("dishes") or [])[:need + SPARES]:
+            if len(got) >= n:
+                break
             if isinstance(e, dict):
                 for k in ("serves", "prep_mins", "cook_mins", "calories"):
                     if isinstance(e.get(k), float):
