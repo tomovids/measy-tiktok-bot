@@ -11250,6 +11250,109 @@
    "publish_id": "p_inbox_url~v2.7719128263829981206",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-14T12:00:42+00:00"
+  },
+  {
+   "date": "2026-12-14",
+   "hook": "5 Aldi comfort dinners for when Monday feels like a lot 😩",
+   "subline": "Save these for your next Aldi shop 🛒",
+   "title": "5 Aldi comfort dinners for when Monday feels like a lot 😩",
+   "caption": "💾 SAVE this for your next Aldi shop when you need some cosy dinner ideas 😋🛒\n\n1. Chicken Fajita Pasta Bake\n2. Mustard Sausage Mushroom Pasta\n3. Beef Meatballs and Gravy Mash\n4. Tuna Sweetcorn Quesadillas\n5. Cheesy Bean Chilli Toasties\n\nWhich cosy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #comfortfood #cosydinner",
+   "files": [
+    "card:new-chicken-fajita-pasta-bake-6c38c-1",
+    "card:new-mustard-sausage-mushroom-pasta-12098-1",
+    "card:new-beef-meatballs-gravy-mash-1c366-1",
+    "card:new-tuna-sweetcorn-quesadillas-67c15-1",
+    "card:new-cheesy-bean-chilli-toasties-a62cc-1"
+   ],
+   "groups": [
+    "new-chicken-fajita-pasta-bake-6c38c",
+    "new-mustard-sausage-mushroom-pasta-12098",
+    "new-beef-meatballs-gravy-mash-1c366",
+    "new-tuna-sweetcorn-quesadillas-67c15",
+    "new-cheesy-bean-chilli-toasties-a62cc"
+   ],
+   "dishes": [
+    "Chicken Fajita Pasta Bake",
+    "Mustard Sausage Mushroom Pasta",
+    "Beef Meatballs and Gravy Mash",
+    "Tuna Sweetcorn Quesadillas",
+    "Cheesy Bean Chilli Toasties"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    140,
+    684
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "save",
+    "label": "cosy comfort food",
+    "angle_text": "save these for your next {store} shop"
+   },
+   "question": "Which cosy dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi comfort dinners for when Monday feels like a lot 😩",
+     "subline": "Save these for your next Aldi shop 🛒",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi cosy dinners for under £2 a portion 💸",
+     "subline": "Comfort food without the big spend 😋",
+     "score": 7.6
+    },
+    {
+     "hook": "5 Aldi comfort dinners to send to your other half 👀",
+     "subline": "",
+     "score": 6.1
+    },
+    {
+     "hook": "5 Aldi comfort dinners for a night off the takeaway 😋",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi comfort dinners worth making room in the big shop for 🛒",
+     "subline": "Cosy tea, sorted 🙌",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi cosy dinners ready in 27 minutes or less ⏰",
+     "subline": "",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-14T15:28:48+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-14-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719190205244164118",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-14T16:00:45+00:00"
   }
  ]
 }

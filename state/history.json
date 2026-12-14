@@ -16860,6 +16860,104 @@
    "publish_id": "p_inbox_url~v2.7719128262278121494",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-14T12:00:14+00:00"
+  },
+  {
+   "date": "2026-12-14",
+   "hook": "5 Aldi fakeaways for £2.29 a portion or less 😳💸",
+   "subline": "Big takeaway energy, less to spend 😏",
+   "title": "5 Aldi fakeaways for £2.29 a portion or less 😳💸",
+   "caption": "💾 SAVE this for your next Aldi shop 😋🛒\n\n1. Chicken Tikka Naan Pizzas\n2. Beef Doner Pitta Pockets\n3. Salt and Pepper Sausage Chips\n4. Sweet and Sour Pork Rice\n5. Chickpea Katsu-Style Curry\n\nWhich fakeaway are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:new-chicken-tikka-naan-pizzas-bc654-1",
+    "card:new-beef-doner-pitta-pockets-981fb-1",
+    "card:new-salt-pepper-sausage-chips-d5be8-1",
+    "card:new-sweet-sour-pork-rice-f5687-1",
+    "card:new-chickpea-katsu-curry-4d51a-1"
+   ],
+   "groups": [
+    "new-chicken-tikka-naan-pizzas-bc654",
+    "new-beef-doner-pitta-pockets-981fb",
+    "new-salt-pepper-sausage-chips-d5be8",
+    "new-sweet-sour-pork-rice-f5687",
+    "new-chickpea-katsu-curry-4d51a"
+   ],
+   "dishes": [
+    "Chicken Tikka Naan Pizzas",
+    "Beef Doner Pitta Pockets",
+    "Salt and Pepper Sausage Chips",
+    "Sweet and Sour Pork Rice",
+    "Chickpea Katsu-Style Curry"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    132,
+    712
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "takeaway",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which fakeaway are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi fakeaways for when payday feels miles away 😭💸",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi fakeaways for £2.29 a portion or less 😳💸",
+     "subline": "Big takeaway energy, less to spend 😏",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi fakeaways to send to your takeaway-loving mate 😏🍔",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi fakeaways: big takeaway taste, smaller spend 😋💸",
+     "subline": "",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Aldi fakeaways that might just top your usual order 😏🔥",
+     "subline": "Monday tea, sorted 🙌",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-14T15:23:25+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719190116354295830",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-14T16:00:15+00:00"
   }
  ]
 }

@@ -11243,6 +11243,104 @@
    "publish_id": "p_inbox_url~v2.7719128297887827970",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-14T12:00:28+00:00"
+  },
+  {
+   "date": "2026-12-14",
+   "hook": "5 Aldi Chicken Dinners I'd Make Tonight in 25 Minutes ⏰🍗",
+   "subline": "",
+   "title": "5 Aldi Chicken Dinners I'd Make Tonight in 25 Minutes ⏰🍗",
+   "caption": "💾 SAVE this for when you need a chicken dinner idea tonight 😭🍗\n\n1. Chicken Alfredo Broccoli Bake\n2. Chicken Cheesesteak Subs\n3. Salsa Verde Chicken Enchiladas\n4. BBQ Pineapple Chicken Burgers\n5. Sesame Chicken Fried Rice\n\nWhich chicken dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #chickenrecipes #chickendinner",
+   "files": [
+    "card:new-chicken-alfredo-broccoli-bake-efc9f-1",
+    "card:new-chicken-cheesesteak-subs-2c873-1",
+    "card:new-salsa-verde-chicken-enchiladas-b32b8-1",
+    "card:new-bbq-pineapple-chicken-burgers-16c11-1",
+    "card:new-sesame-chicken-fried-rice-13f1c-1"
+   ],
+   "groups": [
+    "new-chicken-alfredo-broccoli-bake-efc9f",
+    "new-chicken-cheesesteak-subs-2c873",
+    "new-salsa-verde-chicken-enchiladas-b32b8",
+    "new-bbq-pineapple-chicken-burgers-16c11",
+    "new-sesame-chicken-fried-rice-13f1c"
+   ],
+   "dishes": [
+    "Chicken Alfredo Broccoli Bake",
+    "Chicken Cheesesteak Subs",
+    "Salsa Verde Chicken Enchiladas",
+    "BBQ Pineapple Chicken Burgers",
+    "Sesame Chicken Fried Rice"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    208,
+    628
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "chicken",
+    "angle": "tonight",
+    "label": "chicken dinners",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which chicken dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Chicken Dinners for When Tonight's a Mystery 😩🍗",
+     "subline": "Dinner's ready in 25 minutes or less ⏰",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners for a Tight-Budget Night 😭💸",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners to Send Your Dinner-Date Decider 😂🍗",
+     "subline": "Pick one for tonight 👀",
+     "score": 3.0
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners That Make Tonight's Choice Easy 🙌🍗",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners I'd Make Tonight in 25 Minutes ⏰🍗",
+     "subline": "",
+     "score": 7.5
+    }
+   ],
+   "built_at": "2026-12-14T15:26:09+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719190166057535510",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-14T16:00:31+00:00"
   }
  ]
 }
