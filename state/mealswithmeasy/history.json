@@ -11171,6 +11171,78 @@
    "publish_id": "p_inbox_url~v2.7719043227361282070",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-14T06:30:28+00:00"
+  },
+  {
+   "date": "2026-12-14",
+   "hook": "5 Walmart Dinners My Family Actually Asks For Again 🙌",
+   "subline": "",
+   "title": "5 Walmart Dinners My Family Actually Asks For Again 🙌",
+   "caption": "💾 SAVE this for your next Walmart run 🛒\n\n1. Buffalo Chicken Quesadillas\n2. Creamy Harissa Chicken Couscous\n3. Cheesy Taco Quesadillas\n4. Hot Honey Chicken Flatbread Pizzas\n5. Chili Beef Noodles\n\nWhich one are you making first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #spicyfood #copycatrecipes",
+   "files": [
+    "card:buffalo-chicken-quesadillas-2",
+    "card:creamy-harissa-chicken-couscous-1",
+    "card:cheesy-taco-quesadillas-1",
+    "card:hot-honey-chicken-flatbread-pizzas-2",
+    "card:chilli-beef-noodles-1"
+   ],
+   "groups": [
+    "buffalo-chicken-quesadillas",
+    "creamy-harissa-chicken-couscous",
+    "cheesy-taco-quesadillas",
+    "hot-honey-chicken-flatbread-pizzas",
+    "chilli-beef-noodles"
+   ],
+   "dishes": [
+    "Buffalo Chicken Quesadillas",
+    "Creamy Harissa Chicken Couscous",
+    "Cheesy Taco Quesadillas",
+    "Hot Honey Chicken Flatbread Pizzas",
+    "Chili Beef Noodles"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    776,
+    892
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "spicy",
+    "angle": "takeaway",
+    "label": "dinners with a kick (spicy)",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which one are you making first? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-14T11:21:20+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719128297887827970",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-14T12:00:28+00:00"
   }
  ]
 }
