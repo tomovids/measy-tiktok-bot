@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 98,
+ "scored_posts": 99,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -16,9 +16,9 @@
     "avg_ratio": 1.14
    },
    "under-150": {
-    "mult": 1.92,
-    "posts": 4,
-    "avg_ratio": 2.6
+    "mult": 1.95,
+    "posts": 5,
+    "avg_ratio": 2.52
    },
    "creamy": {
     "mult": 0.67,
@@ -178,9 +178,9 @@
     "avg_ratio": 1.13
    },
    "weekly-shop": {
-    "mult": 0.93,
-    "posts": 8,
-    "avg_ratio": 0.9
+    "mult": 1.03,
+    "posts": 9,
+    "avg_ratio": 1.04
    },
    "takeaway": {
     "mult": 0.63,
@@ -483,13 +483,18 @@
     "mult": 1.17,
     "posts": 1,
     "avg_ratio": 1.67
+   },
+   "new-maple-sriracha-chicken-rice-5579e": {
+    "mult": 1.29,
+    "posts": 1,
+    "avg_ratio": 2.17
    }
   },
   "store": {
    "aldi": {
-    "mult": 1.25,
-    "posts": 68,
-    "avg_ratio": 1.26
+    "mult": 1.26,
+    "posts": 69,
+    "avg_ratio": 1.28
    },
    "sainsburys": {
     "mult": 0.85,
