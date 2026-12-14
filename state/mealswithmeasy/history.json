@@ -11099,6 +11099,78 @@
    "publish_id": "p_inbox_url~v2.7718819055016511510",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-13T16:00:25+00:00"
+  },
+  {
+   "date": "2026-12-14",
+   "hook": "5 Aldi Dinners That Make You Look Like You Can Cook 😂",
+   "subline": "",
+   "title": "5 Aldi Dinners That Make You Look Like You Can Cook 😂",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Cheesy BBQ Loaded Potatoes\n2. Crispy Sweet Chili Halloumi Burgers\n3. Creamy Cajun Chicken Flatbreads\n4. Loaded Taco Baked Potato\n5. Honey Chili Chicken Noodles\n\nWhat would you add to number 3? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #copycatrecipes #takeoutathome",
+   "files": [
+    "card:cheesy-bbq-loaded-potatoes-2",
+    "card:crispy-sweet-chilli-halloumi-burgers-1",
+    "card:creamy-cajun-chicken-flatbreads-2",
+    "card:loaded-taco-jacket-potato-2",
+    "card:honey-chilli-chicken-noodles-1"
+   ],
+   "groups": [
+    "cheesy-bbq-loaded-potatoes",
+    "crispy-sweet-chilli-halloumi-burgers",
+    "creamy-cajun-chicken-flatbreads",
+    "loaded-taco-jacket-potato",
+    "honey-chilli-chicken-noodles"
+   ],
+   "dishes": [
+    "Cheesy BBQ Loaded Potatoes",
+    "Crispy Sweet Chili Halloumi Burgers",
+    "Creamy Cajun Chicken Flatbreads",
+    "Loaded Taco Baked Potato",
+    "Honey Chili Chicken Noodles"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    284,
+    672
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "monday",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "Monday: start the week without blowing the budget"
+   },
+   "question": "What would you add to number 3? 👇",
+   "tuned": false,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-14T05:51:13+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-14-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719043227361282070",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-14T06:30:28+00:00"
   }
  ]
 }

@@ -16716,6 +16716,78 @@
    "publish_id": "p_inbox_url~v2.7718819022476855318",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-13T16:00:13+00:00"
+  },
+  {
+   "date": "2026-12-14",
+   "hook": "5 Lidl Dinners Your Group Chat Needs to See 👀",
+   "subline": "",
+   "title": "5 Lidl Dinners Your Group Chat Needs to See 👀",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Sticky Korean Beef Rice Bowls\n2. Sticky Maple Sausage Traybake\n3. Sticky Honey Garlic Sausage Bowls\n4. Sweet Chilli Beef Noodles\n5. Honey Soy Sausage Noodle Bowls\n\nRate these out of 10 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #stickychicken #fakeaway",
+   "files": [
+    "card:sticky-korean-beef-rice-bowls-1",
+    "card:sticky-maple-sausage-traybake-2",
+    "card:sticky-honey-garlic-sausage-rice-2",
+    "card:sweet-chilli-beef-noodles-2",
+    "card:honey-soy-sausage-noodle-bowls-2"
+   ],
+   "groups": [
+    "sticky-korean-beef-rice-bowls",
+    "sticky-maple-sausage-traybake",
+    "sticky-honey-garlic-sausage-rice",
+    "sweet-chilli-beef-noodles",
+    "honey-soy-sausage-noodle-bowls"
+   ],
+   "dishes": [
+    "Sticky Korean Beef Rice Bowls",
+    "Sticky Maple Sausage Traybake",
+    "Sticky Honey Garlic Sausage Bowls",
+    "Sweet Chilli Beef Noodles",
+    "Honey Soy Sausage Noodle Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    348,
+    748
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "sticky",
+    "angle": "taste-cheap",
+    "label": "sticky, saucy dinners",
+    "angle_text": "cheap dinners that don't taste cheap"
+   },
+   "question": "Rate these out of 10 👀",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-14T05:50:43+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-14-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719042625143277590",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-14T06:30:14+00:00"
   }
  ]
 }
