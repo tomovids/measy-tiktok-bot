@@ -11554,6 +11554,104 @@
    "publish_id": "p_inbox_url~v2.7719499442851678230",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-15T12:00:41+00:00"
+  },
+  {
+   "date": "2026-12-15",
+   "hook": "5 Asda Wraps & Quesadillas With Takeaway-Night Vibes 😏",
+   "subline": "A cosy night in awaits 🫶",
+   "title": "5 Asda Wraps & Quesadillas With Takeaway-Night Vibes 😏",
+   "caption": "💾 SAVE this for your next cosy night in when you need tea inspiration 😋\n\n1. Beef Kofta Yoghurt Flatbreads\n2. Tuna Pizza Tortilla Melts\n3. Pesto Ham Mozzarella Wraps\n4. Fish Finger Tartare Flatbreads\n5. Sausage Pizza Quesadillas\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#asda #asdauk #asdafinds #budgetmeals #easydinner #ukfood #measy #wraps #flatbread",
+   "files": [
+    "card:new-beef-kofta-yoghurt-flatbreads-af7ee-1",
+    "card:new-tuna-pizza-tortilla-melts-9866d-1",
+    "card:new-pesto-ham-mozzarella-wraps-94085-1",
+    "card:new-fish-finger-tartare-flatbreads-73eb0-1",
+    "card:new-sausage-pizza-quesadillas-31084-1"
+   ],
+   "groups": [
+    "new-beef-kofta-yoghurt-flatbreads-af7ee",
+    "new-tuna-pizza-tortilla-melts-9866d",
+    "new-pesto-ham-mozzarella-wraps-94085",
+    "new-fish-finger-tartare-flatbreads-73eb0",
+    "new-sausage-pizza-quesadillas-31084"
+   ],
+   "dishes": [
+    "Beef Kofta Yoghurt Flatbreads",
+    "Tuna Pizza Tortilla Melts",
+    "Pesto Ham Mozzarella Wraps",
+    "Fish Finger Tartare Flatbreads",
+    "Sausage Pizza Quesadillas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    164,
+    424
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "asda",
+   "brief": null,
+   "theme": {
+    "collection": "handheld",
+    "angle": "cosy",
+    "label": "wraps, flatbreads and quesadillas",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Asda Wraps & Flatbreads for Dark, Cold Evenings 😩",
+     "subline": "Cosy tea, sorted 😋",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Asda Wraps & Quesadillas for a Budget Night In 💸",
+     "subline": "",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Asda Wraps & Flatbreads to Send to Your Other Half 👀",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Asda Wraps & Quesadillas With Takeaway-Night Vibes 😏",
+     "subline": "A cosy night in awaits 🫶",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Asda Wraps & Quesadillas Worth Staying In For 🤤",
+     "subline": "",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-15T15:29:14+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-15-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719561314531575830",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-15T16:00:48+00:00"
   }
  ]
 }

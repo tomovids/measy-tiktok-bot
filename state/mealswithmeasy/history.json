@@ -11542,6 +11542,109 @@
    "publish_id": "p_inbox_url~v2.7719499394618148886",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-15T12:00:27+00:00"
+  },
+  {
+   "date": "2026-12-15",
+   "hook": "5 Aldi Italian Dinners You'll Want Again Tomorrow 🤤🍝",
+   "subline": "Ready in 25 minutes or less ⏰",
+   "title": "5 Aldi Italian Dinners You'll Want Again Tomorrow 🤤🍝",
+   "caption": "💾 SAVE this for your next Aldi grocery run when you need dinner ideas worth making again 😋🍝\n\n1. Chicken Parmesan Spaghetti\n2. Sausage Pizza Rotini\n3. Lemon Bacon Broccoli Spaghetti\n4. Spinach Ricotta Gnocchi Skillet\n5. Pesto Meatball Tortellini\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #pastarecipe #pastanight",
+   "files": [
+    "card:new-chicken-parmesan-spaghetti-6e865-1",
+    "card:new-sausage-pizza-rotini-c74a2-1",
+    "card:new-lemon-bacon-broccoli-spaghetti-4f4d4-1",
+    "card:new-spinach-ricotta-gnocchi-skillet-552dd-1",
+    "card:new-pesto-meatball-tortellini-5b5a5-1"
+   ],
+   "groups": [
+    "new-chicken-parmesan-spaghetti-6e865",
+    "new-sausage-pizza-rotini-c74a2",
+    "new-lemon-bacon-broccoli-spaghetti-4f4d4",
+    "new-spinach-ricotta-gnocchi-skillet-552dd",
+    "new-pesto-meatball-tortellini-5b5a5"
+   ],
+   "dishes": [
+    "Chicken Parmesan Spaghetti",
+    "Sausage Pizza Rotini",
+    "Lemon Bacon Broccoli Spaghetti",
+    "Spinach Ricotta Gnocchi Skillet",
+    "Pesto Meatball Tortellini"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, straight-on view from across the parking lot, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1184,
+    1496
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "italian",
+    "angle": "repeat",
+    "label": "Italian-style dinners (pasta, gnocchi, orzo)",
+    "angle_text": "dinners I'd make on repeat / always go down well"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Italian Dinners for When Dinner Ideas Run Out 😩🍝",
+     "subline": "Your weeknight rotation is sorted 🙌",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi Italian Dinners for a Tight-Budget Week 💸🍝",
+     "subline": "",
+     "score": 6.6
+    },
+    {
+     "hook": "5 Aldi Italian Dinners to Send to Your Dinner Buddy 👀🍝",
+     "subline": "Let them pick tonight's favorite 😋",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Aldi Italian Dinners for That Takeout Craving 😏🍝",
+     "subline": "",
+     "score": 6.4
+    },
+    {
+     "hook": "5 Aldi Italian Dinners You'll Want Again Tomorrow 🤤🍝",
+     "subline": "Ready in 25 minutes or less ⏰",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi Italian Dinners Worth Keeping in Your Rotation 😋🍝",
+     "subline": "",
+     "score": 6.8
+    }
+   ],
+   "built_at": "2026-12-15T15:26:29+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719561263654832150",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-15T16:00:32+00:00"
   }
  ]
 }
