@@ -11341,6 +11341,109 @@
    "publish_id": "p_inbox_url~v2.7719190166057535510",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-14T16:00:31+00:00"
+  },
+  {
+   "date": "2026-12-15",
+   "hook": "5 Walmart Wraps & Flatbreads for No-Idea Nights 😩",
+   "subline": "Send to your dinner-decision buddy 😂",
+   "title": "5 Walmart Wraps & Flatbreads for No-Idea Nights 😩",
+   "caption": "💾 SAVE this for when nobody knows what to make for dinner 😭🛒\n\n1. Hawaiian Ham Melt Wraps\n2. Sausage Alfredo Spinach Wraps\n3. Turkey Taco Flatbread Pizzas\n4. Garlic Shrimp Caesar Wraps\n5. Sticky Sesame Pork Wraps\n\nWhich one are you making first? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #wraps #flatbread",
+   "files": [
+    "card:new-hawaiian-ham-melt-wraps-24a38-1",
+    "card:new-sausage-alfredo-spinach-wraps-372f1-1",
+    "card:new-turkey-taco-flatbread-pizzas-84d0d-1",
+    "card:new-garlic-shrimp-caesar-wraps-da0ce-1",
+    "card:new-sticky-sesame-pork-wraps-a4bdd-1"
+   ],
+   "groups": [
+    "new-hawaiian-ham-melt-wraps-24a38",
+    "new-sausage-alfredo-spinach-wraps-372f1",
+    "new-turkey-taco-flatbread-pizzas-84d0d",
+    "new-garlic-shrimp-caesar-wraps-da0ce",
+    "new-sticky-sesame-pork-wraps-a4bdd"
+   ],
+   "dishes": [
+    "Hawaiian Ham Melt Wraps",
+    "Sausage Alfredo Spinach Wraps",
+    "Turkey Taco Flatbread Pizzas",
+    "Garlic Shrimp Caesar Wraps",
+    "Sticky Sesame Pork Wraps"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, straight-on view from across the parking lot, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    552,
+    604
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "handheld",
+    "angle": "send",
+    "label": "wraps, flatbreads and quesadillas",
+    "angle_text": "send this to someone (partner, housemate, the group chat, your mum) who never knows what to cook"
+   },
+   "question": "Which one are you making first? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Wraps & Flatbreads for No-Idea Nights 😩",
+     "subline": "Send to your dinner-decision buddy 😂",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Walmart Wraps & Flatbreads for Tight-Budget Nights 💸",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Walmart Wraps & Flatbreads Your Group Chat Needs 👀",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Walmart Wraps & Flatbreads That Rival Takeout 😏",
+     "subline": "Big flavor, no takeout menu needed 😋",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Walmart Wraps & Flatbreads Worth Getting Excited For 🤤",
+     "subline": "",
+     "score": 4.5
+    },
+    {
+     "hook": "5 Walmart Wraps & Flatbreads Ready in 20 Minutes or Less ⏰",
+     "subline": "",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-15T05:55:37+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-15-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719414309415061526",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-15T06:30:25+00:00"
   }
  ]
 }
