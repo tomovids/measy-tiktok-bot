@@ -11748,6 +11748,109 @@
    "publish_id": "p_inbox_url~v2.7719781616985344022",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-16T06:30:25+00:00"
+  },
+  {
+   "date": "2026-12-16",
+   "hook": "5 Aldi creamy dinners to send to your indecisive roommate 😂",
+   "subline": "",
+   "title": "5 Aldi creamy dinners to send to your indecisive roommate 😂",
+   "caption": "💾 SAVE this for your next Aldi grocery run 😋🛒\n\n1. Creamy Chicken Enchilada Skillet\n2. Cheddar Beef Stroganoff Rice\n3. Alfredo Ham and Pea Tortellini\n4. Queso Turkey Burrito Bowls\n5. Salmon Cream Cheese Melts\n\nWhich creamy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #creamypasta #comfortfood",
+   "files": [
+    "card:new-creamy-chicken-enchilada-skillet-6614f-1",
+    "card:new-cheddar-beef-stroganoff-rice-f13c1-1",
+    "card:new-alfredo-ham-pea-tortellini-937ce-1",
+    "card:new-queso-turkey-burrito-bowls-fe549-1",
+    "card:new-salmon-cream-cheese-melts-ee4f5-1"
+   ],
+   "groups": [
+    "new-creamy-chicken-enchilada-skillet-6614f",
+    "new-cheddar-beef-stroganoff-rice-f13c1",
+    "new-alfredo-ham-pea-tortellini-937ce",
+    "new-queso-turkey-burrito-bowls-fe549",
+    "new-salmon-cream-cheese-melts-ee4f5"
+   ],
+   "dishes": [
+    "Creamy Chicken Enchilada Skillet",
+    "Cheddar Beef Stroganoff Rice",
+    "Alfredo Ham and Pea Tortellini",
+    "Queso Turkey Burrito Bowls",
+    "Salmon Cream Cheese Melts"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    492,
+    880
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "creamy",
+    "angle": "send",
+    "label": "creamy dinners",
+    "angle_text": "send this to someone (partner, housemate, the group chat, your mum) who never knows what to cook"
+   },
+   "question": "Which creamy dinner are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi creamy dinners for when dinner ideas run out 😩",
+     "subline": "Ready in 25 minutes or less ⏰",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi creamy dinners for a tight grocery budget 💸",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi creamy dinners to send to your indecisive roommate 😂",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi creamy dinners with takeout-night energy 😏",
+     "subline": "Send this to your dinner date 👀",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi creamy dinners that deserve a group chat moment 🤤",
+     "subline": "",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Aldi creamy dinners that make Wednesday feel special 😍",
+     "subline": "Your next grocery run starts here 🛒",
+     "score": 4.2
+    }
+   ],
+   "built_at": "2026-12-16T11:26:08+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719870461966075926",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-16T12:00:28+00:00"
   }
  ]
 }

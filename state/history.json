@@ -17370,6 +17370,109 @@
    "publish_id": "p_inbox_url~v2.7719780276758661142",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-16T06:30:12+00:00"
+  },
+  {
+   "date": "2026-12-16",
+   "hook": "5 Aldi beef dinners for £1.64 a portion or less 💸",
+   "subline": "Save these for your next Aldi shop 🛒",
+   "title": "5 Aldi beef dinners for £1.64 a portion or less 💸",
+   "caption": "💾 SAVE this for your next Aldi shop 🛒\n\n1. Creamy Beef Meatballs & Rice\n2. Crispy Beef & Bean Burritos\n3. Gravy Beef & Onion Rolls\n4. Keema Beef Jacket Potatoes\n5. Bolognese Garlic Bread Melts\n\nWhich beef dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #mincerecipes #beefrecipes",
+   "files": [
+    "card:new-creamy-beef-meatballs-rice-b8ab7-1",
+    "card:new-crispy-beef-bean-burritos-22a17-1",
+    "card:new-gravy-beef-onion-rolls-132e7-1",
+    "card:new-keema-beef-jacket-potatoes-37a21-1",
+    "card:new-bolognese-garlic-bread-melts-d3504-1"
+   ],
+   "groups": [
+    "new-creamy-beef-meatballs-rice-b8ab7",
+    "new-crispy-beef-bean-burritos-22a17",
+    "new-gravy-beef-onion-rolls-132e7",
+    "new-keema-beef-jacket-potatoes-37a21",
+    "new-bolognese-garlic-bread-melts-d3504"
+   ],
+   "dishes": [
+    "Creamy Beef Meatballs & Rice",
+    "Crispy Beef & Bean Burritos",
+    "Gravy Beef & Onion Rolls",
+    "Keema Beef Jacket Potatoes",
+    "Bolognese Garlic Bread Melts"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    196,
+    732
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "save",
+    "label": "beef mince and beef dinners",
+    "angle_text": "save these for your next {store} shop"
+   },
+   "question": "Which beef dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi beef dinners for when tea is a total mystery 😩",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi beef dinners for £1.64 a portion or less 💸",
+     "subline": "Save these for your next Aldi shop 🛒",
+     "score": 8.8
+    },
+    {
+     "hook": "5 Aldi beef dinners to send to your meal-planning mate 👀",
+     "subline": "",
+     "score": 5.4
+    },
+    {
+     "hook": "5 Aldi beef dinners with proper takeaway-night vibes 🤤",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi beef dinners that make mince the main event 😋",
+     "subline": "Your next Aldi shop is sorted 🛒",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi beef dinners ready in 25 minutes or less ⏰",
+     "subline": "",
+     "score": 8.3
+    }
+   ],
+   "built_at": "2026-12-16T11:23:08+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719870435856336918",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-16T12:00:14+00:00"
   }
  ]
 }
