@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 87,
+ "scored_posts": 88,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -26,9 +26,9 @@
     "avg_ratio": 1.41
    },
    "cheesy": {
-    "mult": 1.21,
-    "posts": 6,
-    "avg_ratio": 1.32
+    "mult": 1.2,
+    "posts": 7,
+    "avg_ratio": 1.29
    },
    "italian": {
     "mult": 1.22,
@@ -113,7 +113,7 @@
     "avg_ratio": 1.73
    },
    "no-idea": {
-    "mult": 1.64,
+    "mult": 1.63,
     "posts": 8,
     "avg_ratio": 1.87
    },
@@ -138,9 +138,9 @@
     "avg_ratio": 1.16
    },
    "repeat": {
-    "mult": 1.29,
-    "posts": 7,
-    "avg_ratio": 1.42
+    "mult": 1.28,
+    "posts": 8,
+    "avg_ratio": 1.38
    },
    "send": {
     "mult": 1.36,
@@ -235,9 +235,9 @@
     "avg_ratio": 0.92
    },
    "bbq-sausage-loaded-potatoes": {
-    "mult": 1.57,
-    "posts": 3,
-    "avg_ratio": 2.15
+    "mult": 1.51,
+    "posts": 4,
+    "avg_ratio": 1.9
    },
    "sweet-chilli-beef-noodles": {
     "mult": 1.16,
@@ -407,9 +407,9 @@
     "avg_ratio": 1.12
    },
    "aldius": {
-    "mult": 1.63,
-    "posts": 31,
-    "avg_ratio": 1.69
+    "mult": 1.61,
+    "posts": 32,
+    "avg_ratio": 1.67
    },
    "traderjoes": {
     "mult": 1.37,
@@ -422,7 +422,7 @@
   {
    "hook": "5 Trader Joe's Dinners to Screenshot for Later 👇",
    "subline": "",
-   "views": 3258,
+   "views": 3255,
    "store": "traderjoes"
   },
   {

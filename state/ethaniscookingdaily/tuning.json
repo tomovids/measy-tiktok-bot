@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 85,
+ "scored_posts": 86,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -66,9 +66,9 @@
     "avg_ratio": 1.21
    },
    "mexican": {
-    "mult": 1.15,
-    "posts": 4,
-    "avg_ratio": 1.27
+    "mult": 1.17,
+    "posts": 5,
+    "avg_ratio": 1.28
    },
    "beef": {
     "mult": 1.16,
@@ -208,9 +208,9 @@
     "avg_ratio": 0.29
    },
    "full-week": {
-    "mult": 1.05,
-    "posts": 3,
-    "avg_ratio": 1.1
+    "mult": 1.09,
+    "posts": 4,
+    "avg_ratio": 1.16
    }
   },
   "lead": {
@@ -235,9 +235,9 @@
     "avg_ratio": 1.37
    },
    "cheesy-bbq-pulled-chicken-nachos": {
-    "mult": 1.21,
-    "posts": 1,
-    "avg_ratio": 1.83
+    "mult": 1.23,
+    "posts": 2,
+    "avg_ratio": 1.57
    },
    "sticky-korean-beef-rice-bowls": {
     "mult": 1.45,
@@ -482,8 +482,8 @@
     "avg_ratio": 1.22
    },
    "aldi": {
-    "mult": 1.38,
-    "posts": 40,
+    "mult": 1.37,
+    "posts": 41,
     "avg_ratio": 1.4
    }
   }
