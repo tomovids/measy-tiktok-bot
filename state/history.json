@@ -17473,6 +17473,109 @@
    "publish_id": "p_inbox_url~v2.7719870435856336918",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-16T12:00:14+00:00"
+  },
+  {
+   "date": "2026-12-16",
+   "hook": "5 Tesco noodle dinners for dark nights and empty brains 😩🍜",
+   "subline": "All ready in 20 minutes ⏰",
+   "title": "5 Tesco noodle dinners for dark nights and empty brains 😩🍜",
+   "caption": "💾 SAVE this for the next chilly night you need tea sorted 😩🍜\n\n1. Chicken Fajita Cheese Noodles\n2. BBQ Sausage Noodle Skillet\n3. Cheeseburger Beef Noodles\n4. Creamy Pesto Tuna Noodles\n5. Sticky Honey Mustard Pork Noodles\n\nWhich noodle dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#tesco #tescouk #tescofinds #budgetmeals #easydinner #ukfood #measy #noodles #stirfry",
+   "files": [
+    "card:new-chicken-fajita-cheese-noodles-f698f-1",
+    "card:new-bbq-sausage-noodle-skillet-42dbf-1",
+    "card:new-cheeseburger-beef-noodles-61e79-1",
+    "card:new-creamy-pesto-tuna-noodles-789b6-1",
+    "card:new-sticky-honey-mustard-pork-noodles-781c1-1"
+   ],
+   "groups": [
+    "new-chicken-fajita-cheese-noodles-f698f",
+    "new-bbq-sausage-noodle-skillet-42dbf",
+    "new-cheeseburger-beef-noodles-61e79",
+    "new-creamy-pesto-tuna-noodles-789b6",
+    "new-sticky-honey-mustard-pork-noodles-781c1"
+   ],
+   "dishes": [
+    "Chicken Fajita Cheese Noodles",
+    "BBQ Sausage Noodle Skillet",
+    "Cheeseburger Beef Noodles",
+    "Creamy Pesto Tuna Noodles",
+    "Sticky Honey Mustard Pork Noodles"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    264,
+    616
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "tesco",
+   "brief": null,
+   "theme": {
+    "collection": "noodles",
+    "angle": "cosy",
+    "label": "noodle dinners",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which noodle dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Tesco noodle dinners for dark nights and empty brains 😩🍜",
+     "subline": "All ready in 20 minutes ⏰",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Tesco noodle dinners for the run-up to payday 💸🍜",
+     "subline": "Cosy tea, sorted 😋",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Tesco noodle dinners to send to your other half 👀🍜",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Tesco noodle dinners with takeaway-night energy 😏🍜",
+     "subline": "Perfect for a night in 🫶",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Tesco noodle dinners that make staying in the best bit 😋🍜",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Tesco noodle dinners to warm up your Wednesday 😍🍜",
+     "subline": "",
+     "score": 5.3
+    }
+   ],
+   "built_at": "2026-12-16T15:22:57+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-16-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719932201814607894",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-16T16:00:13+00:00"
   }
  ]
 }

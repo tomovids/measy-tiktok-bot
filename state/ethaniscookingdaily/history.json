@@ -11848,6 +11848,104 @@
    "publish_id": "p_inbox_url~v2.7719870520287823894",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-16T12:00:41+00:00"
+  },
+  {
+   "date": "2026-12-16",
+   "hook": "5 Lidl Sausage Dinners for Your First-Flat Budget 😭💸",
+   "subline": "Big flavour, less dinner stress 😋",
+   "title": "5 Lidl Sausage Dinners for Your First-Flat Budget 😭💸",
+   "caption": "💾 SAVE this for your next Lidl shop and a week of student teas 😋🛒\n\n1. Tikka Sausage & Rice\n2. Golden Sausage & Leek Pie\n3. Sticky BBQ Sausage Hot Dogs\n4. Hearty Sausage Chowder\n5. Pesto Sausage & Broccoli Pasta\n\nWhich sausage dinner are you making first? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #sausagerecipes #comfortfood",
+   "files": [
+    "card:new-tikka-sausage-rice-9cda7-1",
+    "card:new-golden-sausage-leek-pie-8e906-1",
+    "card:new-sticky-bbq-sausage-hot-dogs-da450-1",
+    "card:new-hearty-sausage-chowder-8eff4-1",
+    "card:new-pesto-sausage-broccoli-pasta-a061b-1"
+   ],
+   "groups": [
+    "new-tikka-sausage-rice-9cda7",
+    "new-golden-sausage-leek-pie-8e906",
+    "new-sticky-bbq-sausage-hot-dogs-da450",
+    "new-hearty-sausage-chowder-8eff4",
+    "new-pesto-sausage-broccoli-pasta-a061b"
+   ],
+   "dishes": [
+    "Tikka Sausage & Rice",
+    "Golden Sausage & Leek Pie",
+    "Sticky BBQ Sausage Hot Dogs",
+    "Hearty Sausage Chowder",
+    "Pesto Sausage & Broccoli Pasta"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    308,
+    684
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "sausage",
+    "angle": "students",
+    "label": "sausage dinners",
+    "angle_text": "students / first flat / living alone on a budget"
+   },
+   "question": "Which sausage dinner are you making first? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl Sausage Dinners for Your First-Flat Budget 😭💸",
+     "subline": "Big flavour, less dinner stress 😋",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Lidl Sausage Dinners to Send Your Student Housemate 👀",
+     "subline": "Your next dinner plan is sorted 🙌",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Lidl Sausage Dinners for Student Takeaway Cravings 😏🍔",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Lidl Sausage Dinners to Make Your First Flat Feel Like Home 🫶",
+     "subline": "",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Lidl Sausage Dinners for Students in 30 Minutes or Less ⏰",
+     "subline": "More time for everything else 😋",
+     "score": 6.8
+    }
+   ],
+   "built_at": "2026-12-16T15:27:43+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719932355598813206",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-16T16:00:38+00:00"
   }
  ]
 }
