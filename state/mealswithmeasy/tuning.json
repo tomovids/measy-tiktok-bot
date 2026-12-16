@@ -13,7 +13,7 @@
    "creamy": {
     "mult": 1.8,
     "posts": 8,
-    "avg_ratio": 2.1
+    "avg_ratio": 2.09
    },
    "chicken": {
     "mult": 1.14,
@@ -115,7 +115,7 @@
    "no-idea": {
     "mult": 1.64,
     "posts": 8,
-    "avg_ratio": 1.88
+    "avg_ratio": 1.87
    },
    "weekly-shop": {
     "mult": 0.96,
@@ -307,7 +307,7 @@
    "cheesy-cajun-sausage-gnocchi": {
     "mult": 1.95,
     "posts": 3,
-    "avg_ratio": 2.9
+    "avg_ratio": 2.89
    },
    "sticky-teriyaki-sausage-rice-bowls": {
     "mult": 1.19,
@@ -414,7 +414,7 @@
    "traderjoes": {
     "mult": 1.37,
     "posts": 29,
-    "avg_ratio": 1.41
+    "avg_ratio": 1.4
    }
   }
  },
@@ -422,7 +422,7 @@
   {
    "hook": "5 Trader Joe's Dinners to Screenshot for Later 👇",
    "subline": "",
-   "views": 3271,
+   "views": 3258,
    "store": "traderjoes"
   },
   {
