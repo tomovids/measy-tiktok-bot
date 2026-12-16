@@ -11652,6 +11652,104 @@
    "publish_id": "p_inbox_url~v2.7719561314531575830",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-15T16:00:48+00:00"
+  },
+  {
+   "date": "2026-12-16",
+   "hook": "5 Aldi Loaded Dinners for £2 a portion or less 😳💸",
+   "subline": "Nachos, fries and jackets 🤤",
+   "title": "5 Aldi Loaded Dinners for £2 a portion or less 😳💸",
+   "caption": "💾 SAVE this for your next Aldi shop and make midweek tea a bit more exciting 😋🛒\n\n1. Cheeseburger Loaded Nachos\n2. Tuna Melt Loaded Wedges\n3. Cajun Halloumi Loaded Fries\n4. Sausage & Bean Loaded Nachos\n5. Cheesy Lentil Chilli Jackets\n\nWhich loaded dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #loadedfries #fakeaway",
+   "files": [
+    "card:new-cheeseburger-loaded-nachos-5fdcc-1",
+    "card:new-tuna-melt-loaded-wedges-a876f-1",
+    "card:new-cajun-halloumi-loaded-fries-bd9c3-1",
+    "card:new-sausage-bean-loaded-nachos-5ebcf-1",
+    "card:new-cheesy-lentil-chilli-jackets-94648-1"
+   ],
+   "groups": [
+    "new-cheeseburger-loaded-nachos-5fdcc",
+    "new-tuna-melt-loaded-wedges-a876f",
+    "new-cajun-halloumi-loaded-fries-bd9c3",
+    "new-sausage-bean-loaded-nachos-5ebcf",
+    "new-cheesy-lentil-chilli-jackets-94648"
+   ],
+   "dishes": [
+    "Cheeseburger Loaded Nachos",
+    "Tuna Melt Loaded Wedges",
+    "Cajun Halloumi Loaded Fries",
+    "Sausage & Bean Loaded Nachos",
+    "Cheesy Lentil Chilli Jackets"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    360,
+    920
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "loaded",
+    "angle": "taste-cheap",
+    "label": "loaded dinners (loaded fries, potatoes, nachos)",
+    "angle_text": "cheap dinners that don't taste cheap"
+   },
+   "question": "Which loaded dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Loaded Dinners for a Skint Midweek 😭💸",
+     "subline": "Big flavour, small spend 😋",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners for £2 a portion or less 😳💸",
+     "subline": "Nachos, fries and jackets 🤤",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners With Takeaway-Night Vibes 😏🍔",
+     "subline": "",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners Piled High With Flavour 🤤",
+     "subline": "Budget tea, but make it loaded 😋",
+     "score": 5.2
+    },
+    {
+     "hook": "5 Aldi Loaded Dinners to Make Your Big Shop Go Further 🛒",
+     "subline": "",
+     "score": 6.3
+    }
+   ],
+   "built_at": "2026-12-16T05:58:37+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-16-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719785400750950422",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-16T06:30:36+00:00"
   }
  ]
 }

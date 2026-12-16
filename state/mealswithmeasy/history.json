@@ -11645,6 +11645,109 @@
    "publish_id": "p_inbox_url~v2.7719561263654832150",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-15T16:00:32+00:00"
+  },
+  {
+   "date": "2026-12-16",
+   "hook": "5 Trader Joe's Dinners for When Work Took Everything 😩",
+   "subline": "All ready in 20 minutes or less ⏰",
+   "title": "5 Trader Joe's Dinners for When Work Took Everything 😩",
+   "caption": "💾 SAVE this for the nights when work has used up all your dinner energy 😭⏰\n\n1. Buffalo Chicken Tortilla Pizzas\n2. Cheeseburger Tater Tot Skillet\n3. Sweet Chili Pork Tacos\n4. Buffalo Turkey Meatball Subs\n5. BBQ Black Bean Tostadas\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #quickdinner #20minutemeals",
+   "files": [
+    "card:new-buffalo-chicken-tortilla-pizzas-8bf17-1",
+    "card:new-cheeseburger-tater-tot-skillet-b8710-1",
+    "card:new-sweet-chili-pork-tacos-ba631-1",
+    "card:new-buffalo-turkey-meatball-subs-02b64-1",
+    "card:new-bbq-black-bean-tostadas-55cb1-1"
+   ],
+   "groups": [
+    "new-buffalo-chicken-tortilla-pizzas-8bf17",
+    "new-cheeseburger-tater-tot-skillet-b8710",
+    "new-sweet-chili-pork-tacos-ba631",
+    "new-buffalo-turkey-meatball-subs-02b64",
+    "new-bbq-black-bean-tostadas-55cb1"
+   ],
+   "dishes": [
+    "Buffalo Chicken Tortilla Pizzas",
+    "Cheeseburger Tater Tot Skillet",
+    "Sweet Chili Pork Tacos",
+    "Buffalo Turkey Meatball Subs",
+    "BBQ Black Bean Tostadas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    688,
+    904
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "quick",
+    "angle": "tired",
+    "label": "dinners ready in 20 minutes or less",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Trader Joe's Dinners for When Work Took Everything 😩",
+     "subline": "All ready in 20 minutes or less ⏰",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Trader Joe's Dinners for 20-Minute, Low-Energy Nights 😴",
+     "subline": "",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Trader Joe's Dinners to Send Your Exhausted Friend 😭",
+     "subline": "Dinner in 20 minutes or less ⏰",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Trader Joe's Dinners for When Takeout Is Calling 😩",
+     "subline": "Too tired to cook? 20 minutes or less ⏰",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Trader Joe's Dinners for Your 20-Minute Energy Limit 😭⏰",
+     "subline": "",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Trader Joe's Dinners for a 20-Minute Couch Countdown 😴⏰",
+     "subline": "",
+     "score": 4.3
+    }
+   ],
+   "built_at": "2026-12-16T05:56:00+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-16-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7719781616985344022",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-16T06:30:25+00:00"
   }
  ]
 }
