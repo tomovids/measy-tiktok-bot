@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 84,
+ "scored_posts": 85,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -16,9 +16,9 @@
     "avg_ratio": 1.7
    },
    "cheesy": {
-    "mult": 1.51,
-    "posts": 6,
-    "avg_ratio": 1.76
+    "mult": 1.43,
+    "posts": 7,
+    "avg_ratio": 1.62
    },
    "fakeaway": {
     "mult": 1.35,
@@ -158,9 +158,9 @@
     "avg_ratio": 1.03
    },
    "weekly-shop": {
-    "mult": 1.19,
-    "posts": 3,
-    "avg_ratio": 1.38
+    "mult": 1.13,
+    "posts": 4,
+    "avg_ratio": 1.22
    },
    "tired": {
     "mult": 1.28,
@@ -453,6 +453,11 @@
     "mult": 1.07,
     "posts": 1,
     "avg_ratio": 1.26
+   },
+   "new-bbq-chicken-jacket-potatoes-3bce6": {
+    "mult": 0.94,
+    "posts": 1,
+    "avg_ratio": 0.75
    }
   },
   "store": {
@@ -477,9 +482,9 @@
     "avg_ratio": 1.22
    },
    "aldi": {
-    "mult": 1.39,
-    "posts": 39,
-    "avg_ratio": 1.42
+    "mult": 1.38,
+    "posts": 40,
+    "avg_ratio": 1.4
    }
   }
  },
