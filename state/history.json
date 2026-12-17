@@ -17576,6 +17576,109 @@
    "publish_id": "p_inbox_url~v2.7719932201814607894",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-16T16:00:13+00:00"
+  },
+  {
+   "date": "2026-12-17",
+   "hook": "5 Aldi rice dinners ready in 25 minutes or less ⏰🍚",
+   "subline": "",
+   "title": "5 Aldi rice dinners ready in 25 minutes or less ⏰🍚",
+   "caption": "💾 SAVE this for the next time you're stuck for tea 😩🍚\n\n1. Sticky Hoisin Pork Rice Bowls\n2. Halloumi Tikka Rice Bowls\n3. Pesto Chicken & Pea Rice\n4. Cheesy Mushroom & Spinach Rice\n5. Prawn & Chorizo Paella\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #ricebowl #fakeaway",
+   "files": [
+    "card:new-sticky-hoisin-pork-rice-bowls-c4eec-1",
+    "card:new-halloumi-tikka-rice-bowls-ff625-1",
+    "card:new-pesto-chicken-pea-rice-f29ce-1",
+    "card:new-cheesy-mushroom-spinach-rice-94869-1",
+    "card:new-prawn-chorizo-paella-7a7ca-1"
+   ],
+   "groups": [
+    "new-sticky-hoisin-pork-rice-bowls-c4eec",
+    "new-halloumi-tikka-rice-bowls-ff625",
+    "new-pesto-chicken-pea-rice-f29ce",
+    "new-cheesy-mushroom-spinach-rice-94869",
+    "new-prawn-chorizo-paella-7a7ca"
+   ],
+   "dishes": [
+    "Sticky Hoisin Pork Rice Bowls",
+    "Halloumi Tikka Rice Bowls",
+    "Pesto Chicken & Pea Rice",
+    "Cheesy Mushroom & Spinach Rice",
+    "Prawn & Chorizo Paella"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    228,
+    940
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "rice",
+    "angle": "no-idea",
+    "label": "rice bowls and rice dinners",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.1,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi rice dinners for when tea has you stumped 😩🍚",
+     "subline": "",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Aldi rice dinners for £2.25 a portion or less 💸🍚",
+     "subline": "Your next Aldi shop, sorted 🛒",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi rice dinners to send your 'what's for tea?' person 😂🍚",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi rice dinners for a takeaway-style tea 😏🍚",
+     "subline": "",
+     "score": 6.1
+    },
+    {
+     "hook": "5 Aldi rice dinners that make planning tea easy 😋🍚",
+     "subline": "One less thing to think about 🙌",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi rice dinners ready in 25 minutes or less ⏰🍚",
+     "subline": "",
+     "score": 8.1
+    }
+   ],
+   "built_at": "2026-12-17T05:53:54+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720155987831080982",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-17T06:30:12+00:00"
   }
  ]
 }
