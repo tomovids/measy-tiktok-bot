@@ -12251,6 +12251,104 @@
    "publish_id": "p_inbox_url~v2.7720241545962194966",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-17T12:00:25+00:00"
+  },
+  {
+   "date": "2026-12-17",
+   "hook": "5 Aldi Cheesy Dinners for a Tight-Budget Week 💸🧀",
+   "subline": "Save these for your next grocery run 🛒",
+   "title": "5 Aldi Cheesy Dinners for a Tight-Budget Week 💸🧀",
+   "caption": "💾 SAVE this for planning your next Aldi grocery run 😋🛒\n\n1. Chicken Parmesan Tortilla Melts\n2. Philly Beef and Cheese Pasta\n3. Buffalo Chicken Tater Tots\n4. Sausage Broccoli Cheddar Melts\n5. Turkey Taco Cheese Gnocchi\n\nWhich cheesy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #cheesy #comfortfood",
+   "files": [
+    "card:new-chicken-parmesan-tortilla-melts-8afa5-1",
+    "card:new-philly-beef-cheese-pasta-ccfca-1",
+    "card:new-buffalo-chicken-tater-tots-46dbe-1",
+    "card:new-sausage-broccoli-cheddar-melts-41206-1",
+    "card:new-turkey-taco-cheese-gnocchi-e573a-1"
+   ],
+   "groups": [
+    "new-chicken-parmesan-tortilla-melts-8afa5",
+    "new-philly-beef-cheese-pasta-ccfca",
+    "new-buffalo-chicken-tater-tots-46dbe",
+    "new-sausage-broccoli-cheddar-melts-41206",
+    "new-turkey-taco-cheese-gnocchi-e573a"
+   ],
+   "dishes": [
+    "Chicken Parmesan Tortilla Melts",
+    "Philly Beef and Cheese Pasta",
+    "Buffalo Chicken Tater Tots",
+    "Sausage Broccoli Cheddar Melts",
+    "Turkey Taco Cheese Gnocchi"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, three-quarter view from the corner of the parking lot",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    552,
+    864
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "cheesy",
+    "angle": "weekly-shop",
+    "label": "cheesy dinners",
+    "angle_text": "plan your weekly {store} shop around these"
+   },
+   "question": "Which cheesy dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.3,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Cheesy Dinners to Plan Your Week Around 😍🧀",
+     "subline": "Your grocery run, sorted 🛒",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners for When Your Brain Is Fried 😩🧀",
+     "subline": "",
+     "score": 6.7
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners for a Tight-Budget Week 💸🧀",
+     "subline": "Save these for your next grocery run 🛒",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners to Send Your Grocery Buddy 👀🧀",
+     "subline": "",
+     "score": 4.7
+    },
+    {
+     "hook": "5 Aldi Cheesy Dinners With Takeout-Night Energy 😏🧀",
+     "subline": "Big flavor, no takeout menu needed 😋",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-17T15:27:38+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720303409689266198",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-17T16:00:29+00:00"
   }
  ]
 }

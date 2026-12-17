@@ -17782,6 +17782,109 @@
    "publish_id": "p_inbox_url~v2.7720240110692108310",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-17T12:00:13+00:00"
+  },
+  {
+   "date": "2026-12-17",
+   "hook": "5 Tesco wraps & quesadillas for the week before payday 💸",
+   "subline": "Tea sorted for your next shop 🛒",
+   "title": "5 Tesco wraps & quesadillas for the week before payday 💸",
+   "caption": "💾 SAVE this for the next time you've no idea what to make for tea 😩🛒\n\n1. Katsu Chicken Crunch Wraps\n2. Cheeseburger Quesadillas\n3. Sausage & Onion Chutney Naans\n4. Fish Finger Pizza Quesadillas\n5. Tikka Chickpea Naan Melts\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#tesco #tescouk #tescofinds #budgetmeals #easydinner #ukfood #measy #wraps #flatbread",
+   "files": [
+    "card:new-katsu-chicken-crunch-wraps-da849-1",
+    "card:new-cheeseburger-quesadillas-f93a9-1",
+    "card:new-sausage-onion-chutney-naans-0d8ec-1",
+    "card:new-fish-finger-pizza-quesadillas-dedf7-1",
+    "card:new-tikka-chickpea-naan-melts-da7ad-1"
+   ],
+   "groups": [
+    "new-katsu-chicken-crunch-wraps-da849",
+    "new-cheeseburger-quesadillas-f93a9",
+    "new-sausage-onion-chutney-naans-0d8ec",
+    "new-fish-finger-pizza-quesadillas-dedf7",
+    "new-tikka-chickpea-naan-melts-da7ad"
+   ],
+   "dishes": [
+    "Katsu Chicken Crunch Wraps",
+    "Cheeseburger Quesadillas",
+    "Sausage & Onion Chutney Naans",
+    "Fish Finger Pizza Quesadillas",
+    "Tikka Chickpea Naan Melts"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    676,
+    772
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "tesco",
+   "brief": null,
+   "theme": {
+    "collection": "handheld",
+    "angle": "repeat",
+    "label": "wraps, flatbreads and quesadillas",
+    "angle_text": "dinners I'd make on repeat / always go down well"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 7.7,
+   "hook_candidates": [
+    {
+     "hook": "5 Tesco wraps & naans for when tea's a mystery 😩",
+     "subline": "",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Tesco wraps & quesadillas for the week before payday 💸",
+     "subline": "Tea sorted for your next shop 🛒",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Tesco wraps & flatbreads to send your other half 👀",
+     "subline": "",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Tesco wraps & quesadillas I'd pick over a takeaway 😏",
+     "subline": "Thursday tea, sorted 🙌",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Tesco wraps & naans worth making again and again 😋",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Tesco wraps & quesadillas ready in 27 minutes or less ⏰",
+     "subline": "",
+     "score": 6.7
+    }
+   ],
+   "built_at": "2026-12-17T15:23:47+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720303362448672790",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-17T16:00:14+00:00"
   }
  ]
 }
