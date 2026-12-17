@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 104,
+ "scored_posts": 105,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -31,9 +31,9 @@
     "avg_ratio": 1.0
    },
    "sausage": {
-    "mult": 1.22,
-    "posts": 2,
-    "avg_ratio": 1.54
+    "mult": 1.06,
+    "posts": 3,
+    "avg_ratio": 1.13
    },
    "italian": {
     "mult": 1.12,
@@ -208,9 +208,9 @@
     "avg_ratio": 0.68
    },
    "full-week": {
-    "mult": 1.12,
-    "posts": 1,
-    "avg_ratio": 1.48
+    "mult": 0.95,
+    "posts": 2,
+    "avg_ratio": 0.88
    },
    "saturday": {
     "mult": 0.79,
@@ -508,13 +508,18 @@
     "mult": 0.83,
     "posts": 1,
     "avg_ratio": 0.31
+   },
+   "new-sizzling-sausage-apple-skillet-073bd": {
+    "mult": 0.82,
+    "posts": 1,
+    "avg_ratio": 0.29
    }
   },
   "store": {
    "aldi": {
-    "mult": 1.23,
-    "posts": 72,
-    "avg_ratio": 1.24
+    "mult": 1.21,
+    "posts": 73,
+    "avg_ratio": 1.22
    },
    "sainsburys": {
     "mult": 0.85,
