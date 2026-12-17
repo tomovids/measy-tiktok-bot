@@ -12151,6 +12151,106 @@
    "publish_id": "p_inbox_url~v2.7720156491126163478",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-17T06:30:24+00:00"
+  },
+  {
+   "date": "2026-12-17",
+   "hook": "5 Trader Joe's Comfort Dinners for Dark-at-5 Nights 😭🍝",
+   "subline": "For when you have no dinner plan 😩",
+   "title": "5 Trader Joe's Comfort Dinners for Dark-at-5 Nights 😭🍝",
+   "caption": "💾 SAVE this for a cold night when you have no idea what to make for dinner 😭🍝\n\n1. Buffalo Chicken Orzo\n2. Sausage Alfredo Tortellini\n3. Enchilada Beef Loaded Fries\n4. Turkey Sloppy Joe Potatoes\n5. Ginger Pork Potsticker Soup\n\nWhich cozy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #comfortfood #cozydinner",
+   "files": [
+    "card:new-buffalo-chicken-orzo-b5d4c-1",
+    "card:new-sausage-alfredo-tortellini-cacf8-1",
+    "card:new-enchilada-beef-loaded-fries-6b988-1",
+    "card:new-turkey-sloppy-joe-potatoes-46298-1",
+    "card:new-ginger-pork-potsticker-soup-b181c-1"
+   ],
+   "groups": [
+    "new-buffalo-chicken-orzo-b5d4c",
+    "new-sausage-alfredo-tortellini-cacf8",
+    "new-enchilada-beef-loaded-fries-6b988",
+    "new-turkey-sloppy-joe-potatoes-46298",
+    "new-ginger-pork-potsticker-soup-b181c"
+   ],
+   "dishes": [
+    "Buffalo Chicken Orzo",
+    "Sausage Alfredo Tortellini",
+    "Enchilada Beef Loaded Fries",
+    "Turkey Sloppy Joe Potatoes",
+    "Ginger Pork Potsticker Soup"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": null,
+   "extra": false,
+   "slot": "midday",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "cosy",
+    "label": "cosy comfort food",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which cozy dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Trader Joe's Comfort Dinners for Dark-at-5 Nights 😭🍝",
+     "subline": "For when you have no dinner plan 😩",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Trader Joe's Comfort Meals for a Tight-Budget Night 💸",
+     "subline": "Cozy ideas for colder evenings 🫶",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Trader Joe's Comfort Dinners Your Roommate Needs 👀",
+     "subline": "Send this before your next cozy night 👇",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Trader Joe's Comfort Dinners With Takeout Vibes 😏🍜",
+     "subline": "",
+     "score": 6.9
+    },
+    {
+     "hook": "5 Trader Joe's Comfort Dinners Worth Staying In For 😍",
+     "subline": "",
+     "score": 7.1
+    },
+    {
+     "hook": "5 Trader Joe's Comfort Dinners in 30 Minutes or Less ⏰",
+     "subline": "",
+     "score": 6.7
+    }
+   ],
+   "built_at": "2026-12-17T11:26:50+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-17-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720241545962194966",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-17T12:00:25+00:00"
   }
  ]
 }

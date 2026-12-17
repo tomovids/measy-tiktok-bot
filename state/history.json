@@ -17679,6 +17679,109 @@
    "publish_id": "p_inbox_url~v2.7720155987831080982",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-17T06:30:12+00:00"
+  },
+  {
+   "date": "2026-12-17",
+   "hook": "5 Aldi family dinners for when nobody can agree 😩",
+   "subline": "Tea-time ideas for the whole table 😋",
+   "title": "5 Aldi family dinners for when nobody can agree 😩",
+   "caption": "💾 SAVE this for your next Aldi shop and sort family tea 😋🛒\n\n1. Chicken Tikka Cheese Wraps\n2. Meatball Mozzarella Gnocchi\n3. Sticky BBQ Pork Noodles\n4. Loaded Ham and Egg Fries\n5. Sausage and Mustard Toasties\n\nWhich one are you making for the family first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #dinnerideas #mealideas",
+   "files": [
+    "card:new-chicken-tikka-cheese-wraps-c1273-1",
+    "card:new-meatball-mozzarella-gnocchi-24158-1",
+    "card:new-sticky-bbq-pork-noodles-3b2fb-1",
+    "card:new-loaded-ham-egg-fries-5be0c-1",
+    "card:new-sausage-mustard-toasties-4bd1c-1"
+   ],
+   "groups": [
+    "new-chicken-tikka-cheese-wraps-c1273",
+    "new-meatball-mozzarella-gnocchi-24158",
+    "new-sticky-bbq-pork-noodles-3b2fb",
+    "new-loaded-ham-egg-fries-5be0c",
+    "new-sausage-mustard-toasties-4bd1c"
+   ],
+   "dishes": [
+    "Chicken Tikka Cheese Wraps",
+    "Meatball Mozzarella Gnocchi",
+    "Sticky BBQ Pork Noodles",
+    "Loaded Ham and Egg Fries",
+    "Sausage and Mustard Toasties"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    452,
+    816
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "anything",
+    "angle": "family",
+    "label": "a mix of the best dinners",
+    "angle_text": "feeding the whole family without the moaning"
+   },
+   "question": "Which one are you making for the family first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.1,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi family dinners for when nobody can agree 😩",
+     "subline": "Tea-time ideas for the whole table 😋",
+     "score": 8.1
+    },
+    {
+     "hook": "5 Aldi family dinners for £2.17 a portion or less 😳💸",
+     "subline": "",
+     "score": 7.6
+    },
+    {
+     "hook": "5 Aldi family dinners to send to your other half 👀",
+     "subline": "Let them pick tonight's tea 😂",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi family dinners I'd pick over a takeaway 😏🍔",
+     "subline": "",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi family dinners that make tea the best bit 😋",
+     "subline": "Big flavours, little dinner drama 🙌",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi family dinners ready in 28 minutes or less ⏰",
+     "subline": "",
+     "score": 6.7
+    }
+   ],
+   "built_at": "2026-12-17T11:23:50+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-17-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720240110692108310",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-17T12:00:13+00:00"
   }
  ]
 }

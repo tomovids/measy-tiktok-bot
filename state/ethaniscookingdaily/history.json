@@ -12044,6 +12044,99 @@
    "publish_id": "p_inbox_url~v2.7720156491126343702",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-17T06:30:37+00:00"
+  },
+  {
+   "date": "2026-12-17",
+   "hook": "5 Aldi Chicken Dinners With Big Takeaway Energy 😏🍗",
+   "subline": "",
+   "title": "5 Aldi Chicken Dinners With Big Takeaway Energy 😏🍗",
+   "caption": "💾 SAVE this for your next Aldi shop when you want big flavour on a budget 😋🛒\n\n1. Chicken Tikka Loaded Wedges\n2. Lemon Chicken & Pea Pasta\n3. Chicken Caesar Pasta Salad\n4. Easy Chicken Balti & Rice\n5. Cheesy Chicken Pizza Bagels\n\nWhich chicken dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #chickenrecipes #chickendinner",
+   "files": [
+    "card:new-chicken-tikka-loaded-wedges-33021-1",
+    "card:new-lemon-chicken-pea-pasta-b39ef-1",
+    "card:new-chicken-caesar-pasta-salad-2cdc9-1",
+    "card:new-easy-chicken-balti-rice-995e0-1",
+    "card:new-cheesy-chicken-pizza-bagels-d94aa-1"
+   ],
+   "groups": [
+    "new-chicken-tikka-loaded-wedges-33021",
+    "new-lemon-chicken-pea-pasta-b39ef",
+    "new-chicken-caesar-pasta-salad-2cdc9",
+    "new-easy-chicken-balti-rice-995e0",
+    "new-cheesy-chicken-pizza-bagels-d94aa"
+   ],
+   "dishes": [
+    "Chicken Tikka Loaded Wedges",
+    "Lemon Chicken & Pea Pasta",
+    "Chicken Caesar Pasta Salad",
+    "Easy Chicken Balti & Rice",
+    "Cheesy Chicken Pizza Bagels"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    108,
+    748
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "chicken",
+    "angle": "taste-cheap",
+    "label": "chicken dinners",
+    "angle_text": "cheap dinners that don't taste cheap"
+   },
+   "question": "Which chicken dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Chicken Dinners for a Bank Balance in Denial 😭💸",
+     "subline": "Big flavour, small spend 😋",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners With Big Takeaway Energy 😏🍗",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners That Make Budget Taste Brilliant 😋💸",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners to Make Your Next Shop Go Further 🛒💸",
+     "subline": "Big on flavour, easy on the budget 😋",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-17T11:29:53+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-17-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720241594011830294",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-17T12:00:38+00:00"
   }
  ]
 }
