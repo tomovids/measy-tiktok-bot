@@ -12349,6 +12349,104 @@
    "publish_id": "p_inbox_url~v2.7720303409689266198",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-17T16:00:29+00:00"
+  },
+  {
+   "date": "2026-12-18",
+   "hook": "5 Trader Joe's Spicy Dinners I'd Pick Over Takeout 😏🔥",
+   "subline": "Friday night in just got hotter 😋",
+   "title": "5 Trader Joe's Spicy Dinners I'd Pick Over Takeout 😏🔥",
+   "caption": "💾 SAVE this for your next spicy Friday night in 😋🔥\n\n1. Spicy Vodka Sausage Rigatoni\n2. Buffalo Ranch Turkey Sliders\n3. Gochujang Beef Potato Skillet\n4. Jalapeño Popper Chicken Rice\n5. Chipotle Bean Crunch Wraps\n\nWhich spicy dinner are you making first? 🔥\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #spicyfood #copycatrecipes",
+   "files": [
+    "card:new-spicy-vodka-sausage-rigatoni-d252f-1",
+    "card:new-buffalo-ranch-turkey-sliders-05cc3-1",
+    "card:new-gochujang-beef-potato-skillet-ed330-1",
+    "card:new-jalape-o-popper-chicken-rice-72207-1",
+    "card:new-chipotle-bean-crunch-wraps-4fbdb-1"
+   ],
+   "groups": [
+    "new-spicy-vodka-sausage-rigatoni-d252f",
+    "new-buffalo-ranch-turkey-sliders-05cc3",
+    "new-gochujang-beef-potato-skillet-ed330",
+    "new-jalape-o-popper-chicken-rice-72207",
+    "new-chipotle-bean-crunch-wraps-4fbdb"
+   ],
+   "dishes": [
+    "Spicy Vodka Sausage Rigatoni",
+    "Buffalo Ranch Turkey Sliders",
+    "Gochujang Beef Potato Skillet",
+    "Jalapeño Popper Chicken Rice",
+    "Chipotle Bean Crunch Wraps"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, straight-on view from across the parking lot, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    684,
+    768
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "spicy",
+    "angle": "friday",
+    "label": "dinners with a kick (spicy)",
+    "angle_text": "Friday night fakeaway / Friday night in"
+   },
+   "question": "Which spicy dinner are you making first? 🔥",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.3,
+   "hook_candidates": [
+    {
+     "hook": "5 Trader Joe's Spicy Dinners for a No-Idea Friday 😩🔥",
+     "subline": "",
+     "score": 4.6
+    },
+    {
+     "hook": "5 Trader Joe's Spicy Dinners for a Budget Friday In 💸🔥",
+     "subline": "",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Trader Joe's Spicy Dinners to Send Your Friday Date 😏🔥",
+     "subline": "",
+     "score": 3.8
+    },
+    {
+     "hook": "5 Trader Joe's Spicy Dinners I'd Pick Over Takeout 😏🔥",
+     "subline": "Friday night in just got hotter 😋",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Trader Joe's Spicy Dinners Bringing Friday Night Heat 🔥",
+     "subline": "",
+     "score": 5.4
+    }
+   ],
+   "built_at": "2026-12-18T05:56:18+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720527562574055446",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-18T06:30:25+00:00"
   }
  ]
 }

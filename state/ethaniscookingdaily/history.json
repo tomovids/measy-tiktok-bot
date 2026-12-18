@@ -12235,6 +12235,104 @@
    "publish_id": "p_inbox_url~v2.7720303447756785686",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-17T16:00:43+00:00"
+  },
+  {
+   "date": "2026-12-18",
+   "hook": "5 Aldi cheesy dinners for £1.89 a portion or less 💸🧀",
+   "subline": "",
+   "title": "5 Aldi cheesy dinners for £1.89 a portion or less 💸🧀",
+   "caption": "💾 SAVE this for your next Aldi shop 🛒🧀\n\n1. Chicken Broccoli Cheddar Rice\n2. Beef Lasagne Tortilla Stack\n3. Fish Finger Cheesy Mash Bake\n4. Ham & Leek Cheese Toasties\n5. Cheesy Pork & Pepper Fajitas\n\nWhich cheesy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheesy #comfortfood",
+   "files": [
+    "card:new-chicken-broccoli-cheddar-rice-5095b-1",
+    "card:new-beef-lasagne-tortilla-stack-24993-1",
+    "card:new-fish-finger-cheesy-mash-bake-645dc-1",
+    "card:new-ham-leek-cheese-toasties-44ea4-1",
+    "card:new-cheesy-pork-pepper-fajitas-6c3b4-1"
+   ],
+   "groups": [
+    "new-chicken-broccoli-cheddar-rice-5095b",
+    "new-beef-lasagne-tortilla-stack-24993",
+    "new-fish-finger-cheesy-mash-bake-645dc",
+    "new-ham-leek-cheese-toasties-44ea4",
+    "new-cheesy-pork-pepper-fajitas-6c3b4"
+   ],
+   "dishes": [
+    "Chicken Broccoli Cheddar Rice",
+    "Beef Lasagne Tortilla Stack",
+    "Fish Finger Cheesy Mash Bake",
+    "Ham & Leek Cheese Toasties",
+    "Cheesy Pork & Pepper Fajitas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    292,
+    748
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "cheesy",
+    "angle": "save",
+    "label": "cheesy dinners",
+    "angle_text": "save these for your next {store} shop"
+   },
+   "question": "Which cheesy dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi cheesy dinners for when payday feels miles away 😭🧀",
+     "subline": "Big cheese, small budget 😋",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi cheesy dinners for £1.89 a portion or less 💸🧀",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi cheesy dinners your other half needs to see 👀🧀",
+     "subline": "Send this before the big shop 🛒",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi cheesy dinners that'll make you excited for tea 🤤🧀",
+     "subline": "The cheese pull is calling 👀",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi cheesy dinners to save before your next big shop 🛒🧀",
+     "subline": "",
+     "score": 7.3
+    }
+   ],
+   "built_at": "2026-12-18T05:59:14+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720527571506710550",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-18T06:30:37+00:00"
   }
  ]
 }
