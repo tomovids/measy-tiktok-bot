@@ -17988,6 +17988,109 @@
    "publish_id": "p_inbox_url~v2.7720527012347185174",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-18T06:30:12+00:00"
+  },
+  {
+   "date": "2026-12-18",
+   "hook": "5 Tesco fakeaways for when payday feels miles away 😭💸",
+   "subline": "Pick one for tonight 👇",
+   "title": "5 Tesco fakeaways for when payday feels miles away 😭💸",
+   "caption": "💾 SAVE this for when you need a fakeaway idea for tonight 😩🍜\n\n1. Doner Turkey Meatball Pittas\n2. Sweet & Sour Prawn Noodles\n3. Chinese Curry Pork Fried Rice\n4. BBQ Halloumi Slaw Flatbreads\n5. Creamy Mustard Bacon Pea Orzo\n\nWhich fakeaway are you making tonight? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#tesco #tescouk #tescofinds #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:new-doner-turkey-meatball-pittas-5fb2b-1",
+    "card:new-sweet-sour-prawn-noodles-aa670-1",
+    "card:new-chinese-curry-pork-fried-rice-625a9-1",
+    "card:new-bbq-halloumi-slaw-flatbreads-e072b-1",
+    "card:new-creamy-mustard-bacon-pea-orzo-b9421-1"
+   ],
+   "groups": [
+    "new-doner-turkey-meatball-pittas-5fb2b",
+    "new-sweet-sour-prawn-noodles-aa670",
+    "new-chinese-curry-pork-fried-rice-625a9",
+    "new-bbq-halloumi-slaw-flatbreads-e072b",
+    "new-creamy-mustard-bacon-pea-orzo-b9421"
+   ],
+   "dishes": [
+    "Doner Turkey Meatball Pittas",
+    "Sweet & Sour Prawn Noodles",
+    "Chinese Curry Pork Fried Rice",
+    "BBQ Halloumi Slaw Flatbreads",
+    "Creamy Mustard Bacon Pea Orzo"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    200,
+    456
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "tesco",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "tonight",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which fakeaway are you making tonight? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Tesco fakeaways for tonight's “what's for tea?” panic 😩🍜",
+     "subline": "Friday tea, sorted 👀",
+     "score": 6.4
+    },
+    {
+     "hook": "5 Tesco fakeaways for when payday feels miles away 😭💸",
+     "subline": "Pick one for tonight 👇",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Tesco fakeaways to send your other half for tonight 👀",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Tesco fakeaways I'd pick over a takeaway tonight 😏🍜",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Tesco fakeaways for tonight, ready in 20 minutes ⏰",
+     "subline": "Big Friday night energy 🔥",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Tesco fakeaways that'll make tonight's tea an event 🔥",
+     "subline": "",
+     "score": 5.3
+    }
+   ],
+   "built_at": "2026-12-18T11:23:00+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720612606012557334",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-18T12:00:14+00:00"
   }
  ]
 }

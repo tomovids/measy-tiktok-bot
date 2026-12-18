@@ -12447,6 +12447,109 @@
    "publish_id": "p_inbox_url~v2.7720527562574055446",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-18T06:30:25+00:00"
+  },
+  {
+   "date": "2026-12-18",
+   "hook": "5 Aldi Chicken Dinners for a Better-Than-Takeout Night 😏🍗",
+   "subline": "",
+   "title": "5 Aldi Chicken Dinners for a Better-Than-Takeout Night 😏🍗",
+   "caption": "💾 SAVE this for your next Aldi grocery run when you're craving takeout 😭🍗\n\n1. Chicken Parmesan Rice Skillet\n2. Sticky Pineapple Chicken Tacos\n3. Creamy Cajun Chicken Bow Ties\n4. Broccoli Chicken Quesadillas\n5. Garlic Chicken Cheddar Hash\n\nWhich chicken dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #chickenrecipes #chickendinner",
+   "files": [
+    "card:new-chicken-parmesan-rice-skillet-46e58-1",
+    "card:new-sticky-pineapple-chicken-tacos-1cc68-1",
+    "card:new-creamy-cajun-chicken-bow-ties-e880a-1",
+    "card:new-broccoli-chicken-quesadillas-2c5cc-1",
+    "card:new-garlic-chicken-cheddar-hash-a3fe7-1"
+   ],
+   "groups": [
+    "new-chicken-parmesan-rice-skillet-46e58",
+    "new-sticky-pineapple-chicken-tacos-1cc68",
+    "new-creamy-cajun-chicken-bow-ties-e880a",
+    "new-broccoli-chicken-quesadillas-2c5cc",
+    "new-garlic-chicken-cheddar-hash-a3fe7"
+   ],
+   "dishes": [
+    "Chicken Parmesan Rice Skillet",
+    "Sticky Pineapple Chicken Tacos",
+    "Creamy Cajun Chicken Bow Ties",
+    "Broccoli Chicken Quesadillas",
+    "Garlic Chicken Cheddar Hash"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, straight-on view from across the parking lot, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    592,
+    864
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "chicken",
+    "angle": "takeaway",
+    "label": "chicken dinners",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which chicken dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Chicken Dinners for Your Friday Takeout Craving 😩🍗",
+     "subline": "Dinner's ready in 25 minutes or less ⏰",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners With Takeout Flavor on a Budget 😏💸",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners to Send Your Takeout Buddy 👀🍗",
+     "subline": "Your next dinner night is sorted 🙌",
+     "score": 4.0
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners That Bring Takeout Vibes Home 🤤🍗",
+     "subline": "",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners for a Better-Than-Takeout Night 😏🍗",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners When the Takeout Menu Calls 😭🍗",
+     "subline": "Big flavor without the dinner debate 😋",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-18T11:26:02+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-18-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720612657937549335",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-18T12:00:27+00:00"
   }
  ]
 }
