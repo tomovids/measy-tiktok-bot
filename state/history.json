@@ -18091,6 +18091,99 @@
    "publish_id": "p_inbox_url~v2.7720612606012557334",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-18T12:00:14+00:00"
+  },
+  {
+   "date": "2026-12-18",
+   "hook": "5 Lidl spicy dinners for when you've no idea what's for tea 😩",
+   "subline": "",
+   "title": "5 Lidl spicy dinners for when you've no idea what's for tea 😩",
+   "caption": "💾 SAVE this for when you fancy a bit of spice for tea 😋🔥\n\n1. Chilli Chicken & Corn Pasta\n2. Tex-Mex Beef Waffle Pie\n3. Cajun Halloumi Tomato Orzo\n4. Jalapeño Sausage Mac & Cheese\n5. Sriracha Tuna Rice Fritters\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #spicyfood #fakeaway",
+   "files": [
+    "card:new-chilli-chicken-corn-pasta-57d26-1",
+    "card:new-tex-mex-beef-waffle-pie-0e579-1",
+    "card:new-cajun-halloumi-tomato-orzo-042d7-1",
+    "card:new-jalape-o-sausage-mac-cheese-8838d-1",
+    "card:new-sriracha-tuna-rice-fritters-21b09-1"
+   ],
+   "groups": [
+    "new-chilli-chicken-corn-pasta-57d26",
+    "new-tex-mex-beef-waffle-pie-0e579",
+    "new-cajun-halloumi-tomato-orzo-042d7",
+    "new-jalape-o-sausage-mac-cheese-8838d",
+    "new-sriracha-tuna-rice-fritters-21b09"
+   ],
+   "dishes": [
+    "Chilli Chicken & Corn Pasta",
+    "Tex-Mex Beef Waffle Pie",
+    "Cajun Halloumi Tomato Orzo",
+    "Jalapeño Sausage Mac & Cheese",
+    "Sriracha Tuna Rice Fritters"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    376,
+    644
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "spicy",
+    "angle": "no-idea",
+    "label": "dinners with a kick (spicy)",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl spicy dinners for when you've no idea what's for tea 😩",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Lidl spicy dinners for the week before payday 😭💸",
+     "subline": "A little kick for your dinner plans 🔥",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Lidl spicy dinners to send to your other half 👀",
+     "subline": "Let them pick tonight's tea 😂",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Lidl spicy dinners to make Friday night feel special 😍",
+     "subline": "Big flavours for the weekend 😋",
+     "score": 4.5
+    }
+   ],
+   "built_at": "2026-12-18T15:22:57+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-18-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720674384230516758",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-18T16:00:15+00:00"
   }
  ]
 }

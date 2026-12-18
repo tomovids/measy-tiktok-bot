@@ -12431,6 +12431,104 @@
    "publish_id": "p_inbox_url~v2.7720612695128803351",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-18T12:00:41+00:00"
+  },
+  {
+   "date": "2026-12-18",
+   "hook": "5 Sainsbury's dinners for when student life leaves you skint 😭",
+   "subline": "",
+   "title": "5 Sainsbury's dinners for when student life leaves you skint 😭",
+   "caption": "💾 SAVE this for your next student-budget shop 😭🛒\n\n1. Cheesy Sausage & Bean Pasta\n2. Tomato Meatball Spaghetti\n3. Crispy Bacon & Egg Noodles\n4. Smoky Bean & Potato Skillet\n5. Ham & Broccoli Pasta Bake\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#sainsburys #sainsburysuk #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-cheesy-sausage-bean-pasta-a9efc-1",
+    "card:new-tomato-meatball-spaghetti-a3889-1",
+    "card:new-crispy-bacon-egg-noodles-20678-1",
+    "card:new-smoky-bean-potato-skillet-27bd8-1",
+    "card:new-ham-broccoli-pasta-bake-c86e8-1"
+   ],
+   "groups": [
+    "new-cheesy-sausage-bean-pasta-a9efc",
+    "new-tomato-meatball-spaghetti-a3889",
+    "new-crispy-bacon-egg-noodles-20678",
+    "new-smoky-bean-potato-skillet-27bd8",
+    "new-ham-broccoli-pasta-bake-c86e8"
+   ],
+   "dishes": [
+    "Cheesy Sausage & Bean Pasta",
+    "Tomato Meatball Spaghetti",
+    "Crispy Bacon & Egg Noodles",
+    "Smoky Bean & Potato Skillet",
+    "Ham & Broccoli Pasta Bake"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    280,
+    596
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "sainsburys",
+   "brief": null,
+   "theme": {
+    "collection": "under-2",
+    "angle": "students",
+    "label": "dinners under £2 a portion",
+    "angle_text": "students / first flat / living alone on a budget"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.3,
+   "hook_candidates": [
+    {
+     "hook": "5 Sainsbury's dinners for when student life leaves you skint 😭",
+     "subline": "",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Sainsbury's dinners to keep your food budget in check 💸",
+     "subline": "Big flavour for your student budget 😋",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Sainsbury's dinners to send your skint housemate 👀",
+     "subline": "",
+     "score": 6.6
+    },
+    {
+     "hook": "5 Sainsbury's dinners for Friday instead of a takeaway 😋",
+     "subline": "",
+     "score": 4.5
+    },
+    {
+     "hook": "5 Sainsbury's dinners that make solo tea less of a faff 🙌",
+     "subline": "Big flavour for one-person budgets 💸",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-18T15:27:57+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-18-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720674544129804310",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-18T16:00:40+00:00"
   }
  ]
 }
