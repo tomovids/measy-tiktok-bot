@@ -12756,6 +12756,109 @@
    "publish_id": "p_inbox_url~v2.7720898661508466710",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-19T06:30:30+00:00"
+  },
+  {
+   "date": "2026-12-19",
+   "hook": "5 Trader Joe's Dinners to Send Your Takeout-Loving Date 👀",
+   "subline": "Pick one for Saturday night 😏",
+   "title": "5 Trader Joe's Dinners to Send Your Takeout-Loving Date 👀",
+   "caption": "💾 SAVE this for your next takeout-style date night at home 😏🍜\n\n1. Cheesesteak Beef Fries\n2. Sesame Pork Potsticker Noodles\n3. Orange Chicken Lettuce Cups\n4. Crispy Shrimp Po' Boy Wraps\n5. BBQ Pork Mac and Cheese\n\nWhich one are you making for date night first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #copycatrecipes #takeoutathome",
+   "files": [
+    "card:new-cheesesteak-beef-fries-06498-1",
+    "card:new-sesame-pork-potsticker-noodles-6f90e-1",
+    "card:new-orange-chicken-lettuce-cups-77670-1",
+    "card:new-crispy-shrimp-po-boy-wraps-75552-1",
+    "card:new-bbq-pork-mac-cheese-2bddb-1"
+   ],
+   "groups": [
+    "new-cheesesteak-beef-fries-06498",
+    "new-sesame-pork-potsticker-noodles-6f90e",
+    "new-orange-chicken-lettuce-cups-77670",
+    "new-crispy-shrimp-po-boy-wraps-75552",
+    "new-bbq-pork-mac-cheese-2bddb"
+   ],
+   "dishes": [
+    "Cheesesteak Beef Fries",
+    "Sesame Pork Potsticker Noodles",
+    "Orange Chicken Lettuce Cups",
+    "Crispy Shrimp Po' Boy Wraps",
+    "BBQ Pork Mac and Cheese"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    764,
+    912
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "date-night",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "a date night in that costs less than a cocktail"
+   },
+   "question": "Which one are you making for date night first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Trader Joe's Dinners for a Takeout-Style Date on a Budget 😏",
+     "subline": "Saturday night in, sorted 😋",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Trader Joe's Dinners for a Takeout Date Without Going Out 😍",
+     "subline": "",
+     "score": 4.5
+    },
+    {
+     "hook": "5 Trader Joe's Dinners for When Date Night Needs Takeout 😩",
+     "subline": "Make it a night in instead 🍜",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Trader Joe's Dinners to Send Your Takeout-Loving Date 👀",
+     "subline": "Pick one for Saturday night 😏",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Trader Joe's Dinners With Big Takeout Date Night Energy 🔥",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Trader Joe's Dinners for a Takeout-Inspired Date at Home 😋",
+     "subline": "All ready in 27 minutes or less ⏰",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-19T11:24:49+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-19-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720983723612833814",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-19T12:00:27+00:00"
   }
  ]
 }

@@ -12627,6 +12627,109 @@
    "publish_id": "p_inbox_url~v2.7720898666877405206",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-19T06:30:44+00:00"
+  },
+  {
+   "date": "2026-12-19",
+   "hook": "5 Asda Pasta Dinners the Family Will Ask For Again 😋🍝",
+   "subline": "",
+   "title": "5 Asda Pasta Dinners the Family Will Ask For Again 😋🍝",
+   "caption": "💾 SAVE this for your next Asda shop when family tea needs sorting 😩🍝\n\n1. Tomato Broccoli Cheese Mac\n2. Salmon & Sweetcorn Pasta Bake\n3. Creamy Prawn Fajita Pasta\n4. Ham & Mushroom Pizza Pasta\n5. Cauliflower Cheese Pasta Bake\n\nWhich pasta dinner would your family pick first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#asda #asdauk #asdafinds #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:new-tomato-broccoli-cheese-mac-cf737-1",
+    "card:new-salmon-sweetcorn-pasta-bake-b7fc2-1",
+    "card:new-creamy-prawn-fajita-pasta-e6677-1",
+    "card:new-ham-mushroom-pizza-pasta-66a88-1",
+    "card:new-cauliflower-cheese-pasta-bake-747ad-1"
+   ],
+   "groups": [
+    "new-tomato-broccoli-cheese-mac-cf737",
+    "new-salmon-sweetcorn-pasta-bake-b7fc2",
+    "new-creamy-prawn-fajita-pasta-e6677",
+    "new-ham-mushroom-pizza-pasta-66a88",
+    "new-cauliflower-cheese-pasta-bake-747ad"
+   ],
+   "dishes": [
+    "Tomato Broccoli Cheese Mac",
+    "Salmon & Sweetcorn Pasta Bake",
+    "Creamy Prawn Fajita Pasta",
+    "Ham & Mushroom Pizza Pasta",
+    "Cauliflower Cheese Pasta Bake"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    308,
+    624
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "asda",
+   "brief": null,
+   "theme": {
+    "collection": "pasta",
+    "angle": "family",
+    "label": "pasta dinners",
+    "angle_text": "feeding the whole family without the moaning"
+   },
+   "question": "Which pasta dinner would your family pick first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Asda Pasta Dinners for a Family Tea Without the Moans 😩🍝",
+     "subline": "Less debate, more pasta 🙌",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Asda Pasta Dinners for the Family on a Budget 💸🍝",
+     "subline": "Big flavour for the whole table 😋",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Asda Pasta Dinners to Send to Your Other Half 👀🍝",
+     "subline": "Family tea ideas, sorted 🙌",
+     "score": 5.4
+    },
+    {
+     "hook": "5 Asda Family Pasta Dinners With Takeaway Energy 😏🍝",
+     "subline": "",
+     "score": 5.7
+    },
+    {
+     "hook": "5 Asda Pasta Dinners the Family Will Ask For Again 😋🍝",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Asda Family Pasta Dinners in 25 Minutes or Less ⏰🍝",
+     "subline": "",
+     "score": 7.2
+    }
+   ],
+   "built_at": "2026-12-19T11:27:37+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-19-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720983779958851586",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-19T12:00:40+00:00"
   }
  ]
 }
