@@ -18385,6 +18385,99 @@
    "publish_id": "p_inbox_url~v2.7720983687734708246",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-19T12:00:14+00:00"
+  },
+  {
+   "date": "2026-12-19",
+   "hook": "A full week of Aldi dinners for £20 🛒 loaded fries & nachos 🔥",
+   "subline": "Five dinners, one budget 💸",
+   "title": "A full week of Aldi dinners for £20 🛒 loaded fries & nachos 🔥",
+   "caption": "💾 SAVE this for your next Aldi shop 😋🛒\n\n1. Chilli Beef Nacho Jackets\n2. Pizza Sausage Loaded Fries\n3. Bacon Caesar Loaded Nachos\n4. Cheesy Pesto Meatball Fries\n5. Pulled Pork Slaw Loaded Fries\n\nWhich loaded dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #loadedfries #fakeaway",
+   "files": [
+    "card:new-chilli-beef-nacho-jackets-cfc01-1",
+    "card:new-pizza-sausage-loaded-fries-51ebc-1",
+    "card:new-bacon-caesar-loaded-nachos-70a07-1",
+    "card:new-cheesy-pesto-meatball-fries-cd99d-1",
+    "card:new-pulled-pork-slaw-loaded-fries-8ff5f-1"
+   ],
+   "groups": [
+    "new-chilli-beef-nacho-jackets-cfc01",
+    "new-pizza-sausage-loaded-fries-51ebc",
+    "new-bacon-caesar-loaded-nachos-70a07",
+    "new-cheesy-pesto-meatball-fries-cd99d",
+    "new-pulled-pork-slaw-loaded-fries-8ff5f"
+   ],
+   "dishes": [
+    "Chilli Beef Nacho Jackets",
+    "Pizza Sausage Loaded Fries",
+    "Bacon Caesar Loaded Nachos",
+    "Cheesy Pesto Meatball Fries",
+    "Pulled Pork Slaw Loaded Fries"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    504,
+    852
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "loaded",
+    "angle": "full-week",
+    "label": "loaded dinners (loaded fries, potatoes, nachos)",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which loaded dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.2,
+   "hook_candidates": [
+    {
+     "hook": "A full week of Aldi dinners for £20 🛒 loaded fries & nachos 🔥",
+     "subline": "Five dinners, one budget 💸",
+     "score": 7.2
+    },
+    {
+     "hook": "Full week of Aldi dinners for £20 😏 loaded takeaway vibes 🍔",
+     "subline": "Fries, nachos and jackets 😋",
+     "score": 6.8
+    },
+    {
+     "hook": "A full week of Aldi dinners for £20 😳 loaded with flavour 🔥",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "Full week of Aldi dinners for £20 💸 loaded tea before payday 😋",
+     "subline": "Save this for your next Aldi shop 🛒",
+     "score": 5.6
+    }
+   ],
+   "built_at": "2026-12-19T15:22:25+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721045457833134102",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-19T16:00:14+00:00"
   }
  ]
 }
