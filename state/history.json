@@ -18184,6 +18184,109 @@
    "publish_id": "p_inbox_url~v2.7720674384230516758",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-18T16:00:15+00:00"
+  },
+  {
+   "date": "2026-12-19",
+   "hook": "5 Aldi dinners: sticky, saucy and £1.59 a portion or less 😳💸",
+   "subline": "",
+   "title": "5 Aldi dinners: sticky, saucy and £1.59 a portion or less 😳💸",
+   "caption": "💾 SAVE this for the next time you're tempted by a Saturday takeaway 😭🍜\n\n1. Honey Tomato Sausage & Mash\n2. Hoisin Chicken Burgers\n3. Creamy Honey Mustard Ham Bake\n4. Ginger Soy Beef Meatball Noodles\n5. BBQ Bean Cheeseburgers\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #stickychicken #fakeaway",
+   "files": [
+    "card:new-honey-tomato-sausage-mash-c68bd-1",
+    "card:new-hoisin-chicken-burgers-e880e-1",
+    "card:new-creamy-honey-mustard-ham-bake-ad910-1",
+    "card:new-ginger-soy-beef-meatball-noodles-2a6c0-1",
+    "card:new-bbq-bean-cheeseburgers-db720-1"
+   ],
+   "groups": [
+    "new-honey-tomato-sausage-mash-c68bd",
+    "new-hoisin-chicken-burgers-e880e",
+    "new-creamy-honey-mustard-ham-bake-ad910",
+    "new-ginger-soy-beef-meatball-noodles-2a6c0",
+    "new-bbq-bean-cheeseburgers-db720"
+   ],
+   "dishes": [
+    "Honey Tomato Sausage & Mash",
+    "Hoisin Chicken Burgers",
+    "Creamy Honey Mustard Ham Bake",
+    "Ginger Soy Beef Meatball Noodles",
+    "BBQ Bean Cheeseburgers"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    532,
+    956
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "sticky",
+    "angle": "takeaway",
+    "label": "sticky, saucy dinners",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners for when you need a sticky, saucy tea 😩🍜",
+     "subline": "Ready in 25 minutes or less ⏰",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Aldi dinners: sticky, saucy and £1.59 a portion or less 😳💸",
+     "subline": "",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Aldi dinners: send these sticky, saucy ideas to your OH 👀",
+     "subline": "",
+     "score": 4.8
+    },
+    {
+     "hook": "5 Aldi dinners: sticky, saucy and better than a takeaway 😏",
+     "subline": "From £1.59 a portion or less 💸",
+     "score": 6.7
+    },
+    {
+     "hook": "5 Aldi dinners with sticky, saucy Saturday-night energy 😋",
+     "subline": "",
+     "score": 5.7
+    },
+    {
+     "hook": "5 Aldi dinners that prove saucy tea doesn't need a big budget 🤤",
+     "subline": "Save these for your next Aldi shop 🛒",
+     "score": 6.2
+    }
+   ],
+   "built_at": "2026-12-19T05:52:57+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-19-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7720897897881487382",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-19T06:30:16+00:00"
   }
  ]
 }
