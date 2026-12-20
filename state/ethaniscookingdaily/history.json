@@ -12833,6 +12833,109 @@
    "publish_id": "p_inbox_url~v2.7721045625609127959",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-19T16:00:42+00:00"
+  },
+  {
+   "date": "2026-12-20",
+   "hook": "5 Aldi loaded dinners for when tea feels like a chore 😩",
+   "subline": "Send this to your other half 👀",
+   "title": "5 Aldi loaded dinners for when tea feels like a chore 😩",
+   "caption": "💾 SAVE this for when nobody can decide what’s for tea 😩🛒\n\n1. Bolognese Loaded Jackets\n2. Halloumi Fajita Nachos\n3. Bacon and Leek Loaded Jackets\n4. Curried Bean and Cheese Fries\n5. Cheesy Mushroom Stroganoff Fries\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #loadedfries #fakeaway",
+   "files": [
+    "card:new-bolognese-loaded-jackets-86b76-1",
+    "card:new-halloumi-fajita-nachos-05597-1",
+    "card:new-bacon-leek-loaded-jackets-1746d-1",
+    "card:new-curried-bean-cheese-fries-6c5f9-1",
+    "card:new-cheesy-mushroom-stroganoff-fries-1865c-1"
+   ],
+   "groups": [
+    "new-bolognese-loaded-jackets-86b76",
+    "new-halloumi-fajita-nachos-05597",
+    "new-bacon-leek-loaded-jackets-1746d",
+    "new-curried-bean-cheese-fries-6c5f9",
+    "new-cheesy-mushroom-stroganoff-fries-1865c"
+   ],
+   "dishes": [
+    "Bolognese Loaded Jackets",
+    "Halloumi Fajita Nachos",
+    "Bacon and Leek Loaded Jackets",
+    "Curried Bean and Cheese Fries",
+    "Cheesy Mushroom Stroganoff Fries"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    80,
+    596
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "loaded",
+    "angle": "send",
+    "label": "loaded dinners (loaded fries, potatoes, nachos)",
+    "angle_text": "send this to someone (partner, housemate, the group chat, your mum) who never knows what to cook"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi loaded dinners for when tea feels like a chore 😩",
+     "subline": "Send this to your other half 👀",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi loaded dinners for under £3 a portion 💸",
+     "subline": "Fries, jackets and nachos await 😋",
+     "score": 7.1
+    },
+    {
+     "hook": "5 Aldi loaded dinners your housemate needs to see 👀",
+     "subline": "",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi loaded dinners with proper takeaway energy 😏",
+     "subline": "",
+     "score": 6.6
+    },
+    {
+     "hook": "5 Aldi loaded dinners that put the toppings first 🤤",
+     "subline": "",
+     "score": 5.2
+    },
+    {
+     "hook": "5 Aldi loaded dinners to settle the group chat tea debate 😂",
+     "subline": "",
+     "score": 7.5
+    }
+   ],
+   "built_at": "2026-12-20T05:58:18+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721269764328359958",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-20T06:30:42+00:00"
   }
  ]
 }

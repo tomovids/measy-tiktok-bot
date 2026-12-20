@@ -12957,6 +12957,109 @@
    "publish_id": "p_inbox_url~v2.7721044289299531798",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-19T16:00:28+00:00"
+  },
+  {
+   "date": "2026-12-20",
+   "hook": "5 Trader Joe's Beef Dinners to End the Dinner Debate 😩",
+   "subline": "Something for everyone at the table 🙌",
+   "title": "5 Trader Joe's Beef Dinners to End the Dinner Debate 😩",
+   "caption": "💾 SAVE this for when the whole family needs a dinner idea 😩🛒\n\n1. French Onion Beef Patty Melts\n2. Pineapple Teriyaki Beef Tacos\n3. Pizza Beef Rice Skillet\n4. Fajita Beef Loaded Tater Tots\n5. Creamy Beef Pesto Shells\n\nWhich one is your family trying first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #groundbeefrecipes #beefrecipes",
+   "files": [
+    "card:new-french-onion-beef-patty-melts-a2811-1",
+    "card:new-pineapple-teriyaki-beef-tacos-1fda3-1",
+    "card:new-pizza-beef-rice-skillet-1ce37-1",
+    "card:new-fajita-beef-loaded-tater-tots-98543-1",
+    "card:new-creamy-beef-pesto-shells-539e1-1"
+   ],
+   "groups": [
+    "new-french-onion-beef-patty-melts-a2811",
+    "new-pineapple-teriyaki-beef-tacos-1fda3",
+    "new-pizza-beef-rice-skillet-1ce37",
+    "new-fajita-beef-loaded-tater-tots-98543",
+    "new-creamy-beef-pesto-shells-539e1"
+   ],
+   "dishes": [
+    "French Onion Beef Patty Melts",
+    "Pineapple Teriyaki Beef Tacos",
+    "Pizza Beef Rice Skillet",
+    "Fajita Beef Loaded Tater Tots",
+    "Creamy Beef Pesto Shells"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    628,
+    756
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "family",
+    "label": "beef mince and beef dinners",
+    "angle_text": "feeding the whole family without the moaning"
+   },
+   "question": "Which one is your family trying first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Trader Joe's Beef Dinners to End the Dinner Debate 😩",
+     "subline": "Something for everyone at the table 🙌",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Trader Joe's Beef Dinners for a Tight Family Budget 💸",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Trader Joe's Beef Dinners to Send to Your Dinner Crew 👀",
+     "subline": "Let them pick their favorite 😂",
+     "score": 5.4
+    },
+    {
+     "hook": "5 Trader Joe's Beef Dinners With Takeout Night Energy 😏",
+     "subline": "",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Trader Joe's Beef Dinners Worth Calling Everyone In For 😋",
+     "subline": "Dinner just got a lot more exciting 🔥",
+     "score": 4.8
+    },
+    {
+     "hook": "5 Trader Joe's Beef Dinners Ready in 30 Minutes or Less ⏰",
+     "subline": "",
+     "score": 5.9
+    }
+   ],
+   "built_at": "2026-12-20T05:55:27+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-20-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721269499676362774",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-20T06:30:28+00:00"
   }
  ]
 }
