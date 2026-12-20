@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 94,
+ "scored_posts": 95,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -46,9 +46,9 @@
     "avg_ratio": 0.92
    },
    "comfort": {
-    "mult": 1.12,
-    "posts": 6,
-    "avg_ratio": 1.19
+    "mult": 1.08,
+    "posts": 7,
+    "avg_ratio": 1.12
    },
    "handheld": {
     "mult": 0.9,
@@ -123,9 +123,9 @@
     "avg_ratio": 0.76
    },
    "cosy": {
-    "mult": 1.03,
-    "posts": 6,
-    "avg_ratio": 1.05
+    "mult": 1.0,
+    "posts": 7,
+    "avg_ratio": 1.0
    },
    "save": {
     "mult": 1.05,
@@ -423,6 +423,11 @@
     "mult": 1.13,
     "posts": 1,
     "avg_ratio": 1.53
+   },
+   "new-buffalo-chicken-orzo-b5d4c": {
+    "mult": 0.93,
+    "posts": 1,
+    "avg_ratio": 0.72
    }
   },
   "store": {
@@ -437,9 +442,9 @@
     "avg_ratio": 1.45
    },
    "traderjoes": {
-    "mult": 1.19,
-    "posts": 31,
-    "avg_ratio": 1.2
+    "mult": 1.17,
+    "posts": 32,
+    "avg_ratio": 1.19
    }
   }
  },
