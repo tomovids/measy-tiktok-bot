@@ -18571,6 +18571,104 @@
    "publish_id": "p_inbox_url~v2.7721269488192391191",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-20T06:30:15+00:00"
+  },
+  {
+   "date": "2026-12-20",
+   "hook": "5 Lidl dinners for when payday's playing hard to get 😭💸",
+   "subline": "Save these for your next Lidl shop 🛒",
+   "title": "5 Lidl dinners for when payday's playing hard to get 😭💸",
+   "caption": "💾 SAVE this for your next Lidl shop and get your dinners sorted 😋🛒\n\n1. Sausage Fajita Rice Skillet\n2. Beef Chilli Wrap Pizzas\n3. Ham and Cheese Potato Frittata\n4. Cajun Chickpea Loaded Wedges\n5. Cheesy Chilli Bean Hot Dogs\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-sausage-fajita-rice-skillet-88277-1",
+    "card:new-beef-chilli-wrap-pizzas-691cb-1",
+    "card:new-ham-cheese-potato-frittata-f1193-1",
+    "card:new-cajun-chickpea-loaded-wedges-7c791-1",
+    "card:new-cheesy-chilli-bean-hot-dogs-15b11-1"
+   ],
+   "groups": [
+    "new-sausage-fajita-rice-skillet-88277",
+    "new-beef-chilli-wrap-pizzas-691cb",
+    "new-ham-cheese-potato-frittata-f1193",
+    "new-cajun-chickpea-loaded-wedges-7c791",
+    "new-cheesy-chilli-bean-hot-dogs-15b11"
+   ],
+   "dishes": [
+    "Sausage Fajita Rice Skillet",
+    "Beef Chilli Wrap Pizzas",
+    "Ham and Cheese Potato Frittata",
+    "Cajun Chickpea Loaded Wedges",
+    "Cheesy Chilli Bean Hot Dogs"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    360,
+    672
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "under-150",
+    "angle": "save",
+    "label": "dinners under £1.50 a portion",
+    "angle_text": "save these for your next {store} shop"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl dinners for when payday's playing hard to get 😭💸",
+     "subline": "Save these for your next Lidl shop 🛒",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Lidl dinners to make your big shop work harder 🛒💸",
+     "subline": "",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Lidl dinners to send to your 'what's for tea?' person 😂",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Lidl dinners for a takeaway-style night at home 😋",
+     "subline": "Save these for your next Lidl shop 💾",
+     "score": 5.3
+    },
+    {
+     "hook": "5 Lidl dinners, from loaded wedges to wrap pizzas 🤤",
+     "subline": "",
+     "score": 6.3
+    }
+   ],
+   "built_at": "2026-12-20T11:23:35+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-20-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721354813253945366",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-20T12:00:26+00:00"
   }
  ]
 }

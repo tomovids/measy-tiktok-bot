@@ -12936,6 +12936,109 @@
    "publish_id": "p_inbox_url~v2.7721269764328359958",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-20T06:30:42+00:00"
+  },
+  {
+   "date": "2026-12-20",
+   "hook": "5 Asda Mexican-style dinners for tired, skint nights 😭💸",
+   "subline": "",
+   "title": "5 Asda Mexican-style dinners for tired, skint nights 😭💸",
+   "caption": "💾 SAVE this for when you get home knackered and need a tea idea 😩🌮\n\n1. Chorizo & Potato Tacos\n2. Smoky Tuna & Corn Burritos\n3. Turkey & Kidney Bean Tacos\n4. Crispy Cauliflower Fajita Tacos\n5. Bacon & Mushroom Quesadillas\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#asda #asdauk #asdafinds #budgetmeals #easydinner #ukfood #measy #quesadilla #mexicanfood",
+   "files": [
+    "card:new-chorizo-potato-tacos-ae48a-1",
+    "card:new-smoky-tuna-corn-burritos-153ea-1",
+    "card:new-turkey-kidney-bean-tacos-3f257-1",
+    "card:new-crispy-cauliflower-fajita-tacos-24280-1",
+    "card:new-bacon-mushroom-quesadillas-fdbe8-1"
+   ],
+   "groups": [
+    "new-chorizo-potato-tacos-ae48a",
+    "new-smoky-tuna-corn-burritos-153ea",
+    "new-turkey-kidney-bean-tacos-3f257",
+    "new-crispy-cauliflower-fajita-tacos-24280",
+    "new-bacon-mushroom-quesadillas-fdbe8"
+   ],
+   "dishes": [
+    "Chorizo & Potato Tacos",
+    "Smoky Tuna & Corn Burritos",
+    "Turkey & Kidney Bean Tacos",
+    "Crispy Cauliflower Fajita Tacos",
+    "Bacon & Mushroom Quesadillas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    208,
+    584
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "asda",
+   "brief": null,
+   "theme": {
+    "collection": "mexican",
+    "angle": "tired",
+    "label": "Mexican-style dinners (tacos, quesadillas, burritos, nachos)",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Asda Mexican-style dinners for after a long day 😩🌮",
+     "subline": "All ready in 25 minutes or less ⏰",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Asda Mexican-style dinners for tired, skint nights 😭💸",
+     "subline": "",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Asda Mexican-style dinners to send your tired other half 👀",
+     "subline": "Tea ideas, sorted 🙌",
+     "score": 5.4
+    },
+    {
+     "hook": "5 Asda Mexican-style dinners for a takeaway-style tea 😏🌮",
+     "subline": "For nights when you're running on empty 😩",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Asda Mexican-style dinners worth leaving the sofa for 😋",
+     "subline": "",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Asda Mexican-style dinners in 25 minutes or less ⏰🌮",
+     "subline": "",
+     "score": 7.2
+    }
+   ],
+   "built_at": "2026-12-20T11:29:22+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-20-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721354877544777731",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-20T12:00:53+00:00"
   }
  ]
 }
