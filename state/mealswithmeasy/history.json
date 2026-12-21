@@ -13546,6 +13546,94 @@
    "status": "FAILED",
    "error": "TikTok error photo_pull_failed: TikTok could not make the draft\nTikTok couldn't download the slides from GitHub Pages. Run the workflow again; if it keeps happening, check the Pages site is up.",
    "sent_at": "2026-12-21T16:00:30+00:00"
+  },
+  {
+   "date": "2026-12-21",
+   "hook": "5 Walmart Comfort Dinners You'll Want on Repeat 🤤",
+   "subline": "",
+   "title": "5 Walmart Comfort Dinners You'll Want on Repeat 🤤",
+   "caption": "💾 SAVE this for your next cozy dinner craving 😋🛒\n\n1. Creamy Ranch Chicken Shells\n2. Sticky BBQ Beef Biscuit Cups\n3. Chicken Cheesesteak Tots\n4. Crispy Buffalo Bean Tacos\n5. Pepperoni Pizza Sloppy Joes\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #comfortfood #cozydinner",
+   "files": [
+    "card:new-creamy-ranch-chicken-shells-ef7f9-1",
+    "card:new-sticky-bbq-beef-biscuit-cups-d4f8a-1",
+    "card:new-chicken-cheesesteak-tots-c05fc-1",
+    "card:new-crispy-buffalo-bean-tacos-e49d6-1",
+    "card:new-pepperoni-pizza-sloppy-joes-46129-1"
+   ],
+   "groups": [
+    "new-creamy-ranch-chicken-shells-ef7f9",
+    "new-sticky-bbq-beef-biscuit-cups-d4f8a",
+    "new-chicken-cheesesteak-tots-c05fc",
+    "new-crispy-buffalo-bean-tacos-e49d6",
+    "new-pepperoni-pizza-sloppy-joes-46129"
+   ],
+   "dishes": [
+    "Creamy Ranch Chicken Shells",
+    "Sticky BBQ Beef Biscuit Cups",
+    "Chicken Cheesesteak Tots",
+    "Crispy Buffalo Bean Tacos",
+    "Pepperoni Pizza Sloppy Joes"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view from the corner of the parking lot",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1136,
+    1216
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "repeat",
+    "label": "cosy comfort food",
+    "angle_text": "dinners I'd make on repeat / always go down well"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Comfort Dinners to Send Your Dinner-Planning BFF 👀",
+     "subline": "",
+     "score": 3.5
+    },
+    {
+     "hook": "5 Walmart Comfort Dinners Deserving a Permanent Spot 😋",
+     "subline": "Your dinner rotation just got cozy 🫶",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Walmart Comfort Dinners You'll Want on Repeat 🤤",
+     "subline": "",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-21T16:03:47+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721788768885245974",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-21T16:04:32+00:00"
   }
  ]
 }
