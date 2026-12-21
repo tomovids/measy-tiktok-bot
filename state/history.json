@@ -18968,6 +18968,109 @@
    "publish_id": "p_inbox_url~v2.7721725863338756099",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-21T12:00:14+00:00"
+  },
+  {
+   "date": "2026-12-21",
+   "hook": "5 Aldi dinners for cold nights, £1.47 a portion or less 💸",
+   "subline": "",
+   "title": "5 Aldi dinners for cold nights, £1.47 a portion or less 💸",
+   "caption": "💾 SAVE this for the next cold, dark evening when you need a cosy tea 😋\n\n1. Sticky BBQ Pork Naan Melts\n2. Sausage & Gravy Cheese Pittas\n3. Cottage Pie Beef Wraps\n4. Sweet Chilli Fish Finger Noodles\n5. Sweet Chilli Sausage Wedges\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #dinnerideas #mealideas",
+   "files": [
+    "card:new-sticky-bbq-pork-naan-melts-aed40-1",
+    "card:new-sausage-gravy-cheese-pittas-7c509-1",
+    "card:new-cottage-pie-beef-wraps-d2610-1",
+    "card:new-sweet-chilli-fish-finger-noodles-b915b-1",
+    "card:new-sweet-chilli-sausage-wedges-f6349-1"
+   ],
+   "groups": [
+    "new-sticky-bbq-pork-naan-melts-aed40",
+    "new-sausage-gravy-cheese-pittas-7c509",
+    "new-cottage-pie-beef-wraps-d2610",
+    "new-sweet-chilli-fish-finger-noodles-b915b",
+    "new-sweet-chilli-sausage-wedges-f6349"
+   ],
+   "dishes": [
+    "Sticky BBQ Pork Naan Melts",
+    "Sausage & Gravy Cheese Pittas",
+    "Cottage Pie Beef Wraps",
+    "Sweet Chilli Fish Finger Noodles",
+    "Sweet Chilli Sausage Wedges"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    260,
+    720
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "anything",
+    "angle": "cosy",
+    "label": "a mix of the best dinners",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners for cold nights when you've run out of ideas 😩",
+     "subline": "Cosy tea, sorted 🙌",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi dinners for cold nights, £1.47 a portion or less 💸",
+     "subline": "",
+     "score": 8.5
+    },
+    {
+     "hook": "5 Aldi dinners to send your cold-night-in crew 👀",
+     "subline": "Let them pick tonight's tea 😋",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Aldi dinners I'd pick over a takeaway on a cold night 😏",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi dinners that'll make you glad it's getting dark 😋",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi dinners worth getting cosy on the sofa for 🫶",
+     "subline": "Dinner first, blanket at the ready 😍",
+     "score": 5.0
+    }
+   ],
+   "built_at": "2026-12-21T15:23:45+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721787711057086486",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-21T16:00:16+00:00"
   }
  ]
 }

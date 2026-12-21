@@ -13452,6 +13452,100 @@
    "publish_id": "p_inbox_url~v2.7721725902870120470",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-21T12:00:28+00:00"
+  },
+  {
+   "date": "2026-12-21",
+   "hook": "5 Walmart Comfort Dinners Worth Making Again and Again 😋",
+   "subline": "",
+   "title": "5 Walmart Comfort Dinners Worth Making Again and Again 😋",
+   "caption": "💾 SAVE this for a week when you need cozy dinners on repeat 😋\n\n1. French Onion Chicken Gnocchi\n2. Honey Sriracha Sausage Ramen\n3. Cheesy Ham Broccoli Rice Bake\n4. Chili Cheese Cornbread Skillet\n5. Chicken Pot Pie Biscuit Skillet\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #comfortfood #cozydinner",
+   "files": [
+    "card:new-french-onion-chicken-gnocchi-e864c-1",
+    "card:new-honey-sriracha-sausage-ramen-03c04-1",
+    "card:new-cheesy-ham-broccoli-rice-bake-bd231-1",
+    "card:new-chili-cheese-cornbread-skillet-88664-1",
+    "card:new-chicken-pot-pie-biscuit-skillet-dd851-1"
+   ],
+   "groups": [
+    "new-french-onion-chicken-gnocchi-e864c",
+    "new-honey-sriracha-sausage-ramen-03c04",
+    "new-cheesy-ham-broccoli-rice-bake-bd231",
+    "new-chili-cheese-cornbread-skillet-88664",
+    "new-chicken-pot-pie-biscuit-skillet-dd851"
+   ],
+   "dishes": [
+    "French Onion Chicken Gnocchi",
+    "Honey Sriracha Sausage Ramen",
+    "Cheesy Ham Broccoli Rice Bake",
+    "Chili Cheese Cornbread Skillet",
+    "Chicken Pot Pie Biscuit Skillet"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view from the corner of the parking lot",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    500,
+    676
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "repeat",
+    "label": "cosy comfort food",
+    "angle_text": "dinners I'd make on repeat / always go down well"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Walmart Comfort Dinners for When Monday Hits Hard 😩",
+     "subline": "The kind you'll crave again 😋",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Walmart Comfort Dinners to Send Your Dinner Buddy 👀",
+     "subline": "Pick your favorites together 🫶",
+     "score": 4.5
+    },
+    {
+     "hook": "5 Walmart Comfort Dinners Worth Making Again and Again 😋",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Walmart Comfort Dinners Ready in 30 Minutes or Less ⏰",
+     "subline": "Cozy favorites for busy nights 🫶",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-21T15:26:01+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721787760285321238",
+   "status": "FAILED",
+   "error": "TikTok error photo_pull_failed: TikTok could not make the draft\nTikTok couldn't download the slides from GitHub Pages. Run the workflow again; if it keeps happening, check the Pages site is up.",
+   "sent_at": "2026-12-21T16:00:30+00:00"
   }
  ]
 }

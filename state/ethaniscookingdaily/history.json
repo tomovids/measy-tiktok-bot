@@ -13343,6 +13343,109 @@
    "publish_id": "p_inbox_url~v2.7721725938853201942",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-21T12:00:42+00:00"
+  },
+  {
+   "date": "2026-12-21",
+   "hook": "5 Tesco dinners for knackered nights, in 20 mins 😩⏰",
+   "subline": "Your weekly shop, sorted 🛒",
+   "title": "5 Tesco dinners for knackered nights, in 20 mins 😩⏰",
+   "caption": "💾 SAVE this for planning your next Tesco shop 😋🛒\n\n1. Sticky Sausage Chilli Jam Wraps\n2. Beef Chilli Cheese Hot Dogs\n3. Pesto Butter Bean Cheese Toasts\n4. Chicken Curry Cheese Chips\n5. Chinese Curry Chicken Noodles\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#tesco #tescouk #tescofinds #budgetmeals #easydinner #ukfood #measy #quickdinner #20minutemeals",
+   "files": [
+    "card:new-sticky-sausage-chilli-jam-wraps-f382b-1",
+    "card:new-beef-chilli-cheese-hot-dogs-e6943-1",
+    "card:new-pesto-butter-bean-cheese-toasts-763e2-1",
+    "card:new-chicken-curry-cheese-chips-95b69-1",
+    "card:new-chinese-curry-chicken-noodles-028f5-1"
+   ],
+   "groups": [
+    "new-sticky-sausage-chilli-jam-wraps-f382b",
+    "new-beef-chilli-cheese-hot-dogs-e6943",
+    "new-pesto-butter-bean-cheese-toasts-763e2",
+    "new-chicken-curry-cheese-chips-95b69",
+    "new-chinese-curry-chicken-noodles-028f5"
+   ],
+   "dishes": [
+    "Sticky Sausage Chilli Jam Wraps",
+    "Beef Chilli Cheese Hot Dogs",
+    "Pesto Butter Bean Cheese Toasts",
+    "Chicken Curry Cheese Chips",
+    "Chinese Curry Chicken Noodles"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    252,
+    508
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "tesco",
+   "brief": null,
+   "theme": {
+    "collection": "quick",
+    "angle": "weekly-shop",
+    "label": "dinners ready in 20 minutes or less",
+    "angle_text": "plan your weekly {store} shop around these"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Tesco dinners for knackered nights, in 20 mins 😩⏰",
+     "subline": "Your weekly shop, sorted 🛒",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Tesco dinners for the pre-payday shop, in 20 mins 💸",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Tesco dinners your group chat can make in 20 mins 👀",
+     "subline": "",
+     "score": 4.8
+    },
+    {
+     "hook": "5 Tesco dinners in 20 mins that rival a takeaway 😏🍜",
+     "subline": "Big flavour, less waiting 😋",
+     "score": 7.1
+    },
+    {
+     "hook": "5 Tesco dinners in 20 mins or less you'll want on repeat 🤤",
+     "subline": "",
+     "score": 6.4
+    },
+    {
+     "hook": "5 Tesco dinners to plan your shop around, in 20 mins 🛒⏰",
+     "subline": "",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-21T15:29:47+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721787820456609814",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-21T16:00:45+00:00"
   }
  ]
 }
