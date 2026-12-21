@@ -13142,6 +13142,104 @@
    "publish_id": "p_inbox_url~v2.7721416705687242774",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-20T16:00:38+00:00"
+  },
+  {
+   "date": "2026-12-21",
+   "hook": "5 Aldi fakeaways for under £3 a portion 😳💸",
+   "subline": "Takeaway vibes, smaller spend 😏",
+   "title": "5 Aldi fakeaways for under £3 a portion 😳💸",
+   "caption": "💾 SAVE this for your next Aldi shop and give your meal plan some takeaway magic 😋🛒\n\n1. Beef Black Bean Chow Mein\n2. Chinese Curry Sausage & Chips\n3. Satay Chickpea Fried Rice\n4. Cheesy Chicken Kebab Pittas\n5. Chorizo Burrito Rice Bowls\n\nWhich fakeaway are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:new-beef-black-bean-chow-mein-65990-1",
+    "card:new-chinese-curry-sausage-chips-3894b-1",
+    "card:new-satay-chickpea-fried-rice-37db3-1",
+    "card:new-cheesy-chicken-kebab-pittas-cc740-1",
+    "card:new-chorizo-burrito-rice-bowls-60e46-1"
+   ],
+   "groups": [
+    "new-beef-black-bean-chow-mein-65990",
+    "new-chinese-curry-sausage-chips-3894b",
+    "new-satay-chickpea-fried-rice-37db3",
+    "new-cheesy-chicken-kebab-pittas-cc740",
+    "new-chorizo-burrito-rice-bowls-60e46"
+   ],
+   "dishes": [
+    "Beef Black Bean Chow Mein",
+    "Chinese Curry Sausage & Chips",
+    "Satay Chickpea Fried Rice",
+    "Cheesy Chicken Kebab Pittas",
+    "Chorizo Burrito Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    220,
+    780
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "takeaway",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which fakeaway are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.3,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi fakeaways for the Monday tea dilemma 😩🍜",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi fakeaways for under £3 a portion 😳💸",
+     "subline": "Takeaway vibes, smaller spend 😏",
+     "score": 8.3
+    },
+    {
+     "hook": "5 Aldi fakeaways to send your takeaway-loving other half 👀",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi fakeaways I'd choose over the takeaway menu 😏🍜",
+     "subline": "",
+     "score": 7.4
+    },
+    {
+     "hook": "5 Aldi fakeaways that'll make your week tastier 🤤",
+     "subline": "Your meal plan just got exciting 🙌",
+     "score": 4.6
+    }
+   ],
+   "built_at": "2026-12-21T05:57:09+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-21-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721640841588082710",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-21T06:30:42+00:00"
   }
  ]
 }

@@ -18767,6 +18767,109 @@
    "publish_id": "p_inbox_url~v2.7721416621595576342",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-20T16:00:13+00:00"
+  },
+  {
+   "date": "2026-12-21",
+   "hook": "Full week of Aldi dinners for £17 🍚 rice nights, no faff 😩",
+   "subline": "",
+   "title": "Full week of Aldi dinners for £17 🍚 rice nights, no faff 😩",
+   "caption": "💾 SAVE this for your next Aldi shop and take the guesswork out of tea 😩🛒\n\n1. Prawn Curry Egg Fried Rice\n2. Loaded Chilli Dog Rice\n3. Chicken & Chorizo Jambalaya Rice\n4. Fish Finger & Pea Rice Bowls\n5. Creamy Egg Curry Rice Bowls\n\nWhich rice dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #ricebowl #fakeaway",
+   "files": [
+    "card:new-prawn-curry-egg-fried-rice-6feaa-1",
+    "card:new-loaded-chilli-dog-rice-f20ee-1",
+    "card:new-chicken-chorizo-jambalaya-rice-90345-1",
+    "card:new-fish-finger-pea-rice-bowls-80e6f-1",
+    "card:new-creamy-egg-curry-rice-bowls-7c245-1"
+   ],
+   "groups": [
+    "new-prawn-curry-egg-fried-rice-6feaa",
+    "new-loaded-chilli-dog-rice-f20ee",
+    "new-chicken-chorizo-jambalaya-rice-90345",
+    "new-fish-finger-pea-rice-bowls-80e6f",
+    "new-creamy-egg-curry-rice-bowls-7c245"
+   ],
+   "dishes": [
+    "Prawn Curry Egg Fried Rice",
+    "Loaded Chilli Dog Rice",
+    "Chicken & Chorizo Jambalaya Rice",
+    "Fish Finger & Pea Rice Bowls",
+    "Creamy Egg Curry Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    196,
+    716
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "rice",
+    "angle": "full-week",
+    "label": "rice bowls and rice dinners",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which rice dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "Full week of Aldi dinners for £17 🍚 rice nights, no faff 😩",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "A full week of Aldi dinners for £17 🍚 rice on a budget 💸",
+     "subline": "Five bowls, one less thing to plan 🙌",
+     "score": 5.8
+    },
+    {
+     "hook": "Full week of Aldi dinners for £17 🍚 send to your OH 👀",
+     "subline": "",
+     "score": 5.4
+    },
+    {
+     "hook": "A full week of Aldi dinners for £17 🍚 takeaway vibes 😋",
+     "subline": "",
+     "score": 6.2
+    },
+    {
+     "hook": "Full week of Aldi dinners for £17 🍚 rice never looked so good 🤤",
+     "subline": "Your next Aldi shop, sorted 🛒",
+     "score": 6.5
+    },
+    {
+     "hook": "A full week of Aldi dinners for £17 🍚 Monday planning done 🙌",
+     "subline": "",
+     "score": 7.1
+    }
+   ],
+   "built_at": "2026-12-21T05:52:53+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-21-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721640543209588758",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-21T06:30:15+00:00"
   }
  ]
 }

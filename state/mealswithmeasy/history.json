@@ -13251,6 +13251,109 @@
    "publish_id": "p_inbox_url~v2.7721416665187059734",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-20T16:00:26+00:00"
+  },
+  {
+   "date": "2026-12-21",
+   "hook": "5 Aldi Rice Dinners I'd Make With Payday Still Days Away 😭💸",
+   "subline": "",
+   "title": "5 Aldi Rice Dinners I'd Make With Payday Still Days Away 😭💸",
+   "caption": "💾 SAVE this for the week before payday, when dinner ideas and dollars are running low 😭🍚\n\n1. Chicken Bacon Ranch Rice Bowls\n2. Pork Egg Roll Fried Rice\n3. Turkey Parmesan Meatball Rice\n4. Cheesy Bean Enchilada Rice\n5. Honey Lime Shrimp Rice Bowls\n\nWhich rice dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #ricebowl #copycatrecipes",
+   "files": [
+    "card:new-chicken-bacon-ranch-rice-bowls-b5ffb-1",
+    "card:new-pork-egg-roll-fried-rice-0f7d0-1",
+    "card:new-turkey-parmesan-meatball-rice-7fff3-1",
+    "card:new-cheesy-bean-enchilada-rice-d18a2-1",
+    "card:new-honey-lime-shrimp-rice-bowls-1c118-1"
+   ],
+   "groups": [
+    "new-chicken-bacon-ranch-rice-bowls-b5ffb",
+    "new-pork-egg-roll-fried-rice-0f7d0",
+    "new-turkey-parmesan-meatball-rice-7fff3",
+    "new-cheesy-bean-enchilada-rice-d18a2",
+    "new-honey-lime-shrimp-rice-bowls-1c118"
+   ],
+   "dishes": [
+    "Chicken Bacon Ranch Rice Bowls",
+    "Pork Egg Roll Fried Rice",
+    "Turkey Parmesan Meatball Rice",
+    "Cheesy Bean Enchilada Rice",
+    "Honey Lime Shrimp Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view from the corner of the parking lot",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    544,
+    916
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "rice",
+    "angle": "payday",
+    "label": "rice bowls and rice dinners",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Which rice dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Rice Dinners for When Payday Feels Forever Away 😭💸",
+     "subline": "Big flavor for the end of the month 😋",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Aldi Rice Dinners for Your End-of-Month Budget 😩🍚",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi Rice Dinners to Send Your Broke Bestie 😂🍚",
+     "subline": "Payday dinner inspo right here 👀",
+     "score": 5.3
+    },
+    {
+     "hook": "5 Aldi Rice Dinners With Takeout Vibes Before Payday 😏🍚",
+     "subline": "",
+     "score": 6.4
+    },
+    {
+     "hook": "5 Aldi Rice Dinners I'd Make With Payday Still Days Away 😭💸",
+     "subline": "",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi Rice Dinners Your Wallet Will Thank You For 💸🍚",
+     "subline": "Dinner plans for the payday countdown 🙌",
+     "score": 5.9
+    }
+   ],
+   "built_at": "2026-12-21T05:54:58+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-21-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7721636855837493270",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-21T06:30:28+00:00"
   }
  ]
 }
