@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 97,
+ "scored_posts": 98,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -91,9 +91,9 @@
     "avg_ratio": 0.73
    },
    "sausage": {
-    "mult": 1.13,
-    "posts": 2,
-    "avg_ratio": 1.32
+    "mult": 1.02,
+    "posts": 3,
+    "avg_ratio": 1.05
    },
    "quick": {
     "mult": 1.07,
@@ -123,9 +123,9 @@
     "avg_ratio": 0.76
    },
    "cosy": {
-    "mult": 1.0,
-    "posts": 7,
-    "avg_ratio": 1.0
+    "mult": 0.96,
+    "posts": 8,
+    "avg_ratio": 0.94
    },
    "save": {
     "mult": 1.05,
@@ -440,16 +440,21 @@
     "avg_ratio": 0.59
    },
    "new-garlic-meatball-broccoli-orzo-4f136": {
-    "mult": 1.01,
+    "mult": 1.0,
     "posts": 1,
     "avg_ratio": 1.02
+   },
+   "new-creamy-sausage-taco-shells-25223": {
+    "mult": 0.88,
+    "posts": 1,
+    "avg_ratio": 0.51
    }
   },
   "store": {
    "walmart": {
-    "mult": 1.02,
-    "posts": 28,
-    "avg_ratio": 1.02
+    "mult": 1.01,
+    "posts": 29,
+    "avg_ratio": 1.01
    },
    "aldius": {
     "mult": 1.41,
