@@ -13549,6 +13549,109 @@
    "publish_id": "p_inbox_url~v2.7722011925244119042",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-22T06:30:39+00:00"
+  },
+  {
+   "date": "2026-12-22",
+   "hook": "5 Aldi beef dinners ready in 30 minutes or less ⏰",
+   "subline": "",
+   "title": "5 Aldi beef dinners ready in 30 minutes or less ⏰",
+   "caption": "💾 SAVE this for when midweek has drained your energy 😩\n\n1. Cheeseburger Stuffed Pittas\n2. Crispy Beef & Cabbage Pancakes\n3. Beef & Gravy Waffle Bake\n4. Sweet & Sour Beef Stir-Fry\n5. Beef Meatball Katsu Curry\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #mincerecipes #beefrecipes",
+   "files": [
+    "card:new-cheeseburger-stuffed-pittas-0df85-1",
+    "card:new-crispy-beef-cabbage-pancakes-c6abf-1",
+    "card:new-beef-gravy-waffle-bake-8da15-1",
+    "card:new-sweet-sour-beef-stir-fry-e2b06-1",
+    "card:new-beef-meatball-katsu-curry-c4803-1"
+   ],
+   "groups": [
+    "new-cheeseburger-stuffed-pittas-0df85",
+    "new-crispy-beef-cabbage-pancakes-c6abf",
+    "new-beef-gravy-waffle-bake-8da15",
+    "new-sweet-sour-beef-stir-fry-e2b06",
+    "new-beef-meatball-katsu-curry-c4803"
+   ],
+   "dishes": [
+    "Cheeseburger Stuffed Pittas",
+    "Crispy Beef & Cabbage Pancakes",
+    "Beef & Gravy Waffle Bake",
+    "Sweet & Sour Beef Stir-Fry",
+    "Beef Meatball Katsu Curry"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    76,
+    712
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "midweek",
+    "label": "beef mince and beef dinners",
+    "angle_text": "midweek slump: you've got nothing left by Wednesday"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi beef dinners for when midweek steals your energy 😩",
+     "subline": "Tea ideas for your tired brain 👀",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi beef dinners: 5 portions for under £17 💸",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi beef dinners your midweek tea mate needs to see 👀",
+     "subline": "Send this to your other half 🙌",
+     "score": 4.7
+    },
+    {
+     "hook": "5 Aldi beef dinners I'd pick over a midweek takeaway 😏",
+     "subline": "",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Aldi beef dinners to make midweek feel like a treat 😋",
+     "subline": "Big flavour, less planning 🤤",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Aldi beef dinners ready in 30 minutes or less ⏰",
+     "subline": "",
+     "score": 7.8
+    }
+   ],
+   "built_at": "2026-12-22T11:28:55+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722097011838896150",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-22T12:00:37+00:00"
   }
  ]
 }

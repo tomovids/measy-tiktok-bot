@@ -13737,6 +13737,104 @@
    "publish_id": "p_inbox_url~v2.7722011907808806934",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-22T06:30:26+00:00"
+  },
+  {
+   "date": "2026-12-22",
+   "hook": "5 Trader Joe's Creamy Dinners When Rent Ate Your Budget 😩💸",
+   "subline": "First-apartment dinner ideas 👀",
+   "title": "5 Trader Joe's Creamy Dinners When Rent Ate Your Budget 😩💸",
+   "caption": "💾 SAVE this for your next Trader Joe's grocery run when your first-apartment budget is feeling tight 😭🛒\n\n1. Creamy Chipotle Beef Tortellini\n2. Buffalo Shrimp Alfredo Shells\n3. Ranch Sausage Potato Skillet\n4. Turkey Enchilada Skillet\n5. Bacon Corn Creamy Gnocchi\n\nWhich creamy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #creamypasta #comfortfood",
+   "files": [
+    "card:new-creamy-chipotle-beef-tortellini-774fe-1",
+    "card:new-buffalo-shrimp-alfredo-shells-3aebb-1",
+    "card:new-ranch-sausage-potato-skillet-429b2-1",
+    "card:new-turkey-enchilada-skillet-d61f7-1",
+    "card:new-bacon-corn-creamy-gnocchi-0174d-1"
+   ],
+   "groups": [
+    "new-creamy-chipotle-beef-tortellini-774fe",
+    "new-buffalo-shrimp-alfredo-shells-3aebb",
+    "new-ranch-sausage-potato-skillet-429b2",
+    "new-turkey-enchilada-skillet-d61f7",
+    "new-bacon-corn-creamy-gnocchi-0174d"
+   ],
+   "dishes": [
+    "Creamy Chipotle Beef Tortellini",
+    "Buffalo Shrimp Alfredo Shells",
+    "Ranch Sausage Potato Skillet",
+    "Turkey Enchilada Skillet",
+    "Bacon Corn Creamy Gnocchi"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    448,
+    660
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "creamy",
+    "angle": "students",
+    "label": "creamy dinners",
+    "angle_text": "students / first flat / living alone on a budget"
+   },
+   "question": "Which creamy dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Trader Joe's Creamy Dinners for Your First-Apartment Budget 😭💸",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Trader Joe's Creamy Dinners When Rent Ate Your Budget 😩💸",
+     "subline": "First-apartment dinner ideas 👀",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Trader Joe's Creamy Dinners Your College Bestie Needs 👀",
+     "subline": "Send this to your study buddy 😂",
+     "score": 4.5
+    },
+    {
+     "hook": "5 Trader Joe's Creamy Dinners for Your First Solo Place 😍",
+     "subline": "Big first-apartment energy 🙌",
+     "score": 4.5
+    },
+    {
+     "hook": "5 Trader Joe's Creamy Dinners When Classes Wipe You Out 😴",
+     "subline": "All ready in 25 minutes or less ⏰",
+     "score": 7.0
+    }
+   ],
+   "built_at": "2026-12-22T11:26:09+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722096969850931222",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-22T12:00:25+00:00"
   }
  ]
 }
