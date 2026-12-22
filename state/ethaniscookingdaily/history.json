@@ -13652,6 +13652,104 @@
    "publish_id": "p_inbox_url~v2.7722097011838896150",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-22T12:00:37+00:00"
+  },
+  {
+   "date": "2026-12-22",
+   "hook": "5 Asda dinners for tonight when your brain's clocked off 😩",
+   "subline": "",
+   "title": "5 Asda dinners for tonight when your brain's clocked off 😩",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to cook 😭⏰\n\n1. Chicken Jalfrezi Stuffed Naans\n2. Pork & Apple Cheddar Burgers\n3. Cheesy Chilli Bean Pasta Bake\n4. Tuna & Sweetcorn Potato Gratin\n5. Cheesy Beef & Potato Tacos\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#asda #asdauk #asdafinds #budgetmeals #easydinner #ukfood #measy #dinnerideas #mealideas",
+   "files": [
+    "card:new-chicken-jalfrezi-stuffed-naans-148b2-1",
+    "card:new-pork-apple-cheddar-burgers-0663f-1",
+    "card:new-cheesy-chilli-bean-pasta-bake-5864f-1",
+    "card:new-tuna-sweetcorn-potato-gratin-ae444-1",
+    "card:new-cheesy-beef-potato-tacos-598bb-1"
+   ],
+   "groups": [
+    "new-chicken-jalfrezi-stuffed-naans-148b2",
+    "new-pork-apple-cheddar-burgers-0663f",
+    "new-cheesy-chilli-bean-pasta-bake-5864f",
+    "new-tuna-sweetcorn-potato-gratin-ae444",
+    "new-cheesy-beef-potato-tacos-598bb"
+   ],
+   "dishes": [
+    "Chicken Jalfrezi Stuffed Naans",
+    "Pork & Apple Cheddar Burgers",
+    "Cheesy Chilli Bean Pasta Bake",
+    "Tuna & Sweetcorn Potato Gratin",
+    "Cheesy Beef & Potato Tacos"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    452,
+    676
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "asda",
+   "brief": null,
+   "theme": {
+    "collection": "anything",
+    "angle": "tonight",
+    "label": "a mix of the best dinners",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Asda dinners for tonight when your brain's clocked off 😩",
+     "subline": "",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Asda dinners for a tight-budget Tuesday tea 💸",
+     "subline": "Big flavour for tonight 😋",
+     "score": 5.3
+    },
+    {
+     "hook": "5 Asda dinners to send your other half for tonight 👀",
+     "subline": "",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Asda dinners I'd choose over a takeaway tonight 😏",
+     "subline": "Pick your favourite for tea 👇",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Asda dinners for tonight: stuffed naans to tacos 🤤",
+     "subline": "",
+     "score": 7.6
+    }
+   ],
+   "built_at": "2026-12-22T15:27:49+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722158904745920534",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-22T16:00:45+00:00"
   }
  ]
 }

@@ -13835,6 +13835,104 @@
    "publish_id": "p_inbox_url~v2.7722096969850931222",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-22T12:00:25+00:00"
+  },
+  {
+   "date": "2026-12-22",
+   "hook": "5 Aldi Spicy Dinners for When Your Couch Is Calling 😩🔥",
+   "subline": "All ready in 25 minutes or less ⏰",
+   "title": "5 Aldi Spicy Dinners for When Your Couch Is Calling 😩🔥",
+   "caption": "💾 SAVE this for when you've had a long day but still want dinner with a kick 😩🔥\n\n1. Buffalo Beef Mac Skillet\n2. Jalapeño Sausage Egg Burritos\n3. Sriracha Turkey Slaw Noodles\n4. Hot Honey Ham Pizza Bagels\n5. Firecracker Pork Broccoli Rice\n\nWhich spicy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #spicyfood #copycatrecipes",
+   "files": [
+    "card:new-buffalo-beef-mac-skillet-dd8a7-1",
+    "card:new-jalape-o-sausage-egg-burritos-a5a6b-1",
+    "card:new-sriracha-turkey-slaw-noodles-fe780-1",
+    "card:new-hot-honey-ham-pizza-bagels-8853b-1",
+    "card:new-firecracker-pork-broccoli-rice-2dc6c-1"
+   ],
+   "groups": [
+    "new-buffalo-beef-mac-skillet-dd8a7",
+    "new-jalape-o-sausage-egg-burritos-a5a6b",
+    "new-sriracha-turkey-slaw-noodles-fe780",
+    "new-hot-honey-ham-pizza-bagels-8853b",
+    "new-firecracker-pork-broccoli-rice-2dc6c"
+   ],
+   "dishes": [
+    "Buffalo Beef Mac Skillet",
+    "Jalapeño Sausage Egg Burritos",
+    "Sriracha Turkey Slaw Noodles",
+    "Hot Honey Ham Pizza Bagels",
+    "Firecracker Pork Broccoli Rice"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the entrance, wide lens",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    180,
+    688
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "spicy",
+    "angle": "tired",
+    "label": "dinners with a kick (spicy)",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which spicy dinner are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 7.7,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Spicy Dinners for When Your Couch Is Calling 😩🔥",
+     "subline": "All ready in 25 minutes or less ⏰",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Aldi Spicy Dinners for Your End-of-Month Slump 😭🔥",
+     "subline": "",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Aldi Spicy Dinners to Send Your Exhausted Roommate 😩🔥",
+     "subline": "Dinner ideas for after a long day 🙌",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi Spicy Dinners That Bring the Heat After a Long Day 🔥",
+     "subline": "",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Aldi Spicy Dinners for When You're Done Making Decisions 😭🔥",
+     "subline": "Save these for your next grocery run 🛒",
+     "score": 7.4
+    }
+   ],
+   "built_at": "2026-12-22T15:25:19+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-22-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722158836227901442",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-22T16:00:30+00:00"
   }
  ]
 }

@@ -19272,6 +19272,104 @@
    "publish_id": "p_inbox_url~v2.7722096942297303062",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-22T12:00:13+00:00"
+  },
+  {
+   "date": "2026-12-22",
+   "hook": "5 Sainsbury's Italian-style dinners in 25 minutes or less ⏰",
+   "subline": "For when you've no idea what's for tea 😩",
+   "title": "5 Sainsbury's Italian-style dinners in 25 minutes or less ⏰",
+   "caption": "💾 SAVE this for the next time you've no idea what to cook for tea 😩🍝\n\n1. Sausage & Onion Gnocchi\n2. Beef Stroganoff Gnocchi\n3. Bacon & Pepper Tomato Orzo\n4. Butter Bean Mozzarella Orzo\n5. Prawn & Pepper Pesto Orzo\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#sainsburys #sainsburysuk #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:new-sausage-onion-gnocchi-3a3f9-1",
+    "card:new-beef-stroganoff-gnocchi-3cf6c-1",
+    "card:new-bacon-pepper-tomato-orzo-be370-1",
+    "card:new-butter-bean-mozzarella-orzo-f27de-1",
+    "card:new-prawn-pepper-pesto-orzo-738f9-1"
+   ],
+   "groups": [
+    "new-sausage-onion-gnocchi-3a3f9",
+    "new-beef-stroganoff-gnocchi-3cf6c",
+    "new-bacon-pepper-tomato-orzo-be370",
+    "new-butter-bean-mozzarella-orzo-f27de",
+    "new-prawn-pepper-pesto-orzo-738f9"
+   ],
+   "dishes": [
+    "Sausage & Onion Gnocchi",
+    "Beef Stroganoff Gnocchi",
+    "Bacon & Pepper Tomato Orzo",
+    "Butter Bean Mozzarella Orzo",
+    "Prawn & Pepper Pesto Orzo"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    208,
+    424
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "sainsburys",
+   "brief": null,
+   "theme": {
+    "collection": "italian",
+    "angle": "no-idea",
+    "label": "Italian-style dinners (pasta, gnocchi, orzo)",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Sainsbury's Italian-style dinners for when tea's a mystery 😩🍝",
+     "subline": "",
+     "score": 6.7
+    },
+    {
+     "hook": "5 Sainsbury's Italian-style dinners to plan your shop around 🛒",
+     "subline": "A little less dinner-time guesswork 🙌",
+     "score": 6.1
+    },
+    {
+     "hook": "5 Sainsbury's Italian-style dinners to send your other half 👀",
+     "subline": "",
+     "score": 5.2
+    },
+    {
+     "hook": "5 Sainsbury's Italian-style dinners I'd pick over a takeaway 😋",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Sainsbury's Italian-style dinners in 25 minutes or less ⏰",
+     "subline": "For when you've no idea what's for tea 😩",
+     "score": 7.8
+    }
+   ],
+   "built_at": "2026-12-22T15:22:50+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-22-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722158796651366422",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-22T16:00:15+00:00"
   }
  ]
 }
