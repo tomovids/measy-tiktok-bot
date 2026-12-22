@@ -120,7 +120,7 @@
    "send": {
     "mult": 1.7,
     "posts": 7,
-    "avg_ratio": 1.99
+    "avg_ratio": 2.0
    },
    "saturday": {
     "mult": 1.35,
@@ -347,7 +347,7 @@
    "sweet-chilli-beef-noodles": {
     "mult": 1.04,
     "posts": 1,
-    "avg_ratio": 1.16
+    "avg_ratio": 1.17
    },
    "honey-soy-sausage-noodle-bowls": {
     "mult": 1.19,
@@ -392,7 +392,7 @@
    "new-spicy-harissa-lamb-couscous-465ad": {
     "mult": 1.07,
     "posts": 1,
-    "avg_ratio": 1.28
+    "avg_ratio": 1.29
    },
    "new-zesty-halloumi-orzo-bake-36f04": {
     "mult": 1.22,
