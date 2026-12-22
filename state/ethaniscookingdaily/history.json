@@ -13446,6 +13446,109 @@
    "publish_id": "p_inbox_url~v2.7721787820456609814",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-21T16:00:45+00:00"
+  },
+  {
+   "date": "2026-12-22",
+   "hook": "Full week of Aldi dinners for £16 — Italian tea sorted 😩🍝",
+   "subline": "No more staring into the fridge 👀",
+   "title": "Full week of Aldi dinners for £16 — Italian tea sorted 😩🍝",
+   "caption": "💾 SAVE this for your next Aldi shop and sort five dinners in one go 😋🛒\n\n1. Bacon & Sweetcorn Tomato Pasta\n2. Chicken Pesto Mozzarella Orzo\n3. Beef & Ricotta Tomato Fusilli\n4. Pepperoni & Spinach Orzo\n5. Golden Chorizo & Pea Gnocchi\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:new-bacon-sweetcorn-tomato-pasta-3cdab-1",
+    "card:new-chicken-pesto-mozzarella-orzo-48c4b-1",
+    "card:new-beef-ricotta-tomato-fusilli-1f33e-1",
+    "card:new-pepperoni-spinach-orzo-24434-1",
+    "card:new-golden-chorizo-pea-gnocchi-ee061-1"
+   ],
+   "groups": [
+    "new-bacon-sweetcorn-tomato-pasta-3cdab",
+    "new-chicken-pesto-mozzarella-orzo-48c4b",
+    "new-beef-ricotta-tomato-fusilli-1f33e",
+    "new-pepperoni-spinach-orzo-24434",
+    "new-golden-chorizo-pea-gnocchi-ee061"
+   ],
+   "dishes": [
+    "Bacon & Sweetcorn Tomato Pasta",
+    "Chicken Pesto Mozzarella Orzo",
+    "Beef & Ricotta Tomato Fusilli",
+    "Pepperoni & Spinach Orzo",
+    "Golden Chorizo & Pea Gnocchi"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    160,
+    760
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "italian",
+    "angle": "full-week",
+    "label": "Italian-style dinners (pasta, gnocchi, orzo)",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "Full week of Aldi dinners for £16 — Italian tea sorted 😩🍝",
+     "subline": "No more staring into the fridge 👀",
+     "score": 7.8
+    },
+    {
+     "hook": "Full week of Aldi dinners for £16 — Italian on a budget 💸🍝",
+     "subline": "Pasta, orzo and gnocchi 😋",
+     "score": 7.5
+    },
+    {
+     "hook": "Full week of Aldi dinners for £16 — Italian, send this 👀🍝",
+     "subline": "Your other half needs the tea plan 😂",
+     "score": 5.0
+    },
+    {
+     "hook": "Full week of Aldi dinners for £16 — Italian over takeaway 😏🍝",
+     "subline": "",
+     "score": 6.2
+    },
+    {
+     "hook": "Full week of Aldi dinners for £16 — Italian worth saving 💾🍝",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "Full week of Aldi dinners for £16 — Italian, less faff 🙌🍝",
+     "subline": "",
+     "score": 6.2
+    }
+   ],
+   "built_at": "2026-12-22T05:59:16+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-22-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722011925244119042",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-22T06:30:39+00:00"
   }
  ]
 }
