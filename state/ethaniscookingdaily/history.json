@@ -13848,6 +13848,109 @@
    "publish_id": "p_inbox_url~v2.7722383002701236246",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-23T06:30:46+00:00"
+  },
+  {
+   "date": "2026-12-23",
+   "hook": "5 Aldi cheesy dinners I'd choose over a takeaway 😏🧀",
+   "subline": "",
+   "title": "5 Aldi cheesy dinners I'd choose over a takeaway 😏🧀",
+   "caption": "💾 SAVE this for your next Aldi shop 🛒🧀\n\n1. Cheesy Chicken Tikka Gnocchi\n2. Cheeseburger Stuffed Peppers\n3. Sausage Pizza Crumpet Melts\n4. Bacon Cauliflower Cheese Pie\n5. Cheesy Ham Hash Brown Stack\n\nWhich cheesy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheesy #comfortfood",
+   "files": [
+    "card:new-cheesy-chicken-tikka-gnocchi-526a9-1",
+    "card:new-cheeseburger-stuffed-peppers-b6d63-1",
+    "card:new-sausage-pizza-crumpet-melts-2d152-1",
+    "card:new-bacon-cauliflower-cheese-pie-86a5a-1",
+    "card:new-cheesy-ham-hash-brown-stack-42824-1"
+   ],
+   "groups": [
+    "new-cheesy-chicken-tikka-gnocchi-526a9",
+    "new-cheeseburger-stuffed-peppers-b6d63",
+    "new-sausage-pizza-crumpet-melts-2d152",
+    "new-bacon-cauliflower-cheese-pie-86a5a",
+    "new-cheesy-ham-hash-brown-stack-42824"
+   ],
+   "dishes": [
+    "Cheesy Chicken Tikka Gnocchi",
+    "Cheeseburger Stuffed Peppers",
+    "Sausage Pizza Crumpet Melts",
+    "Bacon Cauliflower Cheese Pie",
+    "Cheesy Ham Hash Brown Stack"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    400,
+    844
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "cheesy",
+    "angle": "repeat",
+    "label": "cheesy dinners",
+    "angle_text": "dinners I'd make on repeat / always go down well"
+   },
+   "question": "Which cheesy dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi cheesy dinners for when tea feels like hard work 😩🧀",
+     "subline": "",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Aldi cheesy dinners for £2.55 a portion or less 😳💸",
+     "subline": "Five ideas, plenty of cheese 😋",
+     "score": 7.1
+    },
+    {
+     "hook": "5 Aldi cheesy dinners to send your other half 👀🧀",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi cheesy dinners I'd choose over a takeaway 😏🧀",
+     "subline": "",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Aldi cheesy dinners that deserve a permanent spot 🤤🧀",
+     "subline": "Your next big shop just got tastier 😋",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi cheesy dinners I'd happily eat again and again 😋🧀",
+     "subline": "",
+     "score": 7.8
+    }
+   ],
+   "built_at": "2026-12-23T11:28:25+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722466583990568982",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-23T12:00:39+00:00"
   }
  ]
 }
