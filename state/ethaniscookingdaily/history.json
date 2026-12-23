@@ -13750,6 +13750,104 @@
    "publish_id": "p_inbox_url~v2.7722158904745920534",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-22T16:00:45+00:00"
+  },
+  {
+   "date": "2026-12-23",
+   "hook": "5 Lidl comfort dinners for cold, can't-be-bothered nights 😩",
+   "subline": "Cosy tea, sorted 🙌",
+   "title": "5 Lidl comfort dinners for cold, can't-be-bothered nights 😩",
+   "caption": "💾 SAVE this for the colder evenings when only comfort food will do 😋\n\n1. Chicken Kiev Pasta\n2. Cheesy Bean & Egg Toasts\n3. Toad in the Hole & Peas\n4. Cheesy Beef Keema Fries\n5. Chicken & Stuffing Pasta\n\nWhich cosy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #comfortfood #cosydinner",
+   "files": [
+    "card:new-chicken-kiev-pasta-5f9df-1",
+    "card:new-cheesy-bean-egg-toasts-20016-1",
+    "card:new-toad-hole-peas-00806-1",
+    "card:new-cheesy-beef-keema-fries-f147d-1",
+    "card:new-chicken-stuffing-pasta-4bb9c-1"
+   ],
+   "groups": [
+    "new-chicken-kiev-pasta-5f9df",
+    "new-cheesy-bean-egg-toasts-20016",
+    "new-toad-hole-peas-00806",
+    "new-cheesy-beef-keema-fries-f147d",
+    "new-chicken-stuffing-pasta-4bb9c"
+   ],
+   "dishes": [
+    "Chicken Kiev Pasta",
+    "Cheesy Bean & Egg Toasts",
+    "Toad in the Hole & Peas",
+    "Cheesy Beef Keema Fries",
+    "Chicken & Stuffing Pasta"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    312,
+    696
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "cosy",
+    "label": "cosy comfort food",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which cosy dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.6,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl comfort dinners for cold, can't-be-bothered nights 😩",
+     "subline": "Cosy tea, sorted 🙌",
+     "score": 7.6
+    },
+    {
+     "hook": "5 Lidl cosy dinners for the week before payday 😭💸",
+     "subline": "",
+     "score": 7.4
+    },
+    {
+     "hook": "5 Lidl comfort dinners to send your stay-in mate 👀",
+     "subline": "Blankets and dinner plans sorted 😋",
+     "score": 4.8
+    },
+    {
+     "hook": "5 Lidl cosy dinners I'd pick over a takeaway 😏",
+     "subline": "",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Lidl comfort dinners that make dark evenings better 🤤",
+     "subline": "",
+     "score": 6.6
+    }
+   ],
+   "built_at": "2026-12-23T05:58:06+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722383002701236246",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-23T06:30:46+00:00"
   }
  ]
 }

@@ -13933,6 +13933,109 @@
    "publish_id": "p_inbox_url~v2.7722158836227901442",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-22T16:00:30+00:00"
+  },
+  {
+   "date": "2026-12-23",
+   "hook": "5 Trader Joe's Sticky, Saucy Dinners for Wednesday Slumps 😩",
+   "subline": "When your brain's already checked out 😴",
+   "title": "5 Trader Joe's Sticky, Saucy Dinners for Wednesday Slumps 😩",
+   "caption": "💾 SAVE this for when Wednesday takes the last of your energy 😩🍜\n\n1. Apricot Soy Chicken Potatoes\n2. Pineapple Sausage Naan Pizzas\n3. Sesame Turkey Green Bean Noodles\n4. Orange Pork Loaded Fries\n5. Teriyaki Chickpea Lettuce Cups\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #stickychicken #copycatrecipes",
+   "files": [
+    "card:new-apricot-soy-chicken-potatoes-9917e-1",
+    "card:new-pineapple-sausage-naan-pizzas-80b96-1",
+    "card:new-sesame-turkey-green-bean-noodles-36672-1",
+    "card:new-orange-pork-loaded-fries-f97a5-1",
+    "card:new-teriyaki-chickpea-lettuce-cups-7ee55-1"
+   ],
+   "groups": [
+    "new-apricot-soy-chicken-potatoes-9917e",
+    "new-pineapple-sausage-naan-pizzas-80b96",
+    "new-sesame-turkey-green-bean-noodles-36672",
+    "new-orange-pork-loaded-fries-f97a5",
+    "new-teriyaki-chickpea-lettuce-cups-7ee55"
+   ],
+   "dishes": [
+    "Apricot Soy Chicken Potatoes",
+    "Pineapple Sausage Naan Pizzas",
+    "Sesame Turkey Green Bean Noodles",
+    "Orange Pork Loaded Fries",
+    "Teriyaki Chickpea Lettuce Cups"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    520,
+    692
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "sticky",
+    "angle": "midweek",
+    "label": "sticky, saucy dinners",
+    "angle_text": "midweek slump: you've got nothing left by Wednesday"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Trader Joe's Sticky, Saucy Dinners for Wednesday Slumps 😩",
+     "subline": "When your brain's already checked out 😴",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Trader Joe's Sticky, Saucy Dinners for Tight Budgets 💸",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Trader Joe's Sticky, Saucy Dinners to Send Your Roomie 👀",
+     "subline": "Wednesday dinner debate: solved 🙌",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Trader Joe's Sticky, Saucy Dinners With Takeout Vibes 😏",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Trader Joe's Sticky, Saucy Dinners Worth Staying In For 😋",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Trader Joe's Sticky, Saucy Dinners for No-Idea Nights 😭",
+     "subline": "Ready in 30 minutes or less ⏰",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-23T05:55:12+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-23-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722382997411989526",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-23T06:30:31+00:00"
   }
  ]
 }
