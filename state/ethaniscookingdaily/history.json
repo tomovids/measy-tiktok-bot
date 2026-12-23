@@ -13951,6 +13951,109 @@
    "publish_id": "p_inbox_url~v2.7722466583990568982",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-23T12:00:39+00:00"
+  },
+  {
+   "date": "2026-12-23",
+   "hook": "5 Aldi dinners under £2 a portion till payday 😭💸",
+   "subline": "When the bank balance says nope 😩",
+   "title": "5 Aldi dinners under £2 a portion till payday 😭💸",
+   "caption": "💾 SAVE this for the end-of-month stretch before payday 😭🛒\n\n1. Sausage, Bean & Cheese Melts\n2. Fish Finger Caesar Pittas\n3. Cheesy Chilli Egg Wraps\n4. Ham & Cheese Rice Fritters\n5. Creamy Bacon & Bean Toasts\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-sausage-bean-cheese-melts-323df-1",
+    "card:new-fish-finger-caesar-pittas-bfc72-1",
+    "card:new-cheesy-chilli-egg-wraps-51a72-1",
+    "card:new-ham-cheese-rice-fritters-4c81e-1",
+    "card:new-creamy-bacon-bean-toasts-2a3f4-1"
+   ],
+   "groups": [
+    "new-sausage-bean-cheese-melts-323df",
+    "new-fish-finger-caesar-pittas-bfc72",
+    "new-cheesy-chilli-egg-wraps-51a72",
+    "new-ham-cheese-rice-fritters-4c81e",
+    "new-creamy-bacon-bean-toasts-2a3f4"
+   ],
+   "dishes": [
+    "Sausage, Bean & Cheese Melts",
+    "Fish Finger Caesar Pittas",
+    "Cheesy Chilli Egg Wraps",
+    "Ham & Cheese Rice Fritters",
+    "Creamy Bacon & Bean Toasts"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    280,
+    752
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "under-2",
+    "angle": "payday",
+    "label": "dinners under £2 a portion",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners under £2 a portion till payday 😭💸",
+     "subline": "When the bank balance says nope 😩",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Aldi dinners for £1.42 a portion or less 💸",
+     "subline": "End-of-month tea, sorted 😋",
+     "score": 7.4
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion to send your mate 👀",
+     "subline": "",
+     "score": 5.1
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion I'd pick over takeaway 😏",
+     "subline": "",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion worth staying in for 🤤",
+     "subline": "Big flavour, small spend 🙌",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion in 22 mins or less ⏰",
+     "subline": "",
+     "score": 6.6
+    }
+   ],
+   "built_at": "2026-12-23T15:27:37+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-23-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722529966318995478",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-23T16:00:40+00:00"
   }
  ]
 }
