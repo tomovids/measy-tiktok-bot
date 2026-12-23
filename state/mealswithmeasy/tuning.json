@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 98,
+ "scored_posts": 99,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -56,9 +56,9 @@
     "avg_ratio": 0.83
    },
    "asian": {
-    "mult": 0.88,
-    "posts": 4,
-    "avg_ratio": 0.78
+    "mult": 0.94,
+    "posts": 5,
+    "avg_ratio": 0.91
    },
    "rice": {
     "mult": 1.4,
@@ -158,9 +158,9 @@
     "avg_ratio": 1.19
    },
    "taste-cheap": {
-    "mult": 1.08,
-    "posts": 6,
-    "avg_ratio": 1.12
+    "mult": 1.11,
+    "posts": 7,
+    "avg_ratio": 1.16
    },
    "students": {
     "mult": 1.41,
@@ -448,6 +448,11 @@
     "mult": 0.88,
     "posts": 1,
     "avg_ratio": 0.51
+   },
+   "new-hoisin-turkey-ramen-slaw-fb917": {
+    "mult": 1.1,
+    "posts": 1,
+    "avg_ratio": 1.4
    }
   },
   "store": {
@@ -458,7 +463,7 @@
    },
    "aldius": {
     "mult": 1.41,
-    "posts": 36,
+    "posts": 37,
     "avg_ratio": 1.44
    },
    "traderjoes": {

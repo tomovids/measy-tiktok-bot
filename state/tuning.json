@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 115,
+ "scored_posts": 116,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -17,8 +17,8 @@
    },
    "under-150": {
     "mult": 2.0,
-    "posts": 6,
-    "avg_ratio": 3.39
+    "posts": 7,
+    "avg_ratio": 3.13
    },
    "creamy": {
     "mult": 0.71,
@@ -129,8 +129,8 @@
    },
    "save": {
     "mult": 2.0,
-    "posts": 10,
-    "avg_ratio": 3.23
+    "posts": 11,
+    "avg_ratio": 3.08
    },
    "friday": {
     "mult": 1.4,
@@ -558,6 +558,11 @@
     "mult": 0.97,
     "posts": 1,
     "avg_ratio": 0.86
+   },
+   "new-sausage-fajita-rice-skillet-88277": {
+    "mult": 1.13,
+    "posts": 1,
+    "avg_ratio": 1.53
    }
   },
   "store": {
@@ -577,9 +582,9 @@
     "avg_ratio": 0.77
    },
    "lidl": {
-    "mult": 1.23,
-    "posts": 9,
-    "avg_ratio": 1.31
+    "mult": 1.25,
+    "posts": 10,
+    "avg_ratio": 1.33
    },
    "tesco": {
     "mult": 1.57,
