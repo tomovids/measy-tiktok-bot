@@ -14237,6 +14237,109 @@
    "publish_id": "p_inbox_url~v2.7722529917888251926",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-23T16:00:27+00:00"
+  },
+  {
+   "date": "2026-12-24",
+   "hook": "5 Aldi Chicken Dinners for the End of a Very Long Day 😭",
+   "subline": "Save your brain for the couch 😴",
+   "title": "5 Aldi Chicken Dinners for the End of a Very Long Day 😭",
+   "caption": "💾 SAVE this for the next time you get home exhausted and dinner is still a mystery 😩\n\n1. Orange Sesame Chicken Noodles\n2. Cheesy Chicken Taco Potatoes\n3. Ranch Chicken Tater Tot Skillet\n4. Lemon Chicken White Bean Skillet\n5. Chicken Pot Pie Biscuit Skillet\n\nWhich chicken dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #chickenrecipes #chickendinner",
+   "files": [
+    "card:new-orange-sesame-chicken-noodles-a4f76-1",
+    "card:new-cheesy-chicken-taco-potatoes-1372c-1",
+    "card:new-ranch-chicken-tater-tot-skillet-a4cb1-1",
+    "card:new-lemon-chicken-white-bean-skillet-a6536-1",
+    "card:new-chicken-pot-pie-biscuit-skillet-567f5-1"
+   ],
+   "groups": [
+    "new-orange-sesame-chicken-noodles-a4f76",
+    "new-cheesy-chicken-taco-potatoes-1372c",
+    "new-ranch-chicken-tater-tot-skillet-a4cb1",
+    "new-lemon-chicken-white-bean-skillet-a6536",
+    "new-chicken-pot-pie-biscuit-skillet-567f5"
+   ],
+   "dishes": [
+    "Orange Sesame Chicken Noodles",
+    "Cheesy Chicken Taco Potatoes",
+    "Ranch Chicken Tater Tot Skillet",
+    "Lemon Chicken White Bean Skillet",
+    "Chicken Pot Pie Biscuit Skillet"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle from the parking lot looking up at the store",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    1456,
+    1536
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "chicken",
+    "angle": "tired",
+    "label": "chicken dinners",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which chicken dinner are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Chicken Dinners for When Your Energy Clocked Out 😩",
+     "subline": "All ready in 30 minutes or less ⏰",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners for Tired Nights Before Payday 😭💸",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners to Send Your Tired Dinner Buddy 😩🍗",
+     "subline": "Pick one and call it a plan 👀",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners I'd Pick Over Takeout After Work 😏",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners for a 30-Minute After-Work Rescue ⏰",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi Chicken Dinners for the End of a Very Long Day 😭",
+     "subline": "Save your brain for the couch 😴",
+     "score": 8.0
+    }
+   ],
+   "built_at": "2026-12-24T05:55:10+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722754084364748822",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-24T06:30:30+00:00"
   }
  ]
 }

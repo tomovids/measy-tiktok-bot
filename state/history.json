@@ -19659,6 +19659,109 @@
    "publish_id": "p_inbox_url~v2.7722529875994789910",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-23T16:00:14+00:00"
+  },
+  {
+   "date": "2026-12-24",
+   "hook": "5 Aldi meals for a skint week, under £2 a portion 😭💸",
+   "subline": "",
+   "title": "5 Aldi meals for a skint week, under £2 a portion 😭💸",
+   "caption": "💾 SAVE this for the skint stretch before payday 😭💸\n\n1. Creamy Chicken & Bacon Pittas\n2. Beef & Pepper Enchiladas\n3. Pork Meatball Katsu Wraps\n4. Butter Bean Tomato Curry\n5. Salmon & Pea Fishcakes\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-creamy-chicken-bacon-pittas-ddb53-1",
+    "card:new-beef-pepper-enchiladas-4ce14-1",
+    "card:new-pork-meatball-katsu-wraps-de23e-1",
+    "card:new-butter-bean-tomato-curry-b9380-1",
+    "card:new-salmon-pea-fishcakes-cfee2-1"
+   ],
+   "groups": [
+    "new-creamy-chicken-bacon-pittas-ddb53",
+    "new-beef-pepper-enchiladas-4ce14",
+    "new-pork-meatball-katsu-wraps-de23e",
+    "new-butter-bean-tomato-curry-b9380",
+    "new-salmon-pea-fishcakes-cfee2"
+   ],
+   "dishes": [
+    "Creamy Chicken & Bacon Pittas",
+    "Beef & Pepper Enchiladas",
+    "Pork Meatball Katsu Wraps",
+    "Butter Bean Tomato Curry",
+    "Salmon & Pea Fishcakes"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    124,
+    592
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "under-2",
+    "angle": "payday",
+    "label": "dinners under £2 a portion",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.4,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi meals for a skint week, under £2 a portion 😭💸",
+     "subline": "",
+     "score": 8.4
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion when rent's just gone 😩",
+     "subline": "Ready in 28 minutes or less ⏰",
+     "score": 6.9
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion to send your flatmate 👀",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi dinners with takeaway vibes, under £2 a portion 😏",
+     "subline": "Save these for payday week 💾",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion that bring big flavour 😋",
+     "subline": "",
+     "score": 5.4
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion — tea's sorted 🙌",
+     "subline": "",
+     "score": 7.2
+    }
+   ],
+   "built_at": "2026-12-24T05:52:44+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722754072779982870",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-24T06:30:15+00:00"
   }
  ]
 }

@@ -14054,6 +14054,109 @@
    "publish_id": "p_inbox_url~v2.7722529966318995478",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-23T16:00:40+00:00"
+  },
+  {
+   "date": "2026-12-24",
+   "hook": "5 Aldi dinners under £1.50 a portion worth saving 😍",
+   "subline": "",
+   "title": "5 Aldi dinners under £1.50 a portion worth saving 😍",
+   "caption": "💾 SAVE this for your next Aldi shop when you need budget-friendly tea ideas 😋🛒\n\n1. Beef & Sweetcorn Taco Toasties\n2. Sticky BBQ Bacon & Pea Rice\n3. Cheesy Tuna & Broccoli Melts\n4. Crispy Ham & Pea Gnocchi\n5. Pesto Bean Jacket Potatoes\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-beef-sweetcorn-taco-toasties-14c73-1",
+    "card:new-sticky-bbq-bacon-pea-rice-9190e-1",
+    "card:new-cheesy-tuna-broccoli-melts-41e56-1",
+    "card:new-crispy-ham-pea-gnocchi-cb93f-1",
+    "card:new-pesto-bean-jacket-potatoes-fa70e-1"
+   ],
+   "groups": [
+    "new-beef-sweetcorn-taco-toasties-14c73",
+    "new-sticky-bbq-bacon-pea-rice-9190e",
+    "new-cheesy-tuna-broccoli-melts-41e56",
+    "new-crispy-ham-pea-gnocchi-cb93f",
+    "new-pesto-bean-jacket-potatoes-fa70e"
+   ],
+   "dishes": [
+    "Beef & Sweetcorn Taco Toasties",
+    "Sticky BBQ Bacon & Pea Rice",
+    "Cheesy Tuna & Broccoli Melts",
+    "Crispy Ham & Pea Gnocchi",
+    "Pesto Bean Jacket Potatoes"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    592,
+    884
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "under-150",
+    "angle": "save",
+    "label": "dinners under £1.50 a portion",
+    "angle_text": "save these for your next {store} shop"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.7,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners under £1.50 a portion for payday week 😭💸",
+     "subline": "",
+     "score": 6.4
+    },
+    {
+     "hook": "5 Aldi meals for £1.08 a portion or less 😳💸",
+     "subline": "Save these for your next big shop 🛒",
+     "score": 4.8
+    },
+    {
+     "hook": "5 Aldi dinners under £1.50 a portion to send your mate 👀",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi dinners under £1.50 a portion with takeaway vibes 😏",
+     "subline": "Big flavour, no delivery faff 😋",
+     "score": 7.4
+    },
+    {
+     "hook": "5 Aldi dinners under £1.50 a portion worth saving 😍",
+     "subline": "",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Aldi meals under £1.50 a portion for the dinner rut 😩",
+     "subline": "Your next Aldi shop, sorted 🙌",
+     "score": 7.1
+    }
+   ],
+   "built_at": "2026-12-24T05:57:13+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722754118553274390",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-24T06:30:43+00:00"
   }
  ]
 }
