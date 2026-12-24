@@ -14340,6 +14340,78 @@
    "publish_id": "p_inbox_url~v2.7722754084364748822",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-24T06:30:30+00:00"
+  },
+  {
+   "date": "2026-12-24",
+   "hook": "5 Walmart Dinners to Get You Through the Week 🛒",
+   "subline": "",
+   "title": "5 Walmart Dinners to Get You Through the Week 🛒",
+   "caption": "💾 SAVE this for your next Walmart run 🛒\n\n1. Buffalo Chicken Quesadillas\n2. Cheesy Taco Rice Skillet\n3. Cheesy Beef Taco Pasta\n4. Cheesy BBQ Pulled Chicken Nachos\n5. Crispy Beef Burrito Bowls\n\nWhat would you add to number 3? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#walmart #walmartfinds #walmartgroceries #budgetmeals #easydinner #dinnerideas #measy #quesadilla #mexicanfood",
+   "files": [
+    "card:buffalo-chicken-quesadillas-1",
+    "card:cheesy-taco-rice-skillet-1",
+    "card:cheesy-beef-taco-pasta-1",
+    "card:cheesy-bbq-pulled-chicken-nachos-2",
+    "card:crispy-beef-burrito-bowls-2"
+   ],
+   "groups": [
+    "buffalo-chicken-quesadillas",
+    "cheesy-taco-rice-skillet",
+    "cheesy-beef-taco-pasta",
+    "cheesy-bbq-pulled-chicken-nachos",
+    "crispy-beef-burrito-bowls"
+   ],
+   "dishes": [
+    "Buffalo Chicken Quesadillas",
+    "Cheesy Taco Rice Skillet",
+    "Cheesy Beef Taco Pasta",
+    "Cheesy BBQ Pulled Chicken Nachos",
+    "Crispy Beef Burrito Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, low angle from the parking lot looking up at the store",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    824,
+    940
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "walmart",
+   "brief": null,
+   "theme": {
+    "collection": "mexican",
+    "angle": "takeaway",
+    "label": "Mexican-style dinners (tacos, quesadillas, burritos, nachos)",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "What would you add to number 3? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-24T11:21:44+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722839158460418050",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-24T12:00:26+00:00"
   }
  ]
 }
