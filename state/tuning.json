@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 117,
+ "scored_posts": 118,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -61,9 +61,9 @@
     "avg_ratio": 1.58
    },
    "anything": {
-    "mult": 1.67,
-    "posts": 5,
-    "avg_ratio": 2.07
+    "mult": 1.57,
+    "posts": 6,
+    "avg_ratio": 1.86
    },
    "veggie": {
     "mult": 1.11,
@@ -193,9 +193,9 @@
     "avg_ratio": 0.99
    },
    "cosy": {
-    "mult": 1.4,
-    "posts": 9,
-    "avg_ratio": 1.53
+    "mult": 1.35,
+    "posts": 10,
+    "avg_ratio": 1.46
    },
    "monday": {
     "mult": 1.13,
@@ -567,14 +567,19 @@
    "new-prawn-curry-egg-fried-rice-6feaa": {
     "mult": 0.91,
     "posts": 1,
-    "avg_ratio": 0.64
+    "avg_ratio": 0.65
+   },
+   "new-sticky-bbq-pork-naan-melts-aed40": {
+    "mult": 0.95,
+    "posts": 1,
+    "avg_ratio": 0.8
    }
   },
   "store": {
    "aldi": {
-    "mult": 1.95,
-    "posts": 80,
-    "avg_ratio": 1.99
+    "mult": 1.94,
+    "posts": 81,
+    "avg_ratio": 1.97
    },
    "sainsburys": {
     "mult": 1.22,

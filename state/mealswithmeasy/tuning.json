@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 100,
+ "scored_posts": 101,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -46,9 +46,9 @@
     "avg_ratio": 0.91
    },
    "comfort": {
-    "mult": 1.07,
-    "posts": 7,
-    "avg_ratio": 1.11
+    "mult": 1.02,
+    "posts": 8,
+    "avg_ratio": 1.03
    },
    "handheld": {
     "mult": 0.89,
@@ -138,9 +138,9 @@
     "avg_ratio": 0.99
    },
    "repeat": {
-    "mult": 1.14,
-    "posts": 9,
-    "avg_ratio": 1.19
+    "mult": 1.09,
+    "posts": 10,
+    "avg_ratio": 1.11
    },
    "send": {
     "mult": 1.23,
@@ -458,13 +458,18 @@
     "mult": 1.19,
     "posts": 1,
     "avg_ratio": 1.75
+   },
+   "new-creamy-ranch-chicken-shells-ef7f9": {
+    "mult": 0.87,
+    "posts": 1,
+    "avg_ratio": 0.46
    }
   },
   "store": {
    "walmart": {
-    "mult": 1.02,
-    "posts": 30,
-    "avg_ratio": 1.02
+    "mult": 1.0,
+    "posts": 31,
+    "avg_ratio": 1.0
    },
    "aldius": {
     "mult": 1.39,
