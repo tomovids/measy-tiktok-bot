@@ -14229,6 +14229,78 @@
    "publish_id": "p_inbox_url~v2.7722839199338022934",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-24T12:00:39+00:00"
+  },
+  {
+   "date": "2026-12-24",
+   "hook": "5 Aldi Dinners From ONE £25 Shopping Basket 🛒💸",
+   "subline": "",
+   "title": "5 Aldi Dinners From ONE £25 Shopping Basket 🛒💸",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. BBQ Sausage Loaded Potatoes\n2. Garlic Butter Sausage & Veggie Skillet\n3. Creamy Tomato Potato Bake\n4. Sticky Chicken Loaded Fries\n5. Sticky Maple Sausage Traybake\n\nRate these out of 10 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #loadedfries #fakeaway",
+   "files": [
+    "card:bbq-sausage-loaded-potatoes-1",
+    "card:garlic-butter-sausage-veggie-skillet-1",
+    "card:creamy-tomato-potato-bake-1",
+    "card:sticky-chicken-loaded-fries-2",
+    "card:sticky-maple-sausage-traybake-1"
+   ],
+   "groups": [
+    "bbq-sausage-loaded-potatoes",
+    "garlic-butter-sausage-veggie-skillet",
+    "creamy-tomato-potato-bake",
+    "sticky-chicken-loaded-fries",
+    "sticky-maple-sausage-traybake"
+   ],
+   "dishes": [
+    "BBQ Sausage Loaded Potatoes",
+    "Garlic Butter Sausage & Veggie Skillet",
+    "Creamy Tomato Potato Bake",
+    "Sticky Chicken Loaded Fries",
+    "Sticky Maple Sausage Traybake"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    592,
+    884
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "loaded",
+    "angle": "tonight",
+    "label": "loaded dinners (loaded fries, potatoes, nachos)",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Rate these out of 10 👀",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-24T15:22:42+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-24-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722900326424250390",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-24T16:00:40+00:00"
   }
  ]
 }

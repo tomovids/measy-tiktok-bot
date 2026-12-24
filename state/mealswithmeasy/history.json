@@ -14412,6 +14412,78 @@
    "publish_id": "p_inbox_url~v2.7722839158460418050",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-24T12:00:26+00:00"
+  },
+  {
+   "date": "2026-12-24",
+   "hook": "5 Trader Joe's Dinners for When You're About to Order Takeout 😩",
+   "subline": "",
+   "title": "5 Trader Joe's Dinners for When You're About to Order Takeout 😩",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Sticky Korean BBQ Chicken Loaded Fries\n2. Honey Soy Sausage Noodle Bowls\n3. Sticky Teriyaki Sausage Rice Bowls\n4. Crispy Sweet Chili Chicken Noodles\n5. Honey Soy Beef Noodles\n\nRate these out of 10 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #noodles #copycatrecipes",
+   "files": [
+    "card:sticky-korean-bbq-chicken-loaded-fries-1",
+    "card:honey-soy-sausage-noodle-bowls-2",
+    "card:sticky-teriyaki-sausage-rice-bowls-1",
+    "card:crispy-sweet-chilli-chicken-noodles-1",
+    "card:honey-soy-beef-noodles-1"
+   ],
+   "groups": [
+    "sticky-korean-bbq-chicken-loaded-fries",
+    "honey-soy-sausage-noodle-bowls",
+    "sticky-teriyaki-sausage-rice-bowls",
+    "crispy-sweet-chilli-chicken-noodles",
+    "honey-soy-beef-noodles"
+   ],
+   "dishes": [
+    "Sticky Korean BBQ Chicken Loaded Fries",
+    "Honey Soy Sausage Noodle Bowls",
+    "Sticky Teriyaki Sausage Rice Bowls",
+    "Crispy Sweet Chili Chicken Noodles",
+    "Honey Soy Beef Noodles"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the entrance, wide lens",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    668,
+    764
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "asian",
+    "angle": "tonight",
+    "label": "Asian-style dinners (noodles, hoisin, teriyaki, sweet chilli)",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Rate these out of 10 👀",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-24T15:22:00+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-24-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722901007302232086",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-24T16:00:27+00:00"
   }
  ]
 }

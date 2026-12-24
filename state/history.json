@@ -19834,6 +19834,78 @@
    "publish_id": "p_inbox_url~v2.7722839116387190806",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-24T12:00:13+00:00"
+  },
+  {
+   "date": "2026-12-24",
+   "hook": "5 Aldi Dinners My Family Actually Asks For Again 🙌",
+   "subline": "",
+   "title": "5 Aldi Dinners My Family Actually Asks For Again 🙌",
+   "caption": "💾 SAVE this for the next time you're about to order a takeaway 😭🍔\n\n1. Hot Honey Chicken Flatbread Pizzas\n2. Sweet Chilli Halloumi Wraps\n3. Creamy Garlic Chicken Rice\n4. Cheesy Beef & Pepper Stuffed Flatbreads\n5. Creamy Sun-Dried Tomato Chicken Orzo\n\nWhich one are you making first? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #comfortfood #cosydinner",
+   "files": [
+    "card:hot-honey-chicken-flatbread-pizzas-2",
+    "card:sweet-chilli-halloumi-wraps-2",
+    "card:creamy-garlic-chicken-rice-1",
+    "card:cheesy-beef-pepper-stuffed-flatbreads-2",
+    "card:creamy-sun-dried-tomato-chicken-orzo-2"
+   ],
+   "groups": [
+    "hot-honey-chicken-flatbread-pizzas",
+    "sweet-chilli-halloumi-wraps",
+    "creamy-garlic-chicken-rice",
+    "cheesy-beef-pepper-stuffed-flatbreads",
+    "creamy-sun-dried-tomato-chicken-orzo"
+   ],
+   "dishes": [
+    "Hot Honey Chicken Flatbread Pizzas",
+    "Sweet Chilli Halloumi Wraps",
+    "Creamy Garlic Chicken Rice",
+    "Cheesy Beef & Pepper Stuffed Flatbreads",
+    "Creamy Sun-Dried Tomato Chicken Orzo"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    432,
+    884
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "taste-cheap",
+    "label": "cosy comfort food",
+    "angle_text": "cheap dinners that don't taste cheap"
+   },
+   "question": "Which one are you making first? 👇",
+   "tuned": false,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-24T15:21:16+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-24-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7722900962301462550",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-24T16:00:14+00:00"
   }
  ]
 }
