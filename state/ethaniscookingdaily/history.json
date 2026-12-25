@@ -14301,6 +14301,78 @@
    "publish_id": "p_inbox_url~v2.7722900326424250390",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-24T16:00:40+00:00"
+  },
+  {
+   "date": "2026-12-25",
+   "hook": "5 Aldi Dinners That Never Get Old 😋",
+   "subline": "",
+   "title": "5 Aldi Dinners That Never Get Old 😋",
+   "caption": "💾 SAVE this for your next Aldi shop 🛒\n\n1. Crispy Beef Taco Rice Bowls\n2. Crispy Sweet Chilli Chicken Bowls\n3. Sticky BBQ Beef Rice Bowls\n4. Sticky Honey Garlic Sausage Bowls\n5. Sticky Beef Rice Bowls\n\nWhich one would you add to your shop this week? 🛒\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #ricebowl #fakeaway",
+   "files": [
+    "card:crispy-beef-taco-rice-bowls-1",
+    "card:crispy-sweet-chilli-chicken-bowls-1",
+    "card:sticky-bbq-beef-rice-bowls-1",
+    "card:sticky-honey-garlic-sausage-rice-2",
+    "card:sticky-beef-rice-bowls-2"
+   ],
+   "groups": [
+    "crispy-beef-taco-rice-bowls",
+    "crispy-sweet-chilli-chicken-bowls",
+    "sticky-bbq-beef-rice-bowls",
+    "sticky-honey-garlic-sausage-rice",
+    "sticky-beef-rice-bowls"
+   ],
+   "dishes": [
+    "Crispy Beef Taco Rice Bowls",
+    "Crispy Sweet Chilli Chicken Bowls",
+    "Sticky BBQ Beef Rice Bowls",
+    "Sticky Honey Garlic Sausage Bowls",
+    "Sticky Beef Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    312,
+    620
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "rice",
+    "angle": "repeat",
+    "label": "rice bowls and rice dinners",
+    "angle_text": "dinners I'd make on repeat / always go down well"
+   },
+   "question": "Which one would you add to your shop this week? 🛒",
+   "tuned": false,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-25T05:52:30+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-25-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7723125172483393558",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-25T06:30:39+00:00"
   }
  ]
 }
