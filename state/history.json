@@ -20050,6 +20050,78 @@
    "publish_id": "p_inbox_url~v2.7723210199586621462",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-25T12:00:14+00:00"
+  },
+  {
+   "date": "2026-12-25",
+   "hook": "5 Aldi Dinners for When You CANNOT Be Bothered to Cook 😭",
+   "subline": "",
+   "title": "5 Aldi Dinners for When You CANNOT Be Bothered to Cook 😭",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Sticky Garlic Beef Loaded Fries\n2. Creamy Pesto Chicken Gnocchi\n3. Creamy Tuscan Chicken Pasta\n4. Cheesy BBQ Loaded Fries\n5. Cheesy Beef & Bean Loaded Potatoes\n\nRate these out of 10 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheesy #comfortfood",
+   "files": [
+    "card:sticky-garlic-beef-loaded-fries-1",
+    "card:creamy-pesto-chicken-gnocchi-2",
+    "card:creamy-tuscan-chicken-pasta-1",
+    "card:cheesy-bbq-chicken-loaded-fries-1",
+    "card:cheesy-beef-bean-loaded-potatoes-1"
+   ],
+   "groups": [
+    "sticky-garlic-beef-loaded-fries",
+    "creamy-pesto-chicken-gnocchi",
+    "creamy-tuscan-chicken-pasta",
+    "cheesy-bbq-chicken-loaded-fries",
+    "cheesy-beef-bean-loaded-potatoes"
+   ],
+   "dishes": [
+    "Sticky Garlic Beef Loaded Fries",
+    "Creamy Pesto Chicken Gnocchi",
+    "Creamy Tuscan Chicken Pasta",
+    "Cheesy BBQ Loaded Fries",
+    "Cheesy Beef & Bean Loaded Potatoes"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, three-quarter view close to the store front, the sign large and sharp",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    296,
+    700
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "cheesy",
+    "angle": "payday",
+    "label": "cheesy dinners",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Rate these out of 10 👀",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-25T15:21:13+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-25-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7723272051355633686",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-25T16:00:15+00:00"
   }
  ]
 }
