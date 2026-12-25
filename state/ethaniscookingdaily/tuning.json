@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 100,
+ "scored_posts": 102,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -56,9 +56,9 @@
     "avg_ratio": 1.55
    },
    "creamy": {
-    "mult": 1.14,
-    "posts": 7,
-    "avg_ratio": 1.2
+    "mult": 1.12,
+    "posts": 8,
+    "avg_ratio": 1.16
    },
    "anything": {
     "mult": 1.21,
@@ -72,8 +72,8 @@
    },
    "beef": {
     "mult": 1.19,
-    "posts": 7,
-    "avg_ratio": 1.27
+    "posts": 8,
+    "avg_ratio": 1.26
    },
    "chicken": {
     "mult": 1.29,
@@ -118,9 +118,9 @@
   },
   "angle": {
    "send": {
-    "mult": 1.7,
-    "posts": 7,
-    "avg_ratio": 2.0
+    "mult": 1.62,
+    "posts": 8,
+    "avg_ratio": 1.86
    },
    "saturday": {
     "mult": 1.27,
@@ -148,9 +148,9 @@
     "avg_ratio": 1.77
    },
    "midweek": {
-    "mult": 1.23,
-    "posts": 6,
-    "avg_ratio": 1.34
+    "mult": 1.22,
+    "posts": 7,
+    "avg_ratio": 1.32
    },
    "family": {
     "mult": 1.08,
@@ -528,6 +528,16 @@
     "mult": 1.07,
     "posts": 1,
     "avg_ratio": 1.28
+   },
+   "new-cheeseburger-stuffed-pittas-0df85": {
+    "mult": 1.04,
+    "posts": 1,
+    "avg_ratio": 1.17
+   },
+   "new-ham-pea-creamy-pasta-99621": {
+    "mult": 0.98,
+    "posts": 1,
+    "avg_ratio": 0.9
    }
   },
   "store": {
@@ -542,9 +552,9 @@
     "avg_ratio": 1.31
    },
    "lidl": {
-    "mult": 1.45,
-    "posts": 16,
-    "avg_ratio": 1.54
+    "mult": 1.42,
+    "posts": 17,
+    "avg_ratio": 1.5
    },
    "tesco": {
     "mult": 1.23,
@@ -552,9 +562,9 @@
     "avg_ratio": 1.3
    },
    "aldi": {
-    "mult": 1.42,
-    "posts": 49,
-    "avg_ratio": 1.45
+    "mult": 1.41,
+    "posts": 50,
+    "avg_ratio": 1.44
    }
   }
  },

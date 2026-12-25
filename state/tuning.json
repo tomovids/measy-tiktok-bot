@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 118,
+ "scored_posts": 120,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -36,9 +36,9 @@
     "avg_ratio": 1.92
    },
    "italian": {
-    "mult": 1.68,
-    "posts": 6,
-    "avg_ratio": 2.02
+    "mult": 1.54,
+    "posts": 7,
+    "avg_ratio": 1.76
    },
    "rice": {
     "mult": 2.0,
@@ -101,9 +101,9 @@
     "avg_ratio": 0.66
    },
    "chicken": {
-    "mult": 1.21,
-    "posts": 8,
-    "avg_ratio": 1.29
+    "mult": 1.23,
+    "posts": 9,
+    "avg_ratio": 1.31
    },
    "quick": {
     "mult": 1.09,
@@ -143,9 +143,9 @@
     "avg_ratio": 1.57
    },
    "payday": {
-    "mult": 1.94,
-    "posts": 9,
-    "avg_ratio": 2.25
+    "mult": 1.9,
+    "posts": 10,
+    "avg_ratio": 2.17
    },
    "sunday-reset": {
     "mult": 1.07,
@@ -153,9 +153,9 @@
     "avg_ratio": 1.3
    },
    "no-idea": {
-    "mult": 1.69,
-    "posts": 12,
-    "avg_ratio": 1.86
+    "mult": 1.6,
+    "posts": 13,
+    "avg_ratio": 1.74
    },
    "students": {
     "mult": 1.12,
@@ -573,6 +573,16 @@
     "mult": 0.95,
     "posts": 1,
     "avg_ratio": 0.8
+   },
+   "new-chicken-bacon-carbonara-bfd7c": {
+    "mult": 1.12,
+    "posts": 1,
+    "avg_ratio": 1.48
+   },
+   "new-sausage-onion-gnocchi-3a3f9": {
+    "mult": 0.81,
+    "posts": 1,
+    "avg_ratio": 0.25
    }
   },
   "store": {
@@ -582,9 +592,9 @@
     "avg_ratio": 1.97
    },
    "sainsburys": {
-    "mult": 1.22,
-    "posts": 6,
-    "avg_ratio": 1.33
+    "mult": 1.12,
+    "posts": 7,
+    "avg_ratio": 1.17
    },
    "asda": {
     "mult": 0.87,
@@ -597,9 +607,9 @@
     "avg_ratio": 1.42
    },
    "tesco": {
-    "mult": 1.66,
-    "posts": 12,
-    "avg_ratio": 1.83
+    "mult": 1.65,
+    "posts": 13,
+    "avg_ratio": 1.8
    }
   }
  },
