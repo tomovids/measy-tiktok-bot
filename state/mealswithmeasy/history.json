@@ -14700,6 +14700,78 @@
    "publish_id": "p_inbox_url~v2.7723272088748083222",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-25T16:00:30+00:00"
+  },
+  {
+   "date": "2026-12-26",
+   "hook": "5 Trader Joe's Dinners I'm Obsessed With Right Now 🤤",
+   "subline": "",
+   "title": "5 Trader Joe's Dinners I'm Obsessed With Right Now 🤤",
+   "caption": "💾 SAVE this for the next time you're about to order takeout 😭🍔\n\n1. Sticky Chicken Loaded Fries\n2. One-Pan Smoky Beef Orzo\n3. Garlic Butter Halloumi Couscous\n4. Garlic Parmesan Chicken Flatbreads\n5. Creamy Tomato Potato Bake\n\nWhat would you add to number 3? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#traderjoes #traderjoesfinds #traderjoeshaul #budgetmeals #easydinner #dinnerideas #measy #comfortfood #cozydinner",
+   "files": [
+    "card:sticky-chicken-loaded-fries-1",
+    "card:one-pan-smoky-beef-orzo-2",
+    "card:garlic-butter-halloumi-couscous-1",
+    "card:garlic-parmesan-chicken-flatbreads-1",
+    "card:creamy-tomato-potato-bake-2"
+   ],
+   "groups": [
+    "sticky-chicken-loaded-fries",
+    "one-pan-smoky-beef-orzo",
+    "garlic-butter-halloumi-couscous",
+    "garlic-parmesan-chicken-flatbreads",
+    "creamy-tomato-potato-bake"
+   ],
+   "dishes": [
+    "Sticky Chicken Loaded Fries",
+    "One-Pan Smoky Beef Orzo",
+    "Garlic Butter Halloumi Couscous",
+    "Garlic Parmesan Chicken Flatbreads",
+    "Creamy Tomato Potato Bake"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view from the corner of the parking lot",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    620,
+    852
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "traderjoes",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "plan-today",
+    "label": "cosy comfort food",
+    "angle_text": "sort tonight's dinner before you even get to work"
+   },
+   "question": "What would you add to number 3? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-26T05:51:44+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7723496252750579734",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-26T06:30:27+00:00"
   }
  ]
 }

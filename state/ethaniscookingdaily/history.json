@@ -14590,6 +14590,78 @@
    "publish_id": "p_inbox_url~v2.7723272145233119254",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-25T16:00:45+00:00"
+  },
+  {
+   "date": "2026-12-26",
+   "hook": "5 Aldi Dinners for When You're Too Tired to Think 😴",
+   "subline": "",
+   "title": "5 Aldi Dinners for When You're Too Tired to Think 😴",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Sweet Chilli Chicken Noodles\n2. Crispy Sweet Chilli Chicken Noodles\n3. Honey Soy Sausage Noodle Bowls\n4. Honey Chilli Chicken Noodles\n5. Honey Soy Beef Noodles\n\nWhich one would you add to your shop this week? 🛒\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #noodles #stirfry",
+   "files": [
+    "card:sweet-chilli-chicken-noodles-1",
+    "card:crispy-sweet-chilli-chicken-noodles-2",
+    "card:honey-soy-sausage-noodle-bowls-1",
+    "card:honey-chilli-chicken-noodles-1",
+    "card:honey-soy-beef-noodles-1"
+   ],
+   "groups": [
+    "sweet-chilli-chicken-noodles",
+    "crispy-sweet-chilli-chicken-noodles",
+    "honey-soy-sausage-noodle-bowls",
+    "honey-chilli-chicken-noodles",
+    "honey-soy-beef-noodles"
+   ],
+   "dishes": [
+    "Sweet Chilli Chicken Noodles",
+    "Crispy Sweet Chilli Chicken Noodles",
+    "Honey Soy Sausage Noodle Bowls",
+    "Honey Chilli Chicken Noodles",
+    "Honey Soy Beef Noodles"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    356,
+    852
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "noodles",
+    "angle": "no-idea",
+    "label": "noodle dinners",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one would you add to your shop this week? 🛒",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-26T05:52:27+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-26-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7723496252750743574",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-26T06:30:41+00:00"
   }
  ]
 }

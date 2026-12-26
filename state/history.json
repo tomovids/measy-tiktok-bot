@@ -20122,6 +20122,78 @@
    "publish_id": "p_inbox_url~v2.7723272051355633686",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-25T16:00:15+00:00"
+  },
+  {
+   "date": "2026-12-26",
+   "hook": "5 Tesco Dinners for Feeding the Whole Family 🙌",
+   "subline": "",
+   "title": "5 Tesco Dinners for Feeding the Whole Family 🙌",
+   "caption": "💾 SAVE this for the next time you're about to order a takeaway 😭🍔\n\n1. BBQ Sausage Loaded Potatoes\n2. Garlic Butter Sausage & Veggie Skillet\n3. Cheesy Cajun Sausage Gnocchi\n4. Creamy Garlic Sausage Pasta\n5. Sticky Teriyaki Sausage Rice Bowls\n\nWhich one would you add to your shop this week? 🛒\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#tesco #tescouk #tescofinds #budgetmeals #easydinner #ukfood #measy #sausagerecipes #comfortfood",
+   "files": [
+    "card:bbq-sausage-loaded-potatoes-1",
+    "card:garlic-butter-sausage-veggie-skillet-2",
+    "card:cheesy-cajun-sausage-gnocchi-1",
+    "card:creamy-garlic-sausage-pasta-1",
+    "card:sticky-teriyaki-sausage-rice-bowls-2"
+   ],
+   "groups": [
+    "bbq-sausage-loaded-potatoes",
+    "garlic-butter-sausage-veggie-skillet",
+    "cheesy-cajun-sausage-gnocchi",
+    "creamy-garlic-sausage-pasta",
+    "sticky-teriyaki-sausage-rice-bowls"
+   ],
+   "dishes": [
+    "BBQ Sausage Loaded Potatoes",
+    "Garlic Butter Sausage & Veggie Skillet",
+    "Cheesy Cajun Sausage Gnocchi",
+    "Creamy Garlic Sausage Pasta",
+    "Sticky Teriyaki Sausage Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    504,
+    616
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "tesco",
+   "brief": null,
+   "theme": {
+    "collection": "sausage",
+    "angle": "no-idea",
+    "label": "sausage dinners",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one would you add to your shop this week? 🛒",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-26T05:51:01+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-26-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7723495828874283030",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-26T06:30:14+00:00"
   }
  ]
 }
