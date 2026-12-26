@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 102,
+ "scored_posts": 104,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -11,9 +11,9 @@
     "avg_ratio": 1.47
    },
    "under-2": {
-    "mult": 1.34,
-    "posts": 2,
-    "avg_ratio": 1.85
+    "mult": 1.38,
+    "posts": 3,
+    "avg_ratio": 1.77
    },
    "cheesy": {
     "mult": 1.48,
@@ -81,9 +81,9 @@
     "avg_ratio": 1.51
    },
    "comfort": {
-    "mult": 1.42,
-    "posts": 6,
-    "avg_ratio": 1.63
+    "mult": 1.79,
+    "posts": 7,
+    "avg_ratio": 2.13
    },
    "veggie": {
     "mult": 1.13,
@@ -128,9 +128,9 @@
     "avg_ratio": 1.55
    },
    "payday": {
-    "mult": 1.38,
-    "posts": 7,
-    "avg_ratio": 1.55
+    "mult": 1.4,
+    "posts": 8,
+    "avg_ratio": 1.56
    },
    "no-idea": {
     "mult": 1.21,
@@ -173,9 +173,9 @@
     "avg_ratio": 1.59
    },
    "cosy": {
-    "mult": 1.49,
-    "posts": 10,
-    "avg_ratio": 1.63
+    "mult": 1.75,
+    "posts": 11,
+    "avg_ratio": 1.95
    },
    "taste-cheap": {
     "mult": 1.44,
@@ -538,6 +538,16 @@
     "mult": 0.98,
     "posts": 1,
     "avg_ratio": 0.9
+   },
+   "new-chicken-kiev-pasta-5f9df": {
+    "mult": 2.0,
+    "posts": 1,
+    "avg_ratio": 5.14
+   },
+   "new-sausage-bean-cheese-melts-323df": {
+    "mult": 1.15,
+    "posts": 1,
+    "avg_ratio": 1.62
    }
   },
   "store": {
@@ -552,9 +562,9 @@
     "avg_ratio": 1.31
    },
    "lidl": {
-    "mult": 1.42,
-    "posts": 17,
-    "avg_ratio": 1.5
+    "mult": 1.6,
+    "posts": 18,
+    "avg_ratio": 1.7
    },
    "tesco": {
     "mult": 1.23,
@@ -562,13 +572,19 @@
     "avg_ratio": 1.3
    },
    "aldi": {
-    "mult": 1.41,
-    "posts": 50,
+    "mult": 1.42,
+    "posts": 51,
     "avg_ratio": 1.44
    }
   }
  },
  "top_hooks": [
+  {
+   "hook": "5 Lidl comfort dinners for cold, can't-be-bothered nights 😩",
+   "subline": "Cosy tea, sorted 🙌",
+   "views": 4228,
+   "store": "lidl"
+  },
   {
    "hook": "Too tired for a takeaway? 5 Aldi fakeaways 😩💸",
    "subline": "All the flavour, no delivery faff 🙌",
@@ -598,12 +614,6 @@
    "subline": "No faff, just dinner and less stress 😋",
    "views": 2571,
    "store": "lidl"
-  },
-  {
-   "hook": "5 Aldi loaded dinners when you CANNOT be bothered 😭🍝",
-   "subline": "Properly loaded, barely any effort 😋",
-   "views": 2334,
-   "store": "aldi"
   }
  ]
 }
