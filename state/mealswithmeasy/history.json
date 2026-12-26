@@ -14772,6 +14772,78 @@
    "publish_id": "p_inbox_url~v2.7723496252750579734",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-26T06:30:27+00:00"
+  },
+  {
+   "date": "2026-12-26",
+   "hook": "5 Aldi Meals for When You Have NO Idea What to Cook This Week 😭🛒",
+   "subline": "",
+   "title": "5 Aldi Meals for When You Have NO Idea What to Cook This Week 😭🛒",
+   "caption": "💾 SAVE this for your next Aldi run 🛒\n\n1. Loaded BBQ Beef Nachos\n2. Cheesy Beef & Pepper Stuffed Flatbreads\n3. Cheesy Taco Rice Skillet\n4. Cheesy Taco Quesadillas\n5. Sticky Hoisin Beef Flatbreads\n\nRate these out of 10 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldifinds #aldiusa #budgetmeals #easydinner #dinnerideas #measy #groundbeefrecipes #beefrecipes",
+   "files": [
+    "card:loaded-bbq-beef-nachos-1",
+    "card:cheesy-beef-pepper-stuffed-flatbreads-1",
+    "card:cheesy-taco-rice-skillet-2",
+    "card:cheesy-taco-quesadillas-2",
+    "card:sticky-hoisin-beef-flatbreads-2"
+   ],
+   "groups": [
+    "loaded-bbq-beef-nachos",
+    "cheesy-beef-pepper-stuffed-flatbreads",
+    "cheesy-taco-rice-skillet",
+    "cheesy-taco-quesadillas",
+    "sticky-hoisin-beef-flatbreads"
+   ],
+   "dishes": [
+    "Loaded BBQ Beef Nachos",
+    "Cheesy Beef & Pepper Stuffed Flatbreads",
+    "Cheesy Taco Rice Skillet",
+    "Cheesy Taco Quesadillas",
+    "Sticky Hoisin Beef Flatbreads"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, straight-on view from across the parking lot, symmetrical",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    668,
+    992
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldius",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "saturday",
+    "label": "beef mince and beef dinners",
+    "angle_text": "Saturday night in, better than going out"
+   },
+   "question": "Rate these out of 10 👀",
+   "tuned": false,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-26T11:21:47+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-26-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7723581327249770518",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-26T12:00:26+00:00"
   }
  ]
 }
