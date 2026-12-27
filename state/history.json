@@ -20410,6 +20410,78 @@
    "publish_id": "p_inbox_url~v2.7723867086853769238",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-27T06:30:14+00:00"
+  },
+  {
+   "date": "2026-12-27",
+   "hook": "5 Aldi Dinners for a Cosy Night In 🫶",
+   "subline": "",
+   "title": "5 Aldi Dinners for a Cosy Night In 🫶",
+   "caption": "💾 SAVE this for the next time you're about to order a takeaway 😭🍔\n\n1. Creamy Garlic Chicken Gnocchi\n2. Creamy Tomato Pasta\n3. Creamy Tuscan Chicken Pasta\n4. One-Pan Tomato Chicken Orzo\n5. One-Pan Smoky Beef Orzo\n\nWhat would you add to number 3? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:creamy-garlic-chicken-gnocchi-2",
+    "card:creamy-tomato-pasta-2",
+    "card:creamy-tuscan-chicken-pasta-2",
+    "card:one-pan-tomato-chicken-orzo-1",
+    "card:one-pan-smoky-beef-orzo-1"
+   ],
+   "groups": [
+    "creamy-garlic-chicken-gnocchi",
+    "creamy-tomato-pasta",
+    "creamy-tuscan-chicken-pasta",
+    "one-pan-tomato-chicken-orzo",
+    "one-pan-smoky-beef-orzo"
+   ],
+   "dishes": [
+    "Creamy Garlic Chicken Gnocchi",
+    "Creamy Tomato Pasta",
+    "Creamy Tuscan Chicken Pasta",
+    "One-Pan Tomato Chicken Orzo",
+    "One-Pan Smoky Beef Orzo"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view close to the store front, the sign large and sharp",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    528,
+    1064
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "pasta",
+    "angle": "tonight",
+    "label": "pasta dinners",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "What would you add to number 3? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-27T11:21:03+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7723952375454648342",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-27T12:00:15+00:00"
   }
  ]
 }

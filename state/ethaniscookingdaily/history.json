@@ -14878,6 +14878,78 @@
    "publish_id": "p_inbox_url~v2.7723867327506434070",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-27T06:30:45+00:00"
+  },
+  {
+   "date": "2026-12-27",
+   "hook": "5 Aldi Dinners for When You're Sick of Pasta Bake 😩",
+   "subline": "",
+   "title": "5 Aldi Dinners for When You're Sick of Pasta Bake 😩",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to cook 😭⏰\n\n1. Buffalo Chicken Quesadillas\n2. Garlic-Butter Chicken Flatbreads\n3. Sticky BBQ Chicken Rice Bowls\n4. Cheesy Buffalo Chicken Potato Skins\n5. Creamy Harissa Chicken Couscous\n\nWhich one would you add to your shop this week? 🛒\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #chickenrecipes #chickendinner",
+   "files": [
+    "card:buffalo-chicken-quesadillas-2",
+    "card:garlic-butter-chicken-flatbreads-2",
+    "card:sticky-bbq-chicken-rice-bowls-2",
+    "card:cheesy-buffalo-chicken-potato-skins-2",
+    "card:creamy-harissa-chicken-couscous-2"
+   ],
+   "groups": [
+    "buffalo-chicken-quesadillas",
+    "garlic-butter-chicken-flatbreads",
+    "sticky-bbq-chicken-rice-bowls",
+    "cheesy-buffalo-chicken-potato-skins",
+    "creamy-harissa-chicken-couscous"
+   ],
+   "dishes": [
+    "Buffalo Chicken Quesadillas",
+    "Garlic-Butter Chicken Flatbreads",
+    "Sticky BBQ Chicken Rice Bowls",
+    "Cheesy Buffalo Chicken Potato Skins",
+    "Creamy Harissa Chicken Couscous"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    340,
+    700
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "chicken",
+    "angle": "students",
+    "label": "chicken dinners",
+    "angle_text": "students / first flat / living alone on a budget"
+   },
+   "question": "Which one would you add to your shop this week? 🛒",
+   "tuned": false,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-27T11:22:33+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7723952455415777302",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-27T12:00:45+00:00"
   }
  ]
 }
