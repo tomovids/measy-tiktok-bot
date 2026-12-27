@@ -20482,6 +20482,78 @@
    "publish_id": "p_inbox_url~v2.7723952375454648342",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-27T12:00:15+00:00"
+  },
+  {
+   "date": "2026-12-27",
+   "hook": "5 Aldi Dinners to Screenshot for Later 👇",
+   "subline": "",
+   "title": "5 Aldi Dinners to Screenshot for Later 👇",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to cook 😭⏰\n\n1. Cheesy Beef Taco Pasta\n2. Creamy Sun-Dried Tomato Chicken Orzo\n3. Cheesy Cajun Sausage Gnocchi\n4. Creamy Garlic Chicken Orzo\n5. Creamy Garlic Sausage Pasta\n\nWhich one would you add to your shop this week? 🛒\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:cheesy-beef-taco-pasta-1",
+    "card:creamy-sun-dried-tomato-chicken-orzo-2",
+    "card:cheesy-cajun-sausage-gnocchi-2",
+    "card:creamy-garlic-chicken-orzo-2",
+    "card:creamy-garlic-sausage-pasta-2"
+   ],
+   "groups": [
+    "cheesy-beef-taco-pasta",
+    "creamy-sun-dried-tomato-chicken-orzo",
+    "cheesy-cajun-sausage-gnocchi",
+    "creamy-garlic-chicken-orzo",
+    "creamy-garlic-sausage-pasta"
+   ],
+   "dishes": [
+    "Cheesy Beef Taco Pasta",
+    "Creamy Sun-Dried Tomato Chicken Orzo",
+    "Cheesy Cajun Sausage Gnocchi",
+    "Creamy Garlic Chicken Orzo",
+    "Creamy Garlic Sausage Pasta"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    528,
+    1064
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "italian",
+    "angle": "save",
+    "label": "Italian-style dinners (pasta, gnocchi, orzo)",
+    "angle_text": "save these for your next {store} shop"
+   },
+   "question": "Which one would you add to your shop this week? 🛒",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-27T15:21:15+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724014215964067862",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-27T16:00:13+00:00"
   }
  ]
 }

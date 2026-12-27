@@ -14950,6 +14950,78 @@
    "publish_id": "p_inbox_url~v2.7723952455415777302",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-27T12:00:45+00:00"
+  },
+  {
+   "date": "2026-12-27",
+   "hook": "5 Aldi Dinners for When You're Too Tired to Think 😴",
+   "subline": "",
+   "title": "5 Aldi Dinners for When You're Too Tired to Think 😴",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Cheesy Taco Quesadillas\n2. Cheesy Tomato Pasta\n3. Creamy Lemon Chicken Orzo\n4. Garlic Butter Chicken & Rice\n5. Cheesy Taco Rice Skillet\n\nWhat would you add to number 3? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #comfortfood #cosydinner",
+   "files": [
+    "card:cheesy-taco-quesadillas-2",
+    "card:cheesy-tomato-pasta-2",
+    "card:creamy-lemon-chicken-orzo-2",
+    "card:garlic-butter-chicken-and-rice-1",
+    "card:cheesy-taco-rice-skillet-1"
+   ],
+   "groups": [
+    "cheesy-taco-quesadillas",
+    "cheesy-tomato-pasta",
+    "creamy-lemon-chicken-orzo",
+    "garlic-butter-chicken-and-rice",
+    "cheesy-taco-rice-skillet"
+   ],
+   "dishes": [
+    "Cheesy Taco Quesadillas",
+    "Cheesy Tomato Pasta",
+    "Creamy Lemon Chicken Orzo",
+    "Garlic Butter Chicken & Rice",
+    "Cheesy Taco Rice Skillet"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    340,
+    700
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "payday",
+    "label": "cosy comfort food",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "What would you add to number 3? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-27T15:22:43+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724014278428313622",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-27T16:00:38+00:00"
   }
  ]
 }
