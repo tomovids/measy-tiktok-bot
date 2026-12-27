@@ -14806,6 +14806,78 @@
    "publish_id": "p_inbox_url~v2.7723643240347748374",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-26T16:00:45+00:00"
+  },
+  {
+   "date": "2026-12-27",
+   "hook": "5 Aldi Dinners That Make You Look Like You Can Cook 😂",
+   "subline": "",
+   "title": "5 Aldi Dinners That Make You Look Like You Can Cook 😂",
+   "caption": "💾 SAVE this for when you CANNOT be bothered to cook 😭⏰\n\n1. Hot Honey Chicken Flatbread Pizzas\n2. Creamy Peri-Peri Chicken Pasta\n3. Chilli Beef Noodles\n4. Crispy Beef Burrito Bowls\n5. Garlic Butter Flatbreads\n\nWhat would you add to number 3? 👇\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:hot-honey-chicken-flatbread-pizzas-2",
+    "card:creamy-peri-peri-chicken-pasta-2",
+    "card:chilli-beef-noodles-2",
+    "card:crispy-beef-burrito-bowls-1",
+    "card:garlic-butter-flatbreads-1"
+   ],
+   "groups": [
+    "hot-honey-chicken-flatbread-pizzas",
+    "creamy-peri-peri-chicken-pasta",
+    "chilli-beef-noodles",
+    "crispy-beef-burrito-bowls",
+    "garlic-butter-flatbreads"
+   ],
+   "dishes": [
+    "Hot Honey Chicken Flatbread Pizzas",
+    "Creamy Peri-Peri Chicken Pasta",
+    "Chilli Beef Noodles",
+    "Crispy Beef Burrito Bowls",
+    "Garlic Butter Flatbreads"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    340,
+    700
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "cosy",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "What would you add to number 3? 👇",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-27T05:52:38+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-27-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7723867327506434070",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-27T06:30:45+00:00"
   }
  ]
 }

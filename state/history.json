@@ -20338,6 +20338,78 @@
    "publish_id": "p_inbox_url~v2.7723643138065614851",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-26T16:00:16+00:00"
+  },
+  {
+   "date": "2026-12-27",
+   "hook": "5 Tesco Dinners Worth Skipping the Takeaway For 🔥",
+   "subline": "",
+   "title": "5 Tesco Dinners Worth Skipping the Takeaway For 🔥",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Sticky Garlic Beef Loaded Fries\n2. Cheesy BBQ Loaded Potatoes\n3. Sticky Maple Sausage Traybake\n4. Cheesy BBQ Pulled Chicken Nachos\n5. Loaded Taco Jacket Potato\n\nWhich one would you add to your shop this week? 🛒\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#tesco #tescouk #tescofinds #budgetmeals #easydinner #ukfood #measy #loadedfries #fakeaway",
+   "files": [
+    "card:sticky-garlic-beef-loaded-fries-2",
+    "card:cheesy-bbq-loaded-potatoes-1",
+    "card:sticky-maple-sausage-traybake-1",
+    "card:cheesy-bbq-pulled-chicken-nachos-2",
+    "card:loaded-taco-jacket-potato-1"
+   ],
+   "groups": [
+    "sticky-garlic-beef-loaded-fries",
+    "cheesy-bbq-loaded-potatoes",
+    "sticky-maple-sausage-traybake",
+    "cheesy-bbq-pulled-chicken-nachos",
+    "loaded-taco-jacket-potato"
+   ],
+   "dishes": [
+    "Sticky Garlic Beef Loaded Fries",
+    "Cheesy BBQ Loaded Potatoes",
+    "Sticky Maple Sausage Traybake",
+    "Cheesy BBQ Pulled Chicken Nachos",
+    "Loaded Taco Jacket Potato"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "fallback",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "spare",
+   "image_model": "",
+   "sign": [
+    592,
+    724
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "tesco",
+   "brief": null,
+   "theme": {
+    "collection": "loaded",
+    "angle": "payday",
+    "label": "loaded dinners (loaded fries, potatoes, nachos)",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Which one would you add to your shop this week? 🛒",
+   "tuned": true,
+   "fresh_dishes": false,
+   "hook_score": null,
+   "hook_candidates": [],
+   "built_at": "2026-12-27T05:51:09+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-27-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7723867086853769238",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-27T06:30:14+00:00"
   }
  ]
 }
