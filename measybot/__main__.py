@@ -21,7 +21,7 @@ from .config import ConfigError, load_config, load_dotenv, secret
 from .history import SENT, History
 from .openai_api import OpenAI, OpenAIError, Writer
 from .picker import usable
-from .pipeline import build_post, send_post
+from .pipeline import HeldPost, build_post, send_post
 from .tiktok import TikTok, TikTokError
 
 
@@ -97,21 +97,39 @@ def cmd_build(args, base_cfg) -> int:
     GitHub runs the schedule far less often than asked (sometimes hours apart), so one run catches
     up on everything that's due, including yesterday's missing drafts before today's first one."""
     github_output(built="false")
-    built, errors = [], 0
+    built, errors, held = [], 0, []
     # every account's history, kept in memory: drafts built in this run count straight away, so
     # the next draft (this account's or another's) doesn't repeat their dishes or hooks
     hists = {a.id: History.load(a.state_dir / "history.json") for a in config.accounts(base_cfg)}
     for acct in selected_accounts(args, base_cfg):
         cfg = switch(acct, base_cfg)
         try:
-            built += build_due(args, cfg, acct, hists)
+            built += build_due(args, cfg, acct, hists, held)
         except (TikTokError, tokens.TokenError, OpenAIError, FileNotFoundError, ValueError) as e:
             log(f"ERROR building for {label(acct)}: {e}")
             errors += 1
     MANIFEST.write_text(json.dumps(built, indent=1) + "\n", encoding="utf-8")
     if built:
         github_output(built="true")
-    return 1 if errors and not built else 0
+    warned = alert_held(held) if held else False
+    # failing the run makes GitHub email the owner too; only when the alert is new, not every half hour
+    return 1 if (errors or warned) and not built else 0
+
+
+def alert_held(held: list[tuple[str, HeldPost]]) -> bool:
+    """One phone alert for every post held in this run, at most every 6 hours. True if it was sent."""
+    no_credit = any(e.no_credit for _, e in held)
+    title = "Posts on hold: OpenAI is out of credit" if no_credit else "Posts on hold: couldn't make new pictures"
+    who = ", ".join(dict.fromkeys(name for name, _ in held))
+    fix = ("Add credit at platform.openai.com/settings/organization/billing and the posts start again "
+           "on their own." if no_credit else "The bot keeps trying. If this carries on, ask Claude to check "
+           "the build log.")
+    if notify.sent_lately(title):
+        log("The phone alert about this already went out in the last 6 hours.")
+        return False
+    return notify.send(title, f"Nothing was sent for {who}: the bot won't reuse old photos, because TikTok "
+                       f"restricts them as unoriginal. {fix}\n\n{str(held[0][1])[:250]}",
+                       tags="warning", priority="high", log=log)
 
 
 INBOX_FULL_RETRY_MIN = 120
@@ -128,8 +146,11 @@ def inbox_full_wait(hist: History, now: datetime | None = None) -> int:
     return max(0, round(INBOX_FULL_RETRY_MIN - ago))
 
 
-def build_due(args, cfg: dict, acct: config.Account, hists: dict[str, History]) -> list[dict]:
-    """Every draft this account is due (or one extra test draft with --again)."""
+def build_due(args, cfg: dict, acct: config.Account, hists: dict[str, History],
+              held: list | None = None) -> list[dict]:
+    """Every draft this account is due (or one extra test draft with --again). A post that can't be made
+    from new pictures is left out and added to `held` (account, HeldPost); the next run tries it again."""
+    held = held if held is not None else []
     now = local_now(cfg)
     today = date.fromisoformat(args.date) if args.date else now.date()
     hist = hists[acct.id]
@@ -143,6 +164,10 @@ def build_due(args, cfg: dict, acct: config.Account, hists: dict[str, History]) 
         log(f"{who}: TikTok isn't connected yet (no {config.TOKEN_FILE.relative_to(config.ROOT).as_posix()}; "
             f"run `python -m measybot authorize --account {acct.id}`). Skipping.")
         return []
+
+    def hold(e: HeldPost) -> None:
+        log(f"::warning::{who}: post on hold, nothing sent. {e}")
+        held.append((who, e))
 
     def build(day: date, index: int, name: str) -> dict:
         log(f"\n== {who}: draft {index + 1} of {len(times)} for {day} ({slot_name(index, cfg)}) ==")
@@ -159,7 +184,11 @@ def build_due(args, cfg: dict, acct: config.Account, hists: dict[str, History]) 
         index = (args.slot - 1) if args.slot else min(done, len(times) - 1)
         index = max(0, min(index, len(times) - 1))
         log(f"{who}: extra test draft, it won't count as one of today's scheduled posts.")
-        return [build(today, index, f"{today.isoformat()}-{now:%H%M%S}")]
+        try:
+            return [build(today, index, f"{today.isoformat()}-{now:%H%M%S}")]
+        except HeldPost as e:
+            hold(e)
+            return []
 
     # Each draft arrives in the inbox AT its time: it's built [schedule] build_ahead_minutes before
     # (the cover and photos take a few minutes) and `send` holds it back until the time.
@@ -198,7 +227,11 @@ def build_due(args, cfg: dict, acct: config.Account, hists: dict[str, History]) 
                 log(f"{who}: TikTok said too many drafts are waiting in the inbox; trying again in about "
                     f"{wait} minutes (post or delete the drafts in TikTok to free a space).")
                 return out
-            out.append(build(day, done, f"{day.isoformat()}-{done + 1}"))
+            try:
+                out.append(build(day, done, f"{day.isoformat()}-{done + 1}"))
+            except HeldPost as e:       # keep what was already built; the next run tries this one again
+                hold(e)
+                return out
     if not out:
         done = hist.count_on(today)
         if done >= len(times):

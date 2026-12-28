@@ -179,7 +179,8 @@ max_width = 0.88
 # the full recipe in the Measy app; "full" = only the recipe slide.
 style = "viral"
 # Every post gets 5 brand-new dishes, each with a new AI photo (fresh.py), so no picture is ever posted
-# twice: TikTok hides reused pictures as "unoriginal content". About 25-30c a post in photos. false =
+# twice: TikTok hides reused pictures as "unoriginal content". About 25-30c a post in photos. If they
+# can't be made (e.g. OpenAI is out of credit) the post is held and you get a phone alert. false =
 # pick from the recipe library (its 140 photos get reused).
 fresh_dishes = true
 # The AI food photo on each recipe card (made once per dish, kept in images/photos/).

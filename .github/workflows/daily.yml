@@ -66,6 +66,7 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # the "posts on hold" alert is sent from this step
 
       - name: Pack the slides for the next job
         if: steps.build.outputs.built == 'true'

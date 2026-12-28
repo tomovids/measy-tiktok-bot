@@ -21,6 +21,12 @@ class OpenAIError(Exception):
         self.body = body
 
     @property
+    def no_credit(self) -> bool:
+        """The OpenAI account has run out of credit: nothing works until the owner adds some."""
+        b = self.body.lower()
+        return any(w in b for w in ("insufficient_quota", "no credits remaining", "billing_hard_limit"))
+
+    @property
     def is_model_problem(self) -> bool:
         b = self.body.lower()
         return self.status in (400, 403, 404) and ("model" in b or "not found" in b)
@@ -58,7 +64,7 @@ class OpenAI:
                     return r.json()
                 last = OpenAIError(f"{name} {path} failed ({r.status_code}): {r.text[:500]}",
                                    r.status_code, r.text)
-                if r.status_code not in RETRY_STATUS:
+                if r.status_code not in RETRY_STATUS or last.no_credit:
                     raise last
             if attempt < self.retries - 1:
                 self.sleep([3, 10, 30][min(attempt, 2)])

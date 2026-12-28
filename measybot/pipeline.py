@@ -6,11 +6,23 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import briefs, catalogue, cover, fresh, notify, stage, stats, stores, tags, themes, tokens, tuning, writer
+from . import briefs, catalogue, cover, fresh, stage, stats, stores, tags, themes, tokens, tuning, writer
 from .history import History
 from .openai_api import OpenAI, OpenAIError
 from .picker import pick
 from .tiktok import TikTok, TikTokError, wait_for_urls
+
+
+class HeldPost(Exception):
+    """The post can't be made from new pictures, so it isn't made at all. Reused library photos and
+    covers are what TikTok marks "unoriginal" and ineligible for the For You feed (Nov and Dec 2026)."""
+    def __init__(self, reason: str, no_credit: bool = False):
+        super().__init__(reason)
+        self.no_credit = no_credit
+
+
+def _held(what: str, e: Exception) -> HeldPost:
+    return HeldPost(f"{what} failed ({type(e).__name__}: {str(e)[:300]})", getattr(e, "no_credit", False))
 
 
 def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | None,
@@ -18,7 +30,10 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
                log=print, extra: bool = False, slot: str = "morning", index: int = 0,
                others: list[History] | None = None) -> dict:
     """`others`: the other accounts' histories, so this account avoids the dishes they posted
-    today or yesterday and anything close to their recent hooks."""
+    today or yesterday and anything close to their recent hooks.
+
+    With [cards] fresh_dishes on, raises HeldPost when the new dishes, their photos or the cover can't
+    be made: a post never falls back to pictures that were posted before."""
     acct = cfg.get("account", {})
     seed = f"{day}/{slot}" + ("" if acct.get("primary", True) else f"/{acct.get('id')}") + ("/extra" if extra else "")
     avoid: dict[str, int] = {}          # dish -> days since another account posted it
@@ -58,13 +73,8 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
             recipes = fresh.make(ai, cfg, f"5 {store.name} {theme.label}", store,
                                  fresh.posted_dishes([hist, *(others or [])]), seed, log, loved=loved,
                                  brief=brief.for_dishes() if brief else "")
-        except Exception as e:      # never lose a post over it: the library is always there
-            log(f"New dishes failed ({type(e).__name__}: {e}); using the recipe library instead.")
-            # library photos have been posted before: TikTok can flag the post as unoriginal
-            notify.send("New dishes FAILED: this post reuses library photos",
-                        f"{type(e).__name__}: {str(e)[:250]}\n\nThe draft still goes out, but it reuses "
-                        "dish photos already posted, which TikTok can mark ineligible / unoriginal. "
-                        "Ask Claude to check the build log.", tags="warning", priority="high", log=log)
+        except Exception as e:      # the library's photos have been posted before: hold the post
+            raise _held("Making new dishes", e) from e
     if recipes is None:
         recipes = pick(catalogue.load_recipes(), hist, day, cfg, random.Random(f"{seed}/picker"),
                        allowed=theme.groups, caps_off=theme.caps_off, lead=lead, avoid=avoid)
@@ -79,7 +89,8 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
     caption = writer.caption(words, recipes, cfg, theme, random.Random(f"{seed}/caption"), store)
     words.scene = cover.pick_scene(cfg, random.Random(f"{seed}/scene"))
 
-    background, model, source = _background(day, words.scene, cfg, ai if ai_image else None, log, store)
+    background, model, source = _background(day, words.scene, cfg, ai if ai_image else None, log, store,
+                                            reuse=not cfg["cards"].get("fresh_dishes"))
     if source == "generated" and keep_spares:
         cover.keep_background(background, day, store=store.id)
     sign = cover.find_sign(background, store.id) if source != "placeholder" else None
@@ -117,7 +128,7 @@ def _shop_slide(recipes, store, log):
         return None
 
 
-def _background(day: date, scene: str, cfg: dict, ai: OpenAI | None, log, store=None):
+def _background(day: date, scene: str, cfg: dict, ai: OpenAI | None, log, store=None, reuse: bool = True):
     if ai is None:
         return cover.placeholder_background(day.isoformat()), "", "placeholder"
     try:
@@ -125,6 +136,8 @@ def _background(day: date, scene: str, cfg: dict, ai: OpenAI | None, log, store=
         log(f"Cover background generated with {model}")
         return img, model, "generated"
     except OpenAIError as e:
+        if not reuse:
+            raise _held("Making a new cover", e) from e
         spare = cover.spare_background(random.Random(f"{day}/spare"), store=store.id if store else "aldi")
         if spare is None:
             raise
