@@ -69,7 +69,7 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
     recipes = None
     if cfg["cards"].get("fresh_dishes") and ai is not None and ai_image:
         try:
-            loved = [d for w in stats.winners(stats.load()) for d in w["dishes"]]
+            loved = [d for w in stats.winners(stats.load(), skip_stores=stores.foreign()) for d in w["dishes"]]
             recipes = fresh.make(ai, cfg, f"5 {store.name} {theme.label}", store,
                                  fresh.posted_dishes([hist, *(others or [])]), seed, log, loved=loved,
                                  brief=brief.for_dishes() if brief else "")

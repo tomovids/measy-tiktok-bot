@@ -195,14 +195,16 @@ def caption_dishes(text: str) -> list[str]:
     return out
 
 
-def winners(st: dict, n: int = 10, days: int = 180, now: datetime | None = None) -> list[dict]:
+def winners(st: dict, n: int = 10, days: int = 180, now: datetime | None = None,
+            skip_stores: set[str] | frozenset = frozenset()) -> list[dict]:
     """The most-viewed posts of the last `days`, whoever made them (the hand-made posts from before
     the bot, with up to 2M views, and the uploader's count too): {"views", "hook", "subline",
     "dishes", "bot"}. A hand-made post's hook is the "5 ... dinners" line of its caption (None if it
-    has none)."""
+    has none). Bot posts about `skip_stores` are left out."""
     now = now or datetime.now(timezone.utc)
     cutoff = (now - timedelta(days=days)).isoformat()
-    vids = [v for v in st.get("videos", {}).values() if (v.get("posted") or "") >= cutoff and v.get("latest")]
+    vids = [v for v in st.get("videos", {}).values() if (v.get("posted") or "") >= cutoff and v.get("latest")
+            and (v.get("post") or {}).get("store") not in skip_stores]
     out = []
     for v in sorted(vids, key=lambda v: -v["latest"]["views"])[:n]:
         p = v.get("post")

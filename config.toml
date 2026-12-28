@@ -263,12 +263,11 @@ name = "Measy"
 id = "mealswithmeasy"
 name = "Meals with Measy"
 handle = "@mealswithmeasy"
-region = "us"
-# US audience, but drafts arrive on UK time like the other accounts: 06:30, 12:00 and 16:00 UK.
-timezone = "Europe/London"
+# UK Aldi only since 2026-12-28 (it was the US account: Walmart, Aldi US and Trader Joe's; Aldi got
+# about twice Trader Joe's views). No [[accounts]] uses region = "us" now; its settings are kept below.
 post_times = ["06:30", "12:00", "16:00"]
-store_plan = ["smart"]
-stores = ["walmart", "aldius", "traderjoes"]
+store_plan = ["aldi"]
+stores = ["aldi"]
 
 [[accounts]]
 id = "ethaniscookingdaily"

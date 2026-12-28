@@ -246,12 +246,15 @@ def load_examples(path: Path | None = None) -> list[tuple[int, str, str]]:
         out.append((views, parts[1], parts[2] if len(parts) > 2 else ""))
     # the bot's own best posts (from the TikTok stats) join the examples, and so do the account's
     # most-viewed recent posts, hand-made ones included (their caption's "5 ... dinners" line)
-    from . import stats
+    # (not the ones about another country's stores: see stores.foreign)
+    from . import stats, stores
     from .tuning import load as load_tuning
+    away = stores.foreign()
     seen = {normalise(h) for _, h, _ in out}
     recent = [{"hook": w["hook"], "subline": w["subline"], "views": w["views"]}
-              for w in stats.winners(stats.load()) if w["hook"]]
-    for t in load_tuning().get("top_hooks", []) + recent:
+              for w in stats.winners(stats.load(), skip_stores=away) if w["hook"]]
+    top = [t for t in load_tuning().get("top_hooks", []) if t.get("store") not in away]
+    for t in top + recent:
         if normalise(t["hook"]) not in seen:
             out.append((int(t.get("views", 0)), t["hook"], t.get("subline", "")))
             seen.add(normalise(t["hook"]))

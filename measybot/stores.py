@@ -11,6 +11,7 @@ from __future__ import annotations
 import random
 from dataclasses import dataclass, field
 
+from . import config
 from .history import History
 
 
@@ -45,6 +46,12 @@ def load(cfg: dict) -> list[Store]:
 def default() -> Store:
     return Store("aldi", "Aldi", "the blue Aldi logo sign with its yellow, orange and red border",
                  ["aldi"], ["#aldi", "#aldiuk", "#aldidinners"], True, 1.0)
+
+
+def foreign() -> set[str]:
+    """Ids of the stores outside the current account's region. An account that changed region (Meals with
+    Measy, US to UK) mustn't learn wording or dishes from its old posts."""
+    return {s["id"] for s in config.load_config().get("stores", []) if s.get("region", "uk") != config.REGION}
 
 
 def by_id(cfg: dict, store_id: str) -> Store:

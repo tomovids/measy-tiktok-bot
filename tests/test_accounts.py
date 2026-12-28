@@ -15,6 +15,35 @@ def restore_account():
     config.use_account(config.accounts({})[0])
 
 
+@pytest.fixture
+def us_cfg(cfg):
+    """No account is American any more, but region = "us" still has to work for one that is."""
+    row = next(a for a in cfg["accounts"] if a["id"] == "mealswithmeasy")
+    row.update(region="us", timezone="Europe/London", store_plan=["smart"],
+               stores=["walmart", "aldius", "traderjoes"])
+    return cfg
+
+
+def test_meals_with_measy_is_uk_aldi_only(cfg, restore_account):
+    """The user stopped its US posts on 28 Dec 2026: Aldi did about twice Trader Joe's views."""
+    from measybot import writer
+    acct = config.get_account(cfg, "mealswithmeasy")
+    acfg = config.account_cfg(cfg, acct)
+    assert acfg["region"]["id"] == "uk" and acfg["region"]["currency"] == "£"
+    assert acfg["schedule"]["post_times"] == ["06:30", "12:00", "16:00"]
+    assert "#ukfood" in acfg["caption"]["hashtags"] and "UK" in acfg["cover"]["prompt"]
+    hist = History()
+    for i in range(12):         # even on days Measy and Ethan post Aldi, and several times in a row
+        s = stores.choose(hist, acfg, random.Random(i), i % 3, taken={"aldi"}, mults={"tesco": 2.0})
+        assert s.id == "aldi"
+        hist.add({"date": f"2026-12-{10 + i}", "store": s.id, "status": SENT})
+    # its old American hits don't teach the writer
+    config.use_account(acct)
+    assert stores.foreign() == {"walmart", "aldius", "traderjoes"}
+    hooks = " ".join(f"{h} {s}" for _, h, s in writer.load_examples()).lower()
+    assert "trader joe" not in hooks and "walmart" not in hooks and "grocery run" not in hooks
+
+
 def test_first_account_keeps_the_old_paths(cfg, restore_account):
     accts = config.accounts(cfg)
     assert [a.id for a in accts][:2] == ["measy", "mealswithmeasy"]
@@ -93,7 +122,8 @@ def test_avoids_the_other_accounts_dishes(cfg):
     assert not avoid & {r.group for r in second}
 
 
-def test_us_account(cfg):
+def test_us_account(us_cfg):
+    cfg = us_cfg
     acfg = config.account_cfg(cfg, config.get_account(cfg, "mealswithmeasy"))
     assert acfg["region"]["id"] == "us" and acfg["region"]["currency"] == "$"
     assert acfg["schedule"]["timezone"] == "Europe/London"          # drafts on UK time
@@ -107,7 +137,8 @@ def test_us_account(cfg):
         assert not ids & {"walmart", "aldius", "traderjoes"}
 
 
-def test_dollar_claims(cfg):
+def test_dollar_claims(us_cfg):
+    cfg = us_cfg
     from measybot import writer
     acfg = config.account_cfg(cfg, config.get_account(cfg, "mealswithmeasy"))
     facts = writer.Facts(total_gbp=31.2, max_serving_gbp=2.4, max_time=25)
@@ -135,13 +166,14 @@ def test_one_dashboard_for_every_account(cfg):
     from measybot import dashboard
     data = dashboard.build_all(cfg)
     assert [a["id"] for a in data["accounts"]] == ["measy", "mealswithmeasy", "ethaniscookingdaily"]
-    us = data["accounts"][1]
-    assert us["currency"] == "$" and us["region"] == "us"
-    assert us["drafts"]["times"] == ["06:30", "12:00", "16:00"]
+    mwm = data["accounts"][1]
+    assert mwm["currency"] == "£" and mwm["region"] == "uk"
+    assert mwm["drafts"]["times"] == ["06:30", "12:00", "16:00"]
     assert config.HISTORY_FILE == config.STATE / "history.json"      # back on the first account
 
 
-def test_us_cards_show_dollars(cfg, restore_account):
+def test_us_cards_show_dollars(us_cfg, restore_account):
+    cfg = us_cfg
     from measybot import card, library
     config.use_account(config.get_account(cfg, "mealswithmeasy"))
     lib = library.load()

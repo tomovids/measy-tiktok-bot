@@ -8,10 +8,8 @@ The recipe cards are the same for every store; the hook, the cover's store front
 and only Aldi posts make £ claims (the card prices are Aldi prices).
 
 Two more accounts get 2 drafts a day each:
-- **@mealswithmeasy** is the US account: Walmart, Aldi (US) and Trader Joe's in turn, at 06:30 and 16:00
-  UK time. Everything is American: the hooks and captions (takeout, groceries...), the hashtags, the
-  cover (a US store and parking lot) and the recipe cards (US ingredient names and units, °F, $ prices
-  at typical Walmart / Aldi US prices, from `data/recipe_library_us.json`). `[regions.us]` in config.toml.
+- **@mealswithmeasy** (UK): Aldi only, at 06:30, 12:00 and 16:00. Until 28 Dec 2026 it was a US account
+  (Walmart, Aldi US, Trader Joe's); `region = "us"` with `[regions.us]` in config.toml still works for an account.
 - **@ethaniscookingdaily** (UK): Aldi at 06:30, and at 16:00 a tester store (Tesco, Sainsbury's, Asda or
   Lidl in turn, never the one Measy tested that day).
 

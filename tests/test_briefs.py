@@ -56,6 +56,8 @@ def test_brief_goes_into_the_prompts():
 
 def test_store_names_are_matched_loosely():
     cfg = load_config()
+    next(a for a in cfg["accounts"] if a["id"] == "mealswithmeasy").update(
+        region="us", stores=["walmart", "aldius", "traderjoes"])       # an American account
     by = {a.id: a for a in accounts(cfg)}
     uk = load_stores(account_cfg(cfg, by["measy"]))
     us = load_stores(account_cfg(cfg, by["mealswithmeasy"]))
