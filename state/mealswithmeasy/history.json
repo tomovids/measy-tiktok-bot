@@ -15129,6 +15129,310 @@
    "publish_id": "p_inbox_url~v2.7724014249550530582",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-27T16:00:26+00:00"
+  },
+  {
+   "date": "2026-12-28",
+   "hook": "Full week of Aldi dinners for £17 — fakeaway cravings sorted 😋",
+   "subline": "",
+   "title": "Full week of Aldi dinners for £17 — fakeaway cravings sorted 😋",
+   "caption": "💾 SAVE this for the next time you're craving a takeaway but need your budget to stretch 😭🍜\n\n1. Sticky Lemon Chicken & Rice\n2. Salt & Pepper Pork Noodles\n3. Tandoori Chicken Burgers\n4. Beef Satay Loaded Wedges\n5. Halloumi Doner Loaded Chips\n\nWhich fakeaway are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:new-sticky-lemon-chicken-rice-83115-1",
+    "card:new-salt-pepper-pork-noodles-24cb2-1",
+    "card:new-tandoori-chicken-burgers-56278-1",
+    "card:new-beef-satay-loaded-wedges-1c20e-1",
+    "card:new-halloumi-doner-loaded-chips-408d4-1"
+   ],
+   "groups": [
+    "new-sticky-lemon-chicken-rice-83115",
+    "new-salt-pepper-pork-noodles-24cb2",
+    "new-tandoori-chicken-burgers-56278",
+    "new-beef-satay-loaded-wedges-1c20e",
+    "new-halloumi-doner-loaded-chips-408d4"
+   ],
+   "dishes": [
+    "Sticky Lemon Chicken & Rice",
+    "Salt & Pepper Pork Noodles",
+    "Tandoori Chicken Burgers",
+    "Beef Satay Loaded Wedges",
+    "Halloumi Doner Loaded Chips"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    200,
+    672
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "full-week",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which fakeaway are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.0,
+   "hook_candidates": [
+    {
+     "hook": "A full week of Aldi dinners for £17 — fakeaway till payday 😭💸",
+     "subline": "Five teas, one less thing to plan 😩",
+     "score": 6.5
+    },
+    {
+     "hook": "Full week of Aldi dinners for £17 — fakeaway cravings sorted 😋",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "Full week of Aldi dinners for £17 — fakeaways over takeaway 😏",
+     "subline": "The takeaway menu can wait 🍜",
+     "score": 6.0
+    },
+    {
+     "hook": "A full week of Aldi dinners for £17 — fakeaway feast at home 🔥",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "Full week of Aldi dinners for £17 — fakeaways, zero tea panic 🙌",
+     "subline": "Monday-you will thank you 💚",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-28T17:16:16+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724407844518430742",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-28T17:28:43+00:00"
+  },
+  {
+   "date": "2026-12-28",
+   "hook": "5 Aldi dinners to spice up tonight instead of a takeaway 😏🔥",
+   "subline": "",
+   "title": "5 Aldi dinners to spice up tonight instead of a takeaway 😏🔥",
+   "caption": "💾 SAVE this for tonight when you're craving a spicy tea 😋🔥\n\n1. Chilli Beef Pizza Pittas\n2. Spicy Sausage & Bean Melt\n3. Cajun Chicken Potato Hash\n4. Buffalo Tuna Sweetcorn Pasta\n5. Hot Honey Halloumi Wraps\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #spicyfood #fakeaway",
+   "files": [
+    "card:new-chilli-beef-pizza-pittas-fc2ae-1",
+    "card:new-spicy-sausage-bean-melt-6c944-1",
+    "card:new-cajun-chicken-potato-hash-9fe63-1",
+    "card:new-buffalo-tuna-sweetcorn-pasta-a7c2e-1",
+    "card:new-hot-honey-halloumi-wraps-61581-1"
+   ],
+   "groups": [
+    "new-chilli-beef-pizza-pittas-fc2ae",
+    "new-spicy-sausage-bean-melt-6c944",
+    "new-cajun-chicken-potato-hash-9fe63",
+    "new-buffalo-tuna-sweetcorn-pasta-a7c2e",
+    "new-hot-honey-halloumi-wraps-61581"
+   ],
+   "dishes": [
+    "Chilli Beef Pizza Pittas",
+    "Spicy Sausage & Bean Melt",
+    "Cajun Chicken Potato Hash",
+    "Buffalo Tuna Sweetcorn Pasta",
+    "Hot Honey Halloumi Wraps"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    200,
+    560
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "spicy",
+    "angle": "tonight",
+    "label": "dinners with a kick (spicy)",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.4,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi spicy dinners for tonight's 'what's for tea?' panic 😩🔥",
+     "subline": "",
+     "score": 8.1
+    },
+    {
+     "hook": "5 Aldi dinners with a kick for £3 a portion or less 🔥💸",
+     "subline": "Tonight's tea, sorted 😋",
+     "score": 7.4
+    },
+    {
+     "hook": "5 Aldi spicy dinners to send to your tea-deciding mate 👀🔥",
+     "subline": "Let them pick tonight's winner 😏",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi dinners to spice up tonight instead of a takeaway 😏🔥",
+     "subline": "",
+     "score": 8.4
+    },
+    {
+     "hook": "5 Aldi spicy dinners to wake up your Monday tea 🔥",
+     "subline": "",
+     "score": 5.4
+    },
+    {
+     "hook": "5 Aldi dinners with a kick, ready in 25 minutes or less ⏰🔥",
+     "subline": "",
+     "score": 7.2
+    }
+   ],
+   "built_at": "2026-12-28T17:18:21+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724408042896394242",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-28T17:29:29+00:00"
+  },
+  {
+   "date": "2026-12-28",
+   "hook": "5 Aldi sticky, saucy dinners to rival a takeaway 😏",
+   "subline": "",
+   "title": "5 Aldi sticky, saucy dinners to rival a takeaway 😏",
+   "caption": "💾 SAVE this for your next Aldi shop when you want big flavour on a budget 😋💸\n\n1. Apricot Sausage Couscous Bowls\n2. BBQ Beef Meatball Slaw Wraps\n3. Pineapple Pork Burgers\n4. Creamy Fajita Chicken Tortellini\n5. Chilli Bean Sloppy Joes\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #stickychicken #fakeaway",
+   "files": [
+    "card:new-apricot-sausage-couscous-bowls-d319d-1",
+    "card:new-bbq-beef-meatball-slaw-wraps-392e4-1",
+    "card:new-pineapple-pork-burgers-af464-1",
+    "card:new-creamy-fajita-chicken-tortellini-f6f3e-1",
+    "card:new-chilli-bean-sloppy-joes-57d6a-1"
+   ],
+   "groups": [
+    "new-apricot-sausage-couscous-bowls-d319d",
+    "new-bbq-beef-meatball-slaw-wraps-392e4",
+    "new-pineapple-pork-burgers-af464",
+    "new-creamy-fajita-chicken-tortellini-f6f3e",
+    "new-chilli-bean-sloppy-joes-57d6a"
+   ],
+   "dishes": [
+    "Apricot Sausage Couscous Bowls",
+    "BBQ Beef Meatball Slaw Wraps",
+    "Pineapple Pork Burgers",
+    "Creamy Fajita Chicken Tortellini",
+    "Chilli Bean Sloppy Joes"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    192,
+    516
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "sticky",
+    "angle": "taste-cheap",
+    "label": "sticky, saucy dinners",
+    "angle_text": "cheap dinners that don't taste cheap"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi saucy dinners for Monday's what-for-tea panic 😩",
+     "subline": "Big flavour on a budget 💸",
+     "score": 5.6
+    },
+    {
+     "hook": "5 Aldi saucy dinners for £3 a portion or less 💸",
+     "subline": "",
+     "score": 8.1
+    },
+    {
+     "hook": "5 Aldi sticky dinners to send to your other half 👀",
+     "subline": "Tea ideas, sorted 😋",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Aldi sticky, saucy dinners to rival a takeaway 😏",
+     "subline": "",
+     "score": 8.8
+    },
+    {
+     "hook": "5 Aldi sticky dinners that taste like a proper treat 🤤",
+     "subline": "",
+     "score": 6.7
+    },
+    {
+     "hook": "5 Aldi saucy dinners ready in 23 minutes or less ⏰",
+     "subline": "",
+     "score": 6.1
+    }
+   ],
+   "built_at": "2026-12-28T17:20:35+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-28-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724408500180224023",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-28T17:30:14+00:00"
   }
  ]
 }

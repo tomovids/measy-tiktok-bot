@@ -20554,6 +20554,315 @@
    "publish_id": "p_inbox_url~v2.7724014215964067862",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-27T16:00:13+00:00"
+  },
+  {
+   "date": "2026-12-28",
+   "hook": "5 Aldi fakeaways for dark nights and zero dinner ideas 😩",
+   "subline": "",
+   "title": "5 Aldi fakeaways for dark nights and zero dinner ideas 😩",
+   "caption": "💾 SAVE this for a cosy night in when only a fakeaway will do 😋🍜\n\n1. Beef Kebab Loaded Chips\n2. Veggie Naan Pizzas\n3. Singapore-Style Prawn Noodles\n4. Beef Mince Madras & Rice\n5. Sweet & Sour Chicken Fried Rice\n\nWhich fakeaway are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:new-beef-kebab-loaded-chips-7e3e6-1",
+    "card:new-veggie-naan-pizzas-b38fb-1",
+    "card:new-singapore-prawn-noodles-8c5e7-1",
+    "card:new-beef-mince-madras-rice-47874-1",
+    "card:new-sweet-sour-chicken-fried-rice-f01cd-1"
+   ],
+   "groups": [
+    "new-beef-kebab-loaded-chips-7e3e6",
+    "new-veggie-naan-pizzas-b38fb",
+    "new-singapore-prawn-noodles-8c5e7",
+    "new-beef-mince-madras-rice-47874",
+    "new-sweet-sour-chicken-fried-rice-f01cd"
+   ],
+   "dishes": [
+    "Beef Kebab Loaded Chips",
+    "Veggie Naan Pizzas",
+    "Singapore-Style Prawn Noodles",
+    "Beef Mince Madras & Rice",
+    "Sweet & Sour Chicken Fried Rice"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    184,
+    780
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "cosy",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which fakeaway are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.1,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi fakeaways for dark nights and zero dinner ideas 😩",
+     "subline": "",
+     "score": 8.1
+    },
+    {
+     "hook": "5 Aldi fakeaways for a cosy night on a budget 💸",
+     "subline": "",
+     "score": 7.1
+    },
+    {
+     "hook": "5 Aldi fakeaways to send your takeaway-loving mate 👀",
+     "subline": "Your next night in is sorted 🍜",
+     "score": 5.4
+    },
+    {
+     "hook": "5 Aldi fakeaways for takeaway vibes without leaving home 😋",
+     "subline": "",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi fakeaways that'll make staying in the best bit 😏",
+     "subline": "Cold nights, big flavours 🔥",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi fakeaways to make when the curtains are already shut 😭",
+     "subline": "",
+     "score": 7.8
+    }
+   ],
+   "built_at": "2026-12-28T17:06:45+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724405591103522838",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-28T17:28:28+00:00"
+  },
+  {
+   "date": "2026-12-28",
+   "hook": "5 Aldi beef dinners under £2 a portion for tired evenings 💸",
+   "subline": "Save these for your next Aldi shop 🛒",
+   "title": "5 Aldi beef dinners under £2 a portion for tired evenings 💸",
+   "caption": "💾 SAVE this for the days you've got no energy left to plan tea 😩🛒\n\n1. Beef Kofta Couscous Bowls\n2. Beef & Gravy Yorkshires\n3. Cheesy Beef & Cabbage Hotpot\n4. Sweet Chilli Meatball Pittas\n5. Creamy Peppercorn Beef Pie\n\nWhich beef dinner are you trying first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #mincerecipes #beefrecipes",
+   "files": [
+    "card:new-beef-kofta-couscous-bowls-3eac3-1",
+    "card:new-beef-gravy-yorkshires-4b40c-1",
+    "card:new-cheesy-beef-cabbage-hotpot-a3f35-1",
+    "card:new-sweet-chilli-meatball-pittas-c3703-1",
+    "card:new-creamy-peppercorn-beef-pie-84b32-1"
+   ],
+   "groups": [
+    "new-beef-kofta-couscous-bowls-3eac3",
+    "new-beef-gravy-yorkshires-4b40c",
+    "new-cheesy-beef-cabbage-hotpot-a3f35",
+    "new-sweet-chilli-meatball-pittas-c3703",
+    "new-creamy-peppercorn-beef-pie-84b32"
+   ],
+   "dishes": [
+    "Beef Kofta Couscous Bowls",
+    "Beef & Gravy Yorkshires",
+    "Cheesy Beef & Cabbage Hotpot",
+    "Sweet Chilli Meatball Pittas",
+    "Creamy Peppercorn Beef Pie"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    296,
+    732
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "tired",
+    "label": "beef mince and beef dinners",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which beef dinner are you trying first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi beef dinners for evenings with nothing left to give 😩",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi beef dinners under £2 a portion for tired evenings 💸",
+     "subline": "Save these for your next Aldi shop 🛒",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi beef dinners to send your tired tea-planning mate 👀",
+     "subline": "",
+     "score": 5.2
+    },
+    {
+     "hook": "5 Aldi beef dinners I'd pick over a takeaway after work 😏",
+     "subline": "",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi beef dinners that'll make Monday feel less like Monday 😋",
+     "subline": "Long day, lovely tea 🙌",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Aldi beef dinners for tired cooks who still want proper tea 🤤",
+     "subline": "",
+     "score": 7.3
+    }
+   ],
+   "built_at": "2026-12-28T17:10:34+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724407844518512662",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-28T17:29:14+00:00"
+  },
+  {
+   "date": "2026-12-28",
+   "hook": "5 Aldi dinners for when the month outlasts your money 😭💸",
+   "subline": "",
+   "title": "5 Aldi dinners for when the month outlasts your money 😭💸",
+   "caption": "💾 SAVE this for the end of the month when payday can't come soon enough 😭💸\n\n1. Mustard Meatball Mash Bowls\n2. Teriyaki Halloumi Noodles\n3. Sweet Chilli Prawn Fries\n4. Creamy Cajun Salmon Rice\n5. BBQ Meatball Loaded Wedges\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #dinnerideas #mealideas",
+   "files": [
+    "card:new-mustard-meatball-mash-bowls-31392-1",
+    "card:new-teriyaki-halloumi-noodles-b397c-1",
+    "card:new-sweet-chilli-prawn-fries-2f99a-1",
+    "card:new-creamy-cajun-salmon-rice-77e7f-1",
+    "card:new-bbq-meatball-loaded-wedges-8647e-1"
+   ],
+   "groups": [
+    "new-mustard-meatball-mash-bowls-31392",
+    "new-teriyaki-halloumi-noodles-b397c",
+    "new-sweet-chilli-prawn-fries-2f99a",
+    "new-creamy-cajun-salmon-rice-77e7f",
+    "new-bbq-meatball-loaded-wedges-8647e"
+   ],
+   "dishes": [
+    "Mustard Meatball Mash Bowls",
+    "Teriyaki Halloumi Noodles",
+    "Sweet Chilli Prawn Fries",
+    "Creamy Cajun Salmon Rice",
+    "BBQ Meatball Loaded Wedges"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    112,
+    588
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "anything",
+    "angle": "payday",
+    "label": "a mix of the best dinners",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners for when the month outlasts your money 😭💸",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi dinners under £3 a portion for a skint week 💸",
+     "subline": "Big tea plans, smaller prices 😋",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Aldi dinners to send your payday-counting mate 👀",
+     "subline": "",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Aldi dinners with takeaway vibes on a payday budget 🍔",
+     "subline": "",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi dinners that make a skint week feel like a treat 😋",
+     "subline": "From meatball mash to loaded wedges 🤤",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Aldi meals to plan when the big shop needs a budget 🛒",
+     "subline": "",
+     "score": 5.0
+    }
+   ],
+   "built_at": "2026-12-28T17:14:00+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-28-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724408026177980438",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-28T17:29:59+00:00"
   }
  ]
 }

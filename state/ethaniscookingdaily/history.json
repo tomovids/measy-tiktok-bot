@@ -15022,6 +15022,315 @@
    "publish_id": "p_inbox_url~v2.7724014278428313622",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-27T16:00:38+00:00"
+  },
+  {
+   "date": "2026-12-28",
+   "hook": "5 Asda cheesy dinners to kick off Monday on a budget 💸🧀",
+   "subline": "Big cheese energy, less budget stress 😋",
+   "title": "5 Asda cheesy dinners to kick off Monday on a budget 💸🧀",
+   "caption": "💾 SAVE this for your next Asda shop and a cheesy start to the week 🧀\n\n1. Sausage & Cauliflower Cheese\n2. Tuna Melt Stuffed Peppers\n3. Pesto Broccoli Cheese Baguettes\n4. Ham & Pineapple Pizza Gnocchi\n5. Lentil & Cheese Lasagne Wraps\n\nWhich cheesy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#asda #asdauk #asdafinds #budgetmeals #easydinner #ukfood #measy #cheesy #comfortfood",
+   "files": [
+    "card:new-sausage-cauliflower-cheese-a3ade-1",
+    "card:new-tuna-melt-stuffed-peppers-1be80-1",
+    "card:new-pesto-broccoli-cheese-baguettes-6271f-1",
+    "card:new-ham-pineapple-pizza-gnocchi-b8787-1",
+    "card:new-lentil-cheese-lasagne-wraps-35ce1-1"
+   ],
+   "groups": [
+    "new-sausage-cauliflower-cheese-a3ade",
+    "new-tuna-melt-stuffed-peppers-1be80",
+    "new-pesto-broccoli-cheese-baguettes-6271f",
+    "new-ham-pineapple-pizza-gnocchi-b8787",
+    "new-lentil-cheese-lasagne-wraps-35ce1"
+   ],
+   "dishes": [
+    "Sausage & Cauliflower Cheese",
+    "Tuna Melt Stuffed Peppers",
+    "Pesto Broccoli Cheese Baguettes",
+    "Ham & Pineapple Pizza Gnocchi",
+    "Lentil & Cheese Lasagne Wraps"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    352,
+    744
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "asda",
+   "brief": null,
+   "theme": {
+    "collection": "cheesy",
+    "angle": "monday",
+    "label": "cheesy dinners",
+    "angle_text": "Monday: start the week without blowing the budget"
+   },
+   "question": "Which cheesy dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Asda cheesy dinners to kick off Monday on a budget 💸🧀",
+     "subline": "Big cheese energy, less budget stress 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Asda cheesy dinners for when Monday needs a lift 😩🧀",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Asda cheesy dinners to send your cheese-loving mate 👀🧀",
+     "subline": "",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Asda cheesy dinners for a night in over a takeaway 😏🧀",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Asda cheesy dinners ready in 25 minutes or less ⏰🧀",
+     "subline": "Monday tea without the long wait 🙌",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Asda cheesy dinners that'll make Monday feel cosy 😋🧀",
+     "subline": "",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-28T17:23:00+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724407849111193622",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-28T17:28:58+00:00"
+  },
+  {
+   "date": "2026-12-28",
+   "hook": "Full week of Aldi dinners for £18 — all meat-free 💸",
+   "subline": "Five teas, one budget 🛒",
+   "title": "Full week of Aldi dinners for £18 — all meat-free 💸",
+   "caption": "💾 SAVE this for your next Aldi shop when you need a week of meat-free tea ideas 😋🛒\n\n1. Cheesy Mushroom Tortellini\n2. Sticky Sweet Chilli Egg Noodles\n3. Halloumi Pitta Pizzas\n4. Chickpea Tikka Loaded Fries\n5. Salsa Bean Burgers & Wedges\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #meatfree #vegetarianrecipes",
+   "files": [
+    "card:new-cheesy-mushroom-tortellini-84608-1",
+    "card:new-sticky-sweet-chilli-egg-noodles-eafdd-1",
+    "card:new-halloumi-pitta-pizzas-cb5d0-1",
+    "card:new-chickpea-tikka-loaded-fries-74ee7-1",
+    "card:new-salsa-bean-burgers-wedges-1e468-1"
+   ],
+   "groups": [
+    "new-cheesy-mushroom-tortellini-84608",
+    "new-sticky-sweet-chilli-egg-noodles-eafdd",
+    "new-halloumi-pitta-pizzas-cb5d0",
+    "new-chickpea-tikka-loaded-fries-74ee7",
+    "new-salsa-bean-burgers-wedges-1e468"
+   ],
+   "dishes": [
+    "Cheesy Mushroom Tortellini",
+    "Sticky Sweet Chilli Egg Noodles",
+    "Halloumi Pitta Pizzas",
+    "Chickpea Tikka Loaded Fries",
+    "Salsa Bean Burgers & Wedges"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Blue-hour dusk, deep blue sky, the store sign and shop windows glowing warmly, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    156,
+    708
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "veggie",
+    "angle": "full-week",
+    "label": "meat-free dinners",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "A full week of Aldi dinners for £18 — meat-free tea sorted 😩",
+     "subline": "No more wondering what’s for tea 🙌",
+     "score": 7.5
+    },
+    {
+     "hook": "Full week of Aldi dinners for £18 — all meat-free 💸",
+     "subline": "Five teas, one budget 🛒",
+     "score": 8.0
+    },
+    {
+     "hook": "A full week of Aldi dinners for £18 — meat-free, send this 👀",
+     "subline": "Your other half needs this 😂",
+     "score": 6.0
+    },
+    {
+     "hook": "Full week of Aldi dinners for £18 — meat-free takeaway vibes 😋",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "A full week of Aldi dinners for £18 — meat-free and sorted 🙌",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "Full week of Aldi dinners for £18 — meat-free payday plan 🥲",
+     "subline": "",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-28T17:25:14+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724408141827295254",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-28T17:29:45+00:00"
+  },
+  {
+   "date": "2026-12-28",
+   "hook": "5 Asda sticky, saucy dinners for knackered evenings 😩",
+   "subline": "Big flavour after a long day 🙌",
+   "title": "5 Asda sticky, saucy dinners for knackered evenings 😩",
+   "caption": "💾 SAVE this for when you've had a long day and can't be bothered to cook 😩🍝\n\n1. Cheeseburger Gravy Pasta\n2. Pineapple BBQ Sausage Wraps\n3. Tomato Bean Naan Melts\n4. Hoisin Pork Couscous Bowls\n5. Katsu Chicken Cheese Toasties\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#asda #asdauk #asdafinds #budgetmeals #easydinner #ukfood #measy #stickychicken #fakeaway",
+   "files": [
+    "card:new-cheeseburger-gravy-pasta-f5250-1",
+    "card:new-pineapple-bbq-sausage-wraps-17dd4-1",
+    "card:new-tomato-bean-naan-melts-f650f-1",
+    "card:new-hoisin-pork-couscous-bowls-3bc2d-1",
+    "card:new-katsu-chicken-cheese-toasties-8959f-1"
+   ],
+   "groups": [
+    "new-cheeseburger-gravy-pasta-f5250",
+    "new-pineapple-bbq-sausage-wraps-17dd4",
+    "new-tomato-bean-naan-melts-f650f",
+    "new-hoisin-pork-couscous-bowls-3bc2d",
+    "new-katsu-chicken-cheese-toasties-8959f"
+   ],
+   "dishes": [
+    "Cheeseburger Gravy Pasta",
+    "Pineapple BBQ Sausage Wraps",
+    "Tomato Bean Naan Melts",
+    "Hoisin Pork Couscous Bowls",
+    "Katsu Chicken Cheese Toasties"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.webp",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    704,
+    936
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "asda",
+   "brief": null,
+   "theme": {
+    "collection": "sticky",
+    "angle": "tired",
+    "label": "sticky, saucy dinners",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Asda sticky, saucy dinners for knackered evenings 😩",
+     "subline": "Big flavour after a long day 🙌",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Asda sticky, saucy dinners for a budget-friendly week 💸",
+     "subline": "",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Asda sticky, saucy dinners to send your other half 👀",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Asda sticky, saucy dinners with takeaway energy 😏",
+     "subline": "All the flavour, no delivery wait 😋",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Asda sticky, saucy dinners in 25 minutes or less ⏰",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Asda sticky, saucy dinners you'll want on repeat 🤤",
+     "subline": "",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-28T17:27:24+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-28-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724408550621120514",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-28T17:30:30+00:00"
   }
  ]
 }
