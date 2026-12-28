@@ -44,13 +44,48 @@ def copy_slide(src: Path, dst_stem: Path) -> Path:
     return dst
 
 
+def full_screen(src: Path, dst_stem: Path) -> Path:
+    """Copies a slide that must be 1080x1920 like all the others (TikTok shows a slide of another shape
+    with bars around it, or cut). Another size is fitted whole onto a cream full-screen page."""
+    with Image.open(src) as im:
+        full = im.size == (MAX_W, MAX_H)
+    if full and slide_ok(src):
+        return copy_slide(src, dst_stem)
+    dst = dst_stem.with_suffix(".jpg")
+    _page(src).save(dst, "JPEG", quality=92)
+    return dst
+
+
+def _page(src: Path) -> Image.Image:
+    with Image.open(src) as im:
+        im = im.convert("RGB")
+    scale = min(MAX_W / im.width, MAX_H / im.height)
+    im = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
+    page = Image.new("RGB", (MAX_W, MAX_H), (248, 244, 233))
+    page.paste(im, ((MAX_W - im.width) // 2, (MAX_H - im.height) // 2))
+    return page
+
+
+def size_problem(slides: list[Path]) -> str | None:
+    """Why the slides wouldn't all fill the screen the same way (None if they do)."""
+    for s in slides:
+        with Image.open(s) as im:
+            if im.size != (MAX_W, MAX_H):
+                return f"{s.name} is {im.width}x{im.height}, not {MAX_W}x{MAX_H}"
+    return None
+
+
 def utf16_len(text: str) -> int:
     return len(text.encode("utf-16-le")) // 2
 
 
 def _thumb(path: Path) -> list[int]:
     with Image.open(path) as im:
-        return list(im.convert("L").resize((16, 16), Image.BILINEAR).tobytes())
+        return _small(im)
+
+
+def _small(im: Image.Image) -> list[int]:
+    return list(im.convert("L").resize((16, 16), Image.BILINEAR).tobytes())
 
 
 def promo_problem(post: dict, site: Path | None = None, promos: list[Path] | None = None) -> str | None:
@@ -72,9 +107,9 @@ def slide_problem(last: Path, promos: list[Path]) -> str | None:
         return f"there are no app promo images in {config.PROMO_DIR}"
     got = _thumb(last)
     for promo in promos:
-        want = _thumb(promo)
-        if sum(abs(a - b) for a, b in zip(got, want)) / len(got) < 12:
-            return None
+        for want in (_thumb(promo), _small(_page(promo))):          # as it is, or fitted to full screen
+            if sum(abs(a - b) for a, b in zip(got, want)) / len(got) < 12:
+                return None
     return f"its last slide ({last.name}) isn't the app promo"
 
 
@@ -105,7 +140,7 @@ def stage(folder: Path, day: date, cover: Image.Image, recipes, promo: Path, wor
     if shop is not None:          # drawn for this post's dishes (card.render_shop)
         slides.append(folder / f"{len(slides) + 1:02d}.jpg")
         shop.convert("RGB").save(slides[-1], "JPEG", quality=92)
-    slides.append(copy_slide(promo, folder / f"{len(slides) + 1:02d}"))          # the app promo, always last
+    slides.append(full_screen(promo, folder / f"{len(slides) + 1:02d}"))          # the app promo, always last
 
     title = words.hook
     while utf16_len(title) > 90:

@@ -134,3 +134,24 @@ def test_loved_dishes_reach_the_prompt_and_cant_be_copied(cfg):
                        log=lambda *_: None, loved=["Sticky BBQ Chicken Rice Bowls"])
     assert "Viewers loved these" in stub.prompts[0] and "Sticky BBQ Chicken Rice Bowls" in stub.prompts[0]
     assert "Sticky BBQ Chicken Rice Bowl" not in [g["title"] for g in got]
+
+
+def test_one_failed_photo_is_tried_again(monkeypatch):
+    import pytest
+    from measybot import fresh, photos
+    from measybot.openai_api import OpenAIError
+    calls = []
+
+    def generate(client, entry, n, cfg, folder=None, angle=None):
+        calls.append(angle)
+        if len(calls) == 1:
+            raise error
+    monkeypatch.setattr(photos, "generate", generate)
+    error = OpenAIError("refused", 400, "moderation_blocked")
+    fresh._photo(None, {"title": "Pie"}, {}, 3, lambda *a: None)
+    assert calls == [3, 4]
+    calls.clear()
+    error = OpenAIError("no", 429, "insufficient_quota")
+    with pytest.raises(OpenAIError):
+        fresh._photo(None, {"title": "Pie"}, {}, 3, lambda *a: None)
+    assert calls == [3]

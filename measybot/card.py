@@ -122,6 +122,17 @@ def fit_line(text: str, max_w: float, size: int = 56, min_size: int = 42):
     return best.rstrip(" ,;:–-"), f
 
 
+def fit_lines(text: str, path: str, size: int, min_size: int, max_w: float, max_lines: int):
+    """The whole text in at most `max_lines`, as big as it fits: it shrinks, words are never dropped."""
+    while True:
+        f = font(path, size)
+        lines = wrap(text, f, max_w)
+        fits = len(lines) <= max_lines and all(f.getlength(l) <= max_w for l in lines)
+        if fits or size <= min_size:
+            return lines, f, size
+        size -= 2
+
+
 def money(x: float) -> str:
     return f"{config.currency()}{x:.2f}"
 
@@ -279,8 +290,7 @@ def _footer(img, r: CardRecipe, top: int) -> None:
     d.rounded_rectangle(box, radius=22, fill=PANEL)
     if r.tip:
         d.text((box[0] + 28, top + 52), "Measy tip", font=font(FRAUNCES, 38, 800), fill=GREEN, anchor="ls")
-        f = font(SANS, 27)
-        lines = wrap(r.tip, f, box[2] - box[0] - 56)[:2]
+        lines, f, _ = fit_lines(r.tip, SANS, 27, 16, box[2] - box[0] - 56, 2)
         for j, line in enumerate(lines):
             d.text((box[0] + 28, top + 90 + j * 34), line, font=f, fill=INK, anchor="ls")
     elif r.total is not None:
@@ -312,15 +322,9 @@ def _layout(r: CardRecipe, photo: Image.Image, photo_h: int, min_size: int) -> I
     _badge(img, r.badge, W - M, 44)
 
     # title: Fraunces Black, up to 2 lines, shrinks to fit
-    size = 104
-    while True:
-        tf = font(FRAUNCES, size)
-        lines = wrap(r.title, tf, W - 2 * M)
-        if len(lines) <= 2 or size <= 64:
-            break
-        size -= 4
+    lines, tf, size = fit_lines(r.title, FRAUNCES, 104, 40, W - 2 * M, 2)
     y = 172 + size
-    for i, line in enumerate(lines[:2]):
+    for i, line in enumerate(lines):
         if i:
             y += round(size * 0.98)
         d.text((M, y), line, font=tf, fill=GREEN, anchor="ls")
@@ -374,15 +378,9 @@ def render_light(r: CardRecipe, photo: Image.Image, footer: str = "full recipe i
     _price_badge(img, r, W - M - 128, LIGHT_PANEL_TOP - 84)    # on the photo, clear of the title
 
     # title: Fraunces Black, up to 2 lines, shrinks to fit
-    size = 100
-    while True:
-        tf = font(FRAUNCES, size)
-        lines = wrap(r.title, tf, W - 2 * M)
-        if len(lines) <= 2 or size <= 64:
-            break
-        size -= 4
+    lines, tf, size = fit_lines(r.title, FRAUNCES, 100, 40, W - 2 * M, 2)
     y = LIGHT_PANEL_TOP + 110 + size * 0.2
-    for i, line in enumerate(lines[:2]):
+    for i, line in enumerate(lines):
         if i:
             y += round(size * 0.98)
         d.text((M, y), line, font=tf, fill=GREEN, anchor="ls")
@@ -464,8 +462,7 @@ def render_shop(cards: list[tuple[CardRecipe, Image.Image]], store: str) -> Imag
         y = top + i * row
         _photo(img, photo, (M, y, M + thumb, y + thumb), radius=28)
         x = M + thumb + 34
-        tf = font(FRAUNCES, 50)
-        lines = wrap(r.title, tf, W - M - x)[:2]
+        lines, tf, _ = fit_lines(r.title, FRAUNCES, 50, 30, W - M - x, 2)
         ty = y + (62 if len(lines) == 2 else 92)
         for j, line in enumerate(lines):
             d.text((x, ty + j * 54), line, font=tf, fill=GREEN, anchor="ls")

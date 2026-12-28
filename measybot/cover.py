@@ -23,14 +23,20 @@ BACKGROUND_POOL = 10              # backgrounds kept for days when image generat
 
 # ---- backgrounds ------------------------------------------------------------------------------
 
-def crop_portrait(img: Image.Image) -> Image.Image:
-    """Centre-crops to 9:16 and resizes to 1080x1920."""
+def crop_portrait(img: Image.Image, keep: tuple[int, int, int, int] | None = None) -> Image.Image:
+    """Crops to 9:16 and resizes to 1080x1920. The crop is centred, or moved sideways just enough to
+    keep the whole `keep` box (the store sign: left, top, right, bottom) with some space around it."""
     img = img.convert("RGB")
     w, h = img.size
     target = W / H
     if w / h > target:
         nw = round(h * target)
-        img = img.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+        x = (w - nw) // 2
+        if keep:
+            space = min(round(nw * 0.05), max(0, (nw - (keep[2] - keep[0])) // 2))
+            x = max(min(x, keep[0] - space), keep[2] + space - nw)
+            x = max(0, min(x, w - nw))
+        img = img.crop((x, 0, x + nw, h))
     else:
         nh = round(w / target)
         img = img.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
@@ -48,56 +54,107 @@ SIGN_COLOURS = {
     # Aldi's border and Lidl's circle are bright yellow; Asda's letters green; Tesco's red;
     # Sainsbury's orange.
     "yellow": lambda r, g, b: r > 200 and g > 120 and b < 70 and r - b > 160,
-    "green": lambda r, g, b: g > 140 and r < 150 and b < 110 and g - r > 50 and g - b > 70,
-    "red": lambda r, g, b: r > 170 and g < 70 and b < 80,
-    "orange": lambda r, g, b: r > 210 and 80 < g < 170 and b < 70 and r - g > 60,
+    "green": lambda r, g, b: g > 95 and r < 150 and b < 110 and g - r > 38 and g - b > 60,
+    "red": lambda r, g, b: r > 150 and g < 80 and b < 90 and r - g > 95,
+    "orange": lambda r, g, b: r > 185 and 60 < g < 170 and b < 95 and r - g > 60 and g - b > 15,
 }
+LETTERS = {"asda", "tesco", "sainsburys", "traderjoes"}     # signs made of separate letters
 STORE_SIGN = {"aldi": "yellow", "lidl": "yellow", "asda": "green", "tesco": "red", "sainsburys": "orange",
               "aldius": "yellow", "walmart": "yellow", "traderjoes": "red"}   # Walmart: its yellow spark
 
 
-def find_sign(img: Image.Image, store: str = "aldi") -> tuple[int, int] | None:
-    """Top and bottom (in pixels) of the store's sign, found by the sign's colour.
+GRID = (270, 480)      # the sign is looked for in a small copy of the picture
+REACH = 5              # sign-coloured pixels this close belong together (the letters of one sign)
 
-    Looks for the biggest solid band of rows with sign-coloured pixels in the top 80% of the
-    picture; warm shop-window lights lower down are smaller and get ignored.
-    """
+
+def _blobs(img: Image.Image, store: str) -> list[tuple[int, int, int, int, int]]:
+    """Patches of the store's sign colour in the top 62% of the picture (the entrance is below): (pixels, left, top, right,
+    bottom) on GRID."""
     match = SIGN_COLOURS[STORE_SIGN.get(store, "yellow")]
-    small = img.convert("RGB").resize((270, 480))
-    px = small.load()
-    counts = []
-    for y in range(int(480 * 0.8)):
-        n = 0
-        for x in range(270):
-            if match(*px[x, y]):
-                n += 1
-        counts.append(n)
-    runs, start, gap, total = [], None, 0, 0
-    for y, n in enumerate(counts + [0] * 6):
-        if n >= 3:
-            if start is None:
-                start, total = y, 0
-            gap, total, end = 0, total + n, y
-        elif start is not None:
-            gap += 1
-            if gap > 4:
-                runs.append((total, start, end))
-                start = None
-    runs = [r for r in runs if r[2] - r[1] >= 10]   # at least ~40 px tall
-    if not runs:
+    px = img.convert("RGB").resize(GRID).load()
+    todo = {(x, y) for y in range(int(GRID[1] * 0.62)) for x in range(GRID[0]) if match(*px[x, y])}
+    near = [(dx, dy) for dx in range(-REACH, REACH + 1) for dy in range(-2, 3) if dx or dy]
+    out = []
+    while todo:
+        stack = [todo.pop()]
+        n, x0, y0, x1, y1 = 0, *GRID, 0, 0
+        while stack:
+            x, y = stack.pop()
+            n, x0, y0, x1, y1 = n + 1, min(x0, x), min(y0, y), max(x1, x), max(y1, y)
+            for dx, dy in near:
+                p = (x + dx, y + dy)
+                if p in todo:
+                    todo.remove(p)
+                    stack.append(p)
+        if n >= 5:
+            out.append((n, x0, y0, x1, y1))
+    return out
+
+
+def _at_side(blob: tuple[int, int, int, int, int]) -> bool:
+    return blob[1] <= 1 or blob[3] >= GRID[0] - 2
+
+
+def find_sign_box(img: Image.Image, store: str = "aldi") -> tuple[int, int, int, int] | None:
+    """The store sign (left, top, right, bottom, in pixels), found by its colour: the biggest patch
+    that isn't running off the side (autumn trees and sunsets have the same yellows and do)."""
+    blobs = _blobs(img, store)
+    # big enough to be a sign (or the middle letters of one): ~35 px tall and 60 px wide or more
+    signs = [b for b in blobs if b[0] >= 40 and b[4] - b[2] >= 8 and b[3] - b[1] >= 15]
+    signs = [b for b in signs if not _at_side(b)] or signs
+    if not signs:
         return None
-    _, top, bottom = max(runs)
-    scale = img.height / 480
-    return round(top * scale), round((bottom + 1) * scale)
+    best = max(signs)
+    _, x0, y0, x1, y1 = best
+    if store in LETTERS:          # add the letters either side, one at a time
+        tall = y1 - y0
+        rest = [b for b in blobs if b != best and b[4] - b[2] <= tall * 1.6]
+        grown = True
+        while grown:
+            grown = False
+            for b in rest:
+                gap = max(b[1] - x1, x0 - b[3])
+                if gap <= max(10, tall * 0.6) and b[2] <= y1 + tall * 0.4 and b[4] >= y0 - tall * 0.4:
+                    x0, y0, x1, y1 = min(x0, b[1]), min(y0, b[2]), max(x1, b[3]), max(y1, b[4])
+                    rest.remove(b)
+                    grown = True
+                    break
+    sx, sy = img.width / GRID[0], img.height / GRID[1]
+    return round(x0 * sx), round(y0 * sy), round((x1 + 1) * sx), round((y1 + 1) * sy)
 
 
-def generate_background(client: OpenAI, scene: str, cfg: dict, store=None) -> tuple[Image.Image, str]:
+def find_sign(img: Image.Image, store: str = "aldi") -> tuple[int, int] | None:
+    """Top and bottom (in pixels) of the store's sign, so the caption can keep off it."""
+    box = find_sign_box(img, store)
+    if not box:
+        return None
+    stripes = round((box[3] - box[1]) * 0.5) if store == "tesco" else 0      # the blue ones under TESCO
+    return box[1], box[3] + stripes
+
+
+def sign_cut_off(img: Image.Image, store: str = "aldi") -> bool:
+    """The sign runs off the side or the top of the picture."""
+    box = find_sign_box(img, store)
+    if not box:
+        return False          # not found: can't tell, so don't throw the picture away
+    side, top = img.width * 0.012, img.height * 0.008
+    return box[0] <= side or box[2] >= img.width - side or box[1] <= top
+
+
+def generate_background(client: OpenAI, scene: str, cfg: dict, store=None, log=print) -> tuple[Image.Image, str]:
+    """A new store front. If its sign is cut off it's made once more (each one costs a few cents)."""
     from .stores import default
     store = store or default()
     o = cfg["openai"]
     prompt = cfg["cover"]["prompt"].format(scene=scene, store=store.name, sign=store.sign)
-    data, model = client.image(o["image_models"], prompt, o["image_size"], o["image_quality"])
-    return crop_portrait(Image.open(io.BytesIO(data))), model
+    for last in (False, True):
+        data, model = client.image(o["image_models"], prompt, o["image_size"], o["image_quality"])
+        raw = Image.open(io.BytesIO(data)).convert("RGB")
+        img = crop_portrait(raw, find_sign_box(raw, store.id))
+        if last or not sign_cut_off(img, store.id):
+            return img, model
+        log("The store sign is cut off on this cover; making another one.")
+    raise AssertionError
 
 
 def _spares(folder: Path, store: str) -> list[Path]:
@@ -330,7 +387,10 @@ def place(default_top: float, block_h: float, avoid: tuple[int, int] | None,
     above = a_top - margin - block_h
     if above >= H * 0.1:
         return above
-    return default_top
+    # no clean spot: just under the sign as far as the text may go, or above it, whichever hides less
+    low, high = max(default_top, min(below, H * 0.8 - block_h)), max(H * 0.07, above)
+    hidden = lambda y: max(0, min(y + block_h, a_bottom) - max(y, a_top))
+    return min((low, high), key=hidden)
 
 
 def render(background: Image.Image, hook: str, subline: str, cfg: dict,

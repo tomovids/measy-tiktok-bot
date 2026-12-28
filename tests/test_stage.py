@@ -47,7 +47,8 @@ def test_stage_post(tmp_path, monkeypatch):
                        words, "caption text", {}, shop=Image.new("RGB", (1080, 1920), (10, 120, 60)))
     assert len(post["slides"]) == 8 and post["promo"] == "promo.webp" and post["shop_slide"]
     last = Image.open(tmp_path / "site" / post["slides"][-1])
-    assert abs(last.width / last.height - 1086 / 1448) < 0.02          # the promo, not the shop slide
+    assert last.size == (1080, 1920)                                    # full screen like the others...
+    assert last.getpixel((540, 960))[0] > 230 and last.getpixel((540, 960))[2] < 30     # ...and the promo
 
 
 def test_title_fits_tiktok_limit(tmp_path, monkeypatch):
@@ -93,3 +94,18 @@ def test_send_refuses_a_post_without_the_promo(tmp_path, monkeypatch):
                            {"tiktok": {"pages_base_url": "https://x"}}, hist, None, "key",
                            log=lambda *_: None, wait_pages=lambda *a, **k: called.append(1))
     assert not called and hist.posts == []
+
+
+def test_the_real_promo_is_full_screen(tmp_path):
+    from measybot.catalogue import promo_files
+    for promo in promo_files():
+        assert Image.open(promo).size == (1080, 1920), promo.name
+        slide = stage.full_screen(promo, tmp_path / "13")
+        assert stage.slide_ok(slide) and stage.slide_problem(slide, [promo]) is None
+
+
+def test_slides_of_another_shape_are_noticed(tmp_path):
+    a = make(tmp_path / "a.jpg", (1080, 1920), "JPEG")
+    b = make(tmp_path / "b.jpg", (1080, 1440), "JPEG")
+    assert stage.size_problem([a, a]) is None
+    assert "1080x1440" in stage.size_problem([a, b])

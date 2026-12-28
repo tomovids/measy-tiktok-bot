@@ -86,3 +86,33 @@ def test_extra_drafts_dont_count_as_the_days_post():
     assert not h.done_on(date(2026, 10, 9))
     h.add({"date": "2026-10-09", "files": [], "groups": [], "status": SENT})
     assert h.done_on(date(2026, 10, 9))
+
+
+def test_send_tries_again_when_tiktok_couldnt_fetch_the_slides(tmp_path, monkeypatch, cfg):
+    monkeypatch.setattr("measybot.config.TOKEN_FILE", tmp_path / "t.enc")
+    monkeypatch.setattr("measybot.stage.promo_problem", lambda post: None)
+
+    class Flaky(FakeTikTok):
+        def __init__(self, failures, code="photo_pull_failed"):
+            super().__init__()
+            self.failures, self.code, self.tries = failures, code, 0
+
+        def wait_until_sent(self, token, pid, log):
+            self.tries += 1
+            if self.tries <= self.failures:
+                raise TikTokError(self.code)
+            return SENT
+
+    for failures, code, tries, ok in ((1, "photo_pull_failed", 2, True), (9, "internal", 3, False),
+                                      (9, "timeout", 1, False)):          # timeout: it may have arrived
+        key = tokens.new_key()
+        tokens.save({"access_token": "old", "refresh_token": "r"}, key)
+        hist, tt = History([], tmp_path / f"{code}.json"), Flaky(failures, code)
+        send = lambda: pipeline.send_post(POST, cfg, hist, tt, key, log=lambda m: None,
+                                          wait_pages=lambda urls, log: None, sleep=lambda s: None)
+        if ok:
+            assert send() == SENT
+        else:
+            with pytest.raises(TikTokError):
+                send()
+        assert tt.tries == tries and len(hist.posts) == 1

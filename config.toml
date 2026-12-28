@@ -142,7 +142,8 @@ hashtags = ["#traderjoes", "#traderjoesfinds", "#traderjoeshaul"]
 [cover]
 prompt = """Photorealistic photo of the outside of a UK {store} supermarket store front: {sign} \
 mounted high on the facade, large glass entrance doors, trolleys and a car park. {scene}. Tall vertical \
-composition: the whole {store} sign sits in the TOP THIRD of the picture and is fully visible; the middle \
+composition: the whole {store} sign sits in the TOP THIRD of the picture and is fully visible, in the \
+middle two thirds of the width with clear wall on both sides, never touching or running off an edge; the middle \
 of the picture is plain facade or sky with nothing important in it (a caption will cover it); the \
 entrance and car park fill the bottom. Bright, inviting, high-end advertising photography. No people in \
 focus. No added text, captions, watermarks or words other than the {store} sign."""

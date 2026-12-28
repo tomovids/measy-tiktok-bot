@@ -107,6 +107,10 @@ def build_post(day: date, cfg: dict, hist: History, folder: Path, ai: OpenAI | N
             "hook_candidates": words.candidates,
             "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
     post = stage.stage(folder, day, slide, recipes, promo, words, caption, meta, shop=shop)
+    if all(r.file.startswith("card:") for r in recipes):
+        problem = stage.size_problem([folder / Path(s).name for s in post["slides"]])
+        if problem:          # a slide of another shape shows with bars or cut off
+            raise RuntimeError(f"Built a post whose slides aren't all full screen: {problem}")
     problem = stage.slide_problem(folder / Path(post["slides"][-1]).name, catalogue.promo_files())
     if problem:          # every post must end with the app promo
         raise RuntimeError(f"Built a post without the app promo at the end: {problem}")
@@ -132,7 +136,7 @@ def _background(day: date, scene: str, cfg: dict, ai: OpenAI | None, log, store=
     if ai is None:
         return cover.placeholder_background(day.isoformat()), "", "placeholder"
     try:
-        img, model = cover.generate_background(ai, scene, cfg, store)
+        img, model = cover.generate_background(ai, scene, cfg, store, log=log)
         log(f"Cover background generated with {model}")
         return img, model, "generated"
     except OpenAIError as e:
@@ -145,8 +149,13 @@ def _background(day: date, scene: str, cfg: dict, ai: OpenAI | None, log, store=
         return spare, "", "spare"
 
 
+# TikTok's own hiccups: it says the draft was NOT made, and the same slides work a minute later
+TRY_AGAIN = {"photo_pull_failed", "internal", "internal_error"}
+SEND_WAITS = (45, 120)          # seconds before the second and third try
+
+
 def send_post(post: dict, cfg: dict, hist: History, tt: TikTok, token_key: str, log=print,
-              wait_pages=wait_for_urls) -> str:
+              wait_pages=wait_for_urls, sleep=time.sleep) -> str:
     t = cfg["tiktok"]
     urls = [t["pages_base_url"].rstrip("/") + "/" + s for s in post["slides"]]
     record = {k: v for k, v in post.items() if k != "slides"}
@@ -163,11 +172,19 @@ def send_post(post: dict, cfg: dict, hist: History, tt: TikTok, token_key: str, 
         if days_left < 30:
             log(f"Heads up: the TikTok login runs out in {days_left:.0f} days. "
                 f"Run `python -m measybot authorize` again soon.")
-        publish_id = tt.send_photo_draft(login["access_token"], urls, post["title"], post["caption"],
-                                         t.get("ai_generated", True), log)
-        record["publish_id"] = publish_id
-        log(f"Sent to TikTok (publish id {publish_id}); waiting for it to reach your inbox...")
-        record["status"] = tt.wait_until_sent(login["access_token"], publish_id, log=log)
+        for wait in (*SEND_WAITS, None):
+            try:
+                publish_id = tt.send_photo_draft(login["access_token"], urls, post["title"], post["caption"],
+                                                 t.get("ai_generated", True), log)
+                record["publish_id"] = publish_id
+                log(f"Sent to TikTok (publish id {publish_id}); waiting for it to reach your inbox...")
+                record["status"] = tt.wait_until_sent(login["access_token"], publish_id, log=log)
+                break
+            except TikTokError as e:
+                if e.code not in TRY_AGAIN or wait is None:
+                    raise
+                log(f"TikTok couldn't make the draft ({e.code}); trying again in {wait} seconds.")
+                sleep(wait)
     except (TikTokError, tokens.TokenError) as e:
         record["status"] = "FAILED"
         record["error"] = str(e)

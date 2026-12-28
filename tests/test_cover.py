@@ -86,3 +86,52 @@ def test_find_sign_per_store_colour():
     top, bottom = cover.find_sign(img, "asda")
     assert abs(top - 500) <= 16 and abs(bottom - 760) <= 16
     assert cover.find_sign(img, "aldi") is None
+
+
+def aldi_front(size=(1080, 1920), sign=(300, 400, 700, 800)):
+    from PIL import ImageDraw
+    img = Image.new("RGB", size, (90, 100, 110))
+    d = ImageDraw.Draw(img)
+    d.rectangle(sign, fill=(255, 200, 0))
+    d.rectangle([sign[0] + 40, sign[1] + 40, sign[2] - 40, sign[3] - 40], fill=(0, 40, 140))
+    return img, d
+
+
+def test_autumn_trees_are_not_part_of_the_sign():
+    img, d = aldi_front(sign=(420, 530, 640, 780))
+    d.rectangle([0, 500, 90, 1100], fill=(230, 150, 20))          # yellow trees at both sides
+    d.rectangle([1000, 640, 1080, 1100], fill=(230, 150, 20))
+    top, bottom = cover.find_sign(img)
+    assert abs(top - 530) <= 16 and abs(bottom - 780) <= 16
+
+
+def test_crop_moves_to_keep_the_whole_sign():
+    img, _ = aldi_front((1024, 1536), (20, 200, 380, 520))          # a centred crop would cut its left side
+    assert cover.sign_cut_off(cover.crop_portrait(img))
+    kept = cover.crop_portrait(img, cover.find_sign_box(img))
+    assert kept.size == (1080, 1920) and not cover.sign_cut_off(kept)
+
+
+def test_a_cut_off_sign_is_made_again_once(cfg):
+    import io
+
+    class Client:
+        def __init__(self, signs):
+            self.signs, self.calls = signs, 0
+
+        def image(self, *a):
+            buf = io.BytesIO()
+            aldi_front((1024, 1536), self.signs[self.calls])[0].save(buf, "PNG")
+            self.calls += 1
+            return buf.getvalue(), "m"
+
+    cut, good = (-200, 200, 200, 520), (350, 200, 650, 520)
+    for signs, calls in (([good], 1), ([cut, good], 2), ([cut, cut], 2)):
+        client = Client(signs)
+        cover.generate_background(client, "scene", cfg, log=lambda *a: None)
+        assert client.calls == calls
+
+
+def test_caption_hides_as_little_of_the_sign_as_possible():
+    top = cover.place(700, 700, (500, 1000))          # too tall to fit cleanly above or below
+    assert top + 700 <= 1920 * 0.8 + 1 and top > 700

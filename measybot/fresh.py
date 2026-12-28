@@ -116,7 +116,13 @@ def invent(client: OpenAI, cfg: dict, theme: str, store, avoid: list[str], n: in
         listing = "\n".join(f"- {t}" for t in (avoid + [g["title"] for g in got]))
         user = (hits + f"Posted recently (don't repeat these dishes):\n{listing}\n\n"
                 + rules.replace(f"Invent {n} ", f"Invent {need + SPARES} ") + brief + feedback)
-        data = client.chat_json(cfg["openai"]["text_model"], system, user)
+        try:
+            data = client.chat_json(cfg["openai"]["text_model"], system, user)
+        except OpenAIError as e:
+            if "did not return JSON" not in str(e) or attempt == ATTEMPTS - 1:
+                raise
+            log(f"  New dishes: the answer was garbled; asking again ({str(e)[:80]})")
+            continue
         rejected = []
         for e in (data.get("dishes") or [])[:need + SPARES]:
             if len(got) >= n:
@@ -145,6 +151,17 @@ def invent(client: OpenAI, cfg: dict, theme: str, store, avoid: list[str], n: in
     raise OpenAIError(f"Couldn't invent {n} new dishes for {theme}.")
 
 
+def _photo(client: OpenAI, entry: dict, cfg: dict, angle: int, log) -> None:
+    """One dish's photo, with a second go: one refused or lost picture shouldn't cost the whole post."""
+    try:
+        photos.generate(client, entry, 1, cfg, folder=photos.FRESH_DIR, angle=angle)
+    except (OpenAIError, OSError) as e:
+        if getattr(e, "no_credit", False):
+            raise
+        log(f"  The photo of {entry['title']} failed ({str(e)[:120]}); trying once more.")
+        photos.generate(client, entry, 1, cfg, folder=photos.FRESH_DIR, angle=angle + 1)
+
+
 def make(client: OpenAI, cfg: dict, theme: str, store, avoid: list[str], seed: str,
          log=print, loved: list[str] | None = None, brief: str = "") -> list[Recipe]:
     """Five new dishes with a new photo each, ready to draw as cards."""
@@ -157,8 +174,7 @@ def make(client: OpenAI, cfg: dict, theme: str, store, avoid: list[str], seed: s
         e["fresh"] = True
     angles = [rng.randrange(8) for _ in entries]
     with ThreadPoolExecutor(5) as pool:
-        list(pool.map(lambda ea: photos.generate(client, ea[0], 1, cfg, folder=photos.FRESH_DIR,
-                                                 angle=ea[1]), zip(entries, angles)))
+        list(pool.map(lambda ea: _photo(client, ea[0], cfg, ea[1], log), zip(entries, angles)))
     out = []
     for e in entries:
         library.add_fresh(e)

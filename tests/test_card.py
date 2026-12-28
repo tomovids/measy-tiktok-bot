@@ -59,3 +59,14 @@ def test_light_card_for_real_dishes():
             continue
         img = card.render_light(card.CardRecipe.from_dict(lib[group]), Image.open(shots[0]))
         assert img.size == (card.W, card.H)
+
+
+def test_long_text_shrinks_and_is_never_cut():
+    from measybot import card
+    title = "Slow Cooked Mediterranean Chicken Chorizo Gnocchi Traybake With Halloumi"
+    tip = "Use leftover roast chicken to save time, " * 3 + "and freeze any extra portions for later on"
+    for text, path, size, low, width in ((title, card.FRAUNCES, 104, 40, card.W - 2 * card.M),
+                                         (title, card.FRAUNCES, 50, 30, 756), (tip, card.SANS, 27, 16, 636)):
+        lines, f, _ = card.fit_lines(text, path, size, low, width, 2)
+        assert " ".join(lines) == " ".join(text.split())
+        assert len(lines) <= 2 and all(f.getlength(l) <= width for l in lines)
