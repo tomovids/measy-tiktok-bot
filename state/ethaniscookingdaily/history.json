@@ -15331,6 +15331,109 @@
    "publish_id": "p_inbox_url~v2.7724408550621120514",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-28T17:30:30+00:00"
+  },
+  {
+   "date": "2026-12-29",
+   "hook": "5 Aldi dinners with beef, all under £3 a portion 💸",
+   "subline": "Big flavour, budget in mind 😋",
+   "title": "5 Aldi dinners with beef, all under £3 a portion 💸",
+   "caption": "💾 SAVE this for your next Aldi shop and make the tea plan a little easier 😋🛒\n\n1. Beef Stroganoff Toasties\n2. Fajita Beef Stuffed Jackets\n3. Honey Mustard Meatball Orzo\n4. Broccoli & Bean Quesadillas\n5. Sizzling Beef Meatball Fajitas\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #mincerecipes #beefrecipes",
+   "files": [
+    "card:new-beef-stroganoff-toasties-cec3b-1",
+    "card:new-fajita-beef-stuffed-jackets-a710a-1",
+    "card:new-honey-mustard-meatball-orzo-44b8f-1",
+    "card:new-broccoli-bean-quesadillas-9dcee-1",
+    "card:new-sizzling-beef-meatball-fajitas-a447a-1"
+   ],
+   "groups": [
+    "new-beef-stroganoff-toasties-cec3b",
+    "new-fajita-beef-stuffed-jackets-a710a",
+    "new-honey-mustard-meatball-orzo-44b8f",
+    "new-broccoli-bean-quesadillas-9dcee",
+    "new-sizzling-beef-meatball-fajitas-a447a"
+   ],
+   "dishes": [
+    "Beef Stroganoff Toasties",
+    "Fajita Beef Stuffed Jackets",
+    "Honey Mustard Meatball Orzo",
+    "Broccoli & Bean Quesadillas",
+    "Sizzling Beef Meatball Fajitas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    204,
+    708
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "repeat",
+    "label": "beef mince and beef dinners",
+    "angle_text": "dinners I'd make on repeat / always go down well"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners with beef for when you're stuck for tea 😩",
+     "subline": "Your next few teas, sorted 🙌",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi dinners with beef, all under £3 a portion 💸",
+     "subline": "Big flavour, budget in mind 😋",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi dinners with beef ideas to send your mate 👀",
+     "subline": "",
+     "score": 4.0
+    },
+    {
+     "hook": "5 Aldi dinners with beef for your next takeaway craving 😏",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi dinners with beef favourites you'll want again 😋",
+     "subline": "The kind of tea you look forward to 🤤",
+     "score": 4.5
+    },
+    {
+     "hook": "5 Aldi dinners with beef ideas for your next meal plan 🛒",
+     "subline": "",
+     "score": 5.0
+    }
+   ],
+   "built_at": "2026-12-29T05:58:12+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724609525428324374",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-29T06:30:46+00:00"
   }
  ]
 }

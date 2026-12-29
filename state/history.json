@@ -20863,6 +20863,104 @@
    "publish_id": "p_inbox_url~v2.7724408026177980438",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-28T17:29:59+00:00"
+  },
+  {
+   "date": "2026-12-29",
+   "hook": "5 Aldi Asian-style dinners when tea has you stumped 😩",
+   "subline": "",
+   "title": "5 Aldi Asian-style dinners when tea has you stumped 😩",
+   "caption": "💾 SAVE this for the next time you can't decide what's for tea 😩🛒\n\n1. Pork Soy-Glazed Smash Burgers\n2. BBQ Hoisin Bean Toasties\n3. Chinese Curry Beef Mash Pie\n4. Sweet Chilli Bacon Toasties\n5. Sweet Chilli Salmon Naan Pizzas\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #noodles #fakeaway",
+   "files": [
+    "card:new-pork-soy-glazed-smash-burgers-3cf22-1",
+    "card:new-bbq-hoisin-bean-toasties-902de-1",
+    "card:new-chinese-curry-beef-mash-pie-98302-1",
+    "card:new-sweet-chilli-bacon-toasties-aa362-1",
+    "card:new-sweet-chilli-salmon-naan-pizzas-86ad8-1"
+   ],
+   "groups": [
+    "new-pork-soy-glazed-smash-burgers-3cf22",
+    "new-bbq-hoisin-bean-toasties-902de",
+    "new-chinese-curry-beef-mash-pie-98302",
+    "new-sweet-chilli-bacon-toasties-aa362",
+    "new-sweet-chilli-salmon-naan-pizzas-86ad8"
+   ],
+   "dishes": [
+    "Pork Soy-Glazed Smash Burgers",
+    "BBQ Hoisin Bean Toasties",
+    "Chinese Curry Beef Mash Pie",
+    "Sweet Chilli Bacon Toasties",
+    "Sweet Chilli Salmon Naan Pizzas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    368,
+    696
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "asian",
+    "angle": "no-idea",
+    "label": "Asian-style dinners (noodles, hoisin, teriyaki, sweet chilli)",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Asian-style dinners when tea has you stumped 😩",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi Asian-style dinners for £2.71 a portion or less 💸",
+     "subline": "",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi Asian-style dinners to send your indecisive mate 👀",
+     "subline": "Tea ideas, sorted 🙌",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi Asian-style dinners I'd pick over a takeaway 😏",
+     "subline": "",
+     "score": 7.1
+    },
+    {
+     "hook": "5 Aldi Asian-style dinners that make tea the main event 🔥",
+     "subline": "Hoisin, sweet chilli and more 😋",
+     "score": 5.3
+    }
+   ],
+   "built_at": "2026-12-29T05:53:15+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724609239176497174",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-29T06:30:15+00:00"
   }
  ]
 }
