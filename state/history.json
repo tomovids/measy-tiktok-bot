@@ -20961,6 +20961,99 @@
    "publish_id": "p_inbox_url~v2.7724609239176497174",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-29T06:30:15+00:00"
+  },
+  {
+   "date": "2026-12-29",
+   "hook": "5 Aldi cheesy dinners for when your student loan's low 😭🧀",
+   "subline": "",
+   "title": "5 Aldi cheesy dinners for when your student loan's low 😭🧀",
+   "caption": "💾 SAVE this for your next student-budget Aldi shop 😭🛒\n\n1. Chicken Chilli Cheese Gnocchi\n2. Beef & Broccoli Cheese Pie\n3. Sausage & Bean Wrap Pizzas\n4. Tuna & Sweetcorn Cheese Fritters\n5. Bacon & Cheddar Rösti Stack\n\nWhich cheesy dinner are you making first? 🧀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheesy #comfortfood",
+   "files": [
+    "card:new-chicken-chilli-cheese-gnocchi-70c76-1",
+    "card:new-beef-broccoli-cheese-pie-06e55-1",
+    "card:new-sausage-bean-wrap-pizzas-19209-1",
+    "card:new-tuna-sweetcorn-cheese-fritters-bdaff-1",
+    "card:new-bacon-cheddar-r-sti-stack-e1b64-1"
+   ],
+   "groups": [
+    "new-chicken-chilli-cheese-gnocchi-70c76",
+    "new-beef-broccoli-cheese-pie-06e55",
+    "new-sausage-bean-wrap-pizzas-19209",
+    "new-tuna-sweetcorn-cheese-fritters-bdaff",
+    "new-bacon-cheddar-r-sti-stack-e1b64"
+   ],
+   "dishes": [
+    "Chicken Chilli Cheese Gnocchi",
+    "Beef & Broccoli Cheese Pie",
+    "Sausage & Bean Wrap Pizzas",
+    "Tuna & Sweetcorn Cheese Fritters",
+    "Bacon & Cheddar Rösti Stack"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    304,
+    644
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "cheesy",
+    "angle": "students",
+    "label": "cheesy dinners",
+    "angle_text": "students / first flat / living alone on a budget"
+   },
+   "question": "Which cheesy dinner are you making first? 🧀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi cheesy dinners for when your student loan's low 😭🧀",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi cheesy dinners to send your uni housemate 👀🧀",
+     "subline": "Your next big shop, sorted 🛒",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi cheesy dinners that make solo tea worth it 😋🧀",
+     "subline": "Big cheese energy on a budget 💸",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Aldi cheesy dinners for your first flat era 🧀🛒",
+     "subline": "",
+     "score": 6.8
+    }
+   ],
+   "built_at": "2026-12-29T11:22:33+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-29-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724694549179697174",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-29T12:00:16+00:00"
   }
  ]
 }

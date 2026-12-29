@@ -15434,6 +15434,109 @@
    "publish_id": "p_inbox_url~v2.7724609525428324374",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-29T06:30:46+00:00"
+  },
+  {
+   "date": "2026-12-29",
+   "hook": "5 Aldi dinners under £2 a portion to end the tea debate 😂",
+   "subline": "",
+   "title": "5 Aldi dinners under £2 a portion to end the tea debate 😂",
+   "caption": "💾 SAVE this for when you've no idea what to cook this week 😩🛒\n\n1. Chickpea Korma Jackets\n2. Tuna Crunch Pasta Salad\n3. Ham & Broccoli Cheese Jackets\n4. Chicken Fajita Puff Pastry Pie\n5. Cheesy Bacon & Potato Soup\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-chickpea-korma-jackets-1a042-1",
+    "card:new-tuna-crunch-pasta-salad-b5abb-1",
+    "card:new-ham-broccoli-cheese-jackets-c87fd-1",
+    "card:new-chicken-fajita-puff-pastry-pie-62637-1",
+    "card:new-cheesy-bacon-potato-soup-10034-1"
+   ],
+   "groups": [
+    "new-chickpea-korma-jackets-1a042",
+    "new-tuna-crunch-pasta-salad-b5abb",
+    "new-ham-broccoli-cheese-jackets-c87fd",
+    "new-chicken-fajita-puff-pastry-pie-62637",
+    "new-cheesy-bacon-potato-soup-10034"
+   ],
+   "dishes": [
+    "Chickpea Korma Jackets",
+    "Tuna Crunch Pasta Salad",
+    "Ham & Broccoli Cheese Jackets",
+    "Chicken Fajita Puff Pastry Pie",
+    "Cheesy Bacon & Potato Soup"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    192,
+    548
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "under-2",
+    "angle": "no-idea",
+    "label": "dinners under £2 a portion",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners under £2 a portion when tea's a mystery 😩💸",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion to send your mate 👀",
+     "subline": "Let them pick tonight's tea 🙌",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion with takeaway vibes 😏",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion you'll want on repeat 😋",
+     "subline": "Ready in 25 minutes or less ⏰",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion to end the tea debate 😂",
+     "subline": "",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion for your next big shop 🛒",
+     "subline": "Five ideas, one less thing to plan 🙌",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-29T11:27:22+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-29-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724694640141633558",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-29T12:00:47+00:00"
   }
  ]
 }
