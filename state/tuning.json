@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 124,
+ "scored_posts": 125,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -17,8 +17,8 @@
    },
    "under-150": {
     "mult": 2.0,
-    "posts": 7,
-    "avg_ratio": 4.61
+    "posts": 8,
+    "avg_ratio": 4.62
    },
    "creamy": {
     "mult": 0.84,
@@ -213,9 +213,9 @@
     "avg_ratio": 1.58
    },
    "saturday": {
-    "mult": 0.84,
-    "posts": 1,
-    "avg_ratio": 0.36
+    "mult": 1.6,
+    "posts": 2,
+    "avg_ratio": 2.51
    }
   },
   "lead": {
@@ -325,9 +325,9 @@
     "avg_ratio": 0.75
    },
    "cheesy-bbq-loaded-potatoes": {
-    "mult": 1.9,
-    "posts": 5,
-    "avg_ratio": 2.44
+    "mult": 2.0,
+    "posts": 6,
+    "avg_ratio": 2.81
    },
    "creamy-peri-peri-chicken-pasta": {
     "mult": 0.94,
@@ -598,8 +598,8 @@
   "store": {
    "aldi": {
     "mult": 2.0,
-    "posts": 84,
-    "avg_ratio": 2.65
+    "posts": 85,
+    "avg_ratio": 2.67
    },
    "sainsburys": {
     "mult": 1.43,
