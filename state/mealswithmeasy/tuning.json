@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 110,
+ "scored_posts": 111,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -66,9 +66,9 @@
     "avg_ratio": 1.82
    },
    "pasta": {
-    "mult": 1.07,
-    "posts": 5,
-    "avg_ratio": 1.11
+    "mult": 1.04,
+    "posts": 6,
+    "avg_ratio": 1.06
    },
    "sticky": {
     "mult": 1.41,
@@ -118,9 +118,9 @@
     "avg_ratio": 1.85
    },
    "weekly-shop": {
-    "mult": 1.02,
-    "posts": 6,
-    "avg_ratio": 1.03
+    "mult": 1.0,
+    "posts": 7,
+    "avg_ratio": 1.0
    },
    "cosy": {
     "mult": 1.01,
@@ -280,9 +280,9 @@
     "avg_ratio": 1.37
    },
    "creamy-peri-peri-chicken-pasta": {
-    "mult": 1.07,
-    "posts": 7,
-    "avg_ratio": 1.1
+    "mult": 1.05,
+    "posts": 8,
+    "avg_ratio": 1.06
    },
    "cheesy-buffalo-chicken-potato-skins": {
     "mult": 1.28,
@@ -512,9 +512,9 @@
     "avg_ratio": 1.59
    },
    "traderjoes": {
-    "mult": 1.22,
-    "posts": 37,
-    "avg_ratio": 1.24
+    "mult": 1.21,
+    "posts": 38,
+    "avg_ratio": 1.23
    }
   }
  },

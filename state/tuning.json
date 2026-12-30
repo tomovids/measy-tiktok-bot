@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 128,
+ "scored_posts": 129,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -18,7 +18,7 @@
    "under-150": {
     "mult": 2.0,
     "posts": 9,
-    "avg_ratio": 6.46
+    "avg_ratio": 6.48
    },
    "creamy": {
     "mult": 0.93,
@@ -27,8 +27,8 @@
    },
    "pasta": {
     "mult": 2.0,
-    "posts": 5,
-    "avg_ratio": 2.8
+    "posts": 6,
+    "avg_ratio": 2.83
    },
    "sausage": {
     "mult": 1.89,
@@ -145,7 +145,7 @@
    "payday": {
     "mult": 2.0,
     "posts": 11,
-    "avg_ratio": 4.52
+    "avg_ratio": 4.54
    },
    "sunday-reset": {
     "mult": 1.28,
@@ -183,9 +183,9 @@
     "avg_ratio": 2.93
    },
    "takeaway": {
-    "mult": 1.25,
-    "posts": 9,
-    "avg_ratio": 1.33
+    "mult": 1.38,
+    "posts": 10,
+    "avg_ratio": 1.49
    },
    "midweek": {
     "mult": 1.4,
@@ -330,9 +330,9 @@
     "avg_ratio": 3.36
    },
    "creamy-peri-peri-chicken-pasta": {
-    "mult": 0.97,
-    "posts": 1,
-    "avg_ratio": 0.89
+    "mult": 1.37,
+    "posts": 2,
+    "avg_ratio": 1.93
    },
    "sweet-chilli-chicken-noodles": {
     "mult": 1.38,
@@ -597,7 +597,7 @@
    "new-smoky-bbq-chicken-potato-tray-00253": {
     "mult": 2.0,
     "posts": 1,
-    "avg_ratio": 13.98
+    "avg_ratio": 14.12
    }
   },
   "store": {
@@ -618,8 +618,8 @@
    },
    "lidl": {
     "mult": 2.0,
-    "posts": 11,
-    "avg_ratio": 3.4
+    "posts": 12,
+    "avg_ratio": 3.38
    },
    "tesco": {
     "mult": 2.0,
@@ -644,7 +644,7 @@
   {
    "hook": "5 Lidl dinners to feed the lot when money's tight 😩🙌",
    "subline": "Stretch your shop till payday 🙌",
-   "views": 20485,
+   "views": 20680,
    "store": "lidl"
   },
   {

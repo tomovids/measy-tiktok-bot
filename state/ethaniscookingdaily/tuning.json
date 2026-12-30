@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 109,
+ "scored_posts": 110,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -18,7 +18,7 @@
    "cheesy": {
     "mult": 1.77,
     "posts": 9,
-    "avg_ratio": 2.02
+    "avg_ratio": 2.03
    },
    "fakeaway": {
     "mult": 1.43,
@@ -26,9 +26,9 @@
     "avg_ratio": 1.65
    },
    "quick": {
-    "mult": 1.52,
-    "posts": 4,
-    "avg_ratio": 1.9
+    "mult": 1.47,
+    "posts": 5,
+    "avg_ratio": 1.76
    },
    "rice": {
     "mult": 1.51,
@@ -133,7 +133,7 @@
     "avg_ratio": 2.19
    },
    "no-idea": {
-    "mult": 1.49,
+    "mult": 1.5,
     "posts": 10,
     "avg_ratio": 1.64
    },
@@ -173,9 +173,9 @@
     "avg_ratio": 1.59
    },
    "cosy": {
-    "mult": 1.75,
-    "posts": 11,
-    "avg_ratio": 1.95
+    "mult": 1.71,
+    "posts": 12,
+    "avg_ratio": 1.89
    },
    "taste-cheap": {
     "mult": 1.44,
@@ -335,9 +335,9 @@
     "avg_ratio": 1.52
    },
    "cheesy-bbq-chicken-loaded-fries": {
-    "mult": 1.28,
-    "posts": 2,
-    "avg_ratio": 1.71
+    "mult": 1.27,
+    "posts": 3,
+    "avg_ratio": 1.53
    },
    "garlic-butter-flatbreads": {
     "mult": 1.11,
@@ -578,8 +578,8 @@
    },
    "aldi": {
     "mult": 1.47,
-    "posts": 54,
-    "avg_ratio": 1.5
+    "posts": 55,
+    "avg_ratio": 1.49
    }
   }
  },
@@ -599,7 +599,7 @@
   {
    "hook": "5 Aldi Dinners for a Cosy Night In 🫶",
    "subline": "",
-   "views": 4032,
+   "views": 4055,
    "store": "aldi"
   },
   {
