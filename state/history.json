@@ -21157,6 +21157,109 @@
    "publish_id": "p_inbox_url~v2.7724756400014657558",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-29T16:00:16+00:00"
+  },
+  {
+   "date": "2026-12-30",
+   "hook": "5 Lidl rice dinners to make while you wait for payday 💸🍚",
+   "subline": "",
+   "title": "5 Lidl rice dinners to make while you wait for payday 💸🍚",
+   "caption": "💾 SAVE this for the last stretch before payday 😭🛒\n\n1. Cheesy Chicken & Pepper Rice\n2. Hoisin Beef & Mushroom Rice\n3. Tuna Mayo Crunch Rice Bowls\n4. BBQ Bean & Cheddar Rice\n5. Chilli Jam Halloumi Rice Bowls\n\nWhich rice dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #ricebowl #fakeaway",
+   "files": [
+    "card:new-cheesy-chicken-pepper-rice-09154-1",
+    "card:new-hoisin-beef-mushroom-rice-c1bf5-1",
+    "card:new-tuna-mayo-crunch-rice-bowls-8cb6f-1",
+    "card:new-bbq-bean-cheddar-rice-6704f-1",
+    "card:new-chilli-jam-halloumi-rice-bowls-dbce3-1"
+   ],
+   "groups": [
+    "new-cheesy-chicken-pepper-rice-09154",
+    "new-hoisin-beef-mushroom-rice-c1bf5",
+    "new-tuna-mayo-crunch-rice-bowls-8cb6f",
+    "new-bbq-bean-cheddar-rice-6704f",
+    "new-chilli-jam-halloumi-rice-bowls-dbce3"
+   ],
+   "dishes": [
+    "Cheesy Chicken & Pepper Rice",
+    "Hoisin Beef & Mushroom Rice",
+    "Tuna Mayo Crunch Rice Bowls",
+    "BBQ Bean & Cheddar Rice",
+    "Chilli Jam Halloumi Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    356,
+    736
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "rice",
+    "angle": "payday",
+    "label": "rice bowls and rice dinners",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Which rice dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl rice bowls for the skint end of the month 😭🍚",
+     "subline": "Ready in 20 minutes or less ⏰",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Lidl rice dinners to make while you wait for payday 💸🍚",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Lidl rice dinners to send to your equally skint mate 😂🍚",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Lidl rice dinners with takeaway vibes for a skint week 😋🍚",
+     "subline": "Save these for your next Lidl shop 🛒",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Lidl rice bowls to make the end of the month tastier 😋",
+     "subline": "",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Lidl rice dinners for when tea needs a budget plan 😩🍚",
+     "subline": "",
+     "score": 4.5
+    }
+   ],
+   "built_at": "2026-12-30T07:14:51+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724992187276232726",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-30T07:15:57+00:00"
   }
  ]
 }
