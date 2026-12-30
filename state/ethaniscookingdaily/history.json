@@ -15846,6 +15846,104 @@
    "publish_id": "p_inbox_url~v2.7725065709998393366",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-30T12:00:39+00:00"
+  },
+  {
+   "date": "2026-12-30",
+   "hook": "5 Asda wraps & quesadillas I'd choose over a takeaway 😏",
+   "subline": "Big flavour, less delivery faff 🙌",
+   "title": "5 Asda wraps & quesadillas I'd choose over a takeaway 😏",
+   "caption": "💾 SAVE this for your next Asda shop when you need a little tea inspiration 😋🛒\n\n1. Beef Meatball Tikka Flatbreads\n2. Sausage Katsu Slaw Wraps\n3. Egg & Tomato Cheese Quesadillas\n4. Prawn Fajita Cheese Wraps\n5. Smoky Chickpea Flatbread Melts\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#asda #asdauk #asdafinds #budgetmeals #easydinner #ukfood #measy #wraps #flatbread",
+   "files": [
+    "card:new-beef-meatball-tikka-flatbreads-91bba-1",
+    "card:new-sausage-katsu-slaw-wraps-ebb83-1",
+    "card:new-egg-tomato-cheese-quesadillas-26079-1",
+    "card:new-prawn-fajita-cheese-wraps-b6f9c-1",
+    "card:new-smoky-chickpea-flatbread-melts-faac5-1"
+   ],
+   "groups": [
+    "new-beef-meatball-tikka-flatbreads-91bba",
+    "new-sausage-katsu-slaw-wraps-ebb83",
+    "new-egg-tomato-cheese-quesadillas-26079",
+    "new-prawn-fajita-cheese-wraps-b6f9c",
+    "new-smoky-chickpea-flatbread-melts-faac5"
+   ],
+   "dishes": [
+    "Beef Meatball Tikka Flatbreads",
+    "Sausage Katsu Slaw Wraps",
+    "Egg & Tomato Cheese Quesadillas",
+    "Prawn Fajita Cheese Wraps",
+    "Smoky Chickpea Flatbread Melts"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    296,
+    476
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "asda",
+   "brief": null,
+   "theme": {
+    "collection": "handheld",
+    "angle": "repeat",
+    "label": "wraps, flatbreads and quesadillas",
+    "angle_text": "dinners I'd make on repeat / always go down well"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.4,
+   "hook_candidates": [
+    {
+     "hook": "5 Asda wraps & quesadillas for a budget-friendly tea 💸",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Asda wraps & flatbreads to send your tea-planning mate 👀",
+     "subline": "",
+     "score": 4.7
+    },
+    {
+     "hook": "5 Asda wraps & quesadillas I'd choose over a takeaway 😏",
+     "subline": "Big flavour, less delivery faff 🙌",
+     "score": 7.4
+    },
+    {
+     "hook": "5 Asda wraps & flatbreads that deserve a spot on repeat 😋",
+     "subline": "",
+     "score": 6.7
+    },
+    {
+     "hook": "5 Asda wraps & quesadillas to settle the tea debate 😂",
+     "subline": "",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-30T15:27:37+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725127563391158294",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-30T16:00:38+00:00"
   }
  ]
 }

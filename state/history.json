@@ -21358,6 +21358,104 @@
    "publish_id": "p_inbox_url~v2.7725065628473903126",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-30T12:00:13+00:00"
+  },
+  {
+   "date": "2026-12-30",
+   "hook": "5 Aldi chicken dinners to make choosing tea easy 🙌",
+   "subline": "",
+   "title": "5 Aldi chicken dinners to make choosing tea easy 🙌",
+   "caption": "💾 SAVE this for the next time nobody knows what to make for tea 😩🍗\n\n1. Tikka Chicken Pasta\n2. Coronation Chicken Wrap Melts\n3. Honey Mustard Chicken Loaded Chips\n4. BBQ Chicken Bacon Naan Pizzas\n5. Salt & Pepper Chicken Fried Rice\n\nWhich chicken dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #chickenrecipes #chickendinner",
+   "files": [
+    "card:new-tikka-chicken-pasta-21bd7-1",
+    "card:new-coronation-chicken-wrap-melts-cb106-1",
+    "card:new-honey-mustard-chicken-loaded-chips-5d090-1",
+    "card:new-bbq-chicken-bacon-naan-pizzas-44faa-1",
+    "card:new-salt-pepper-chicken-fried-rice-fc9ba-1"
+   ],
+   "groups": [
+    "new-tikka-chicken-pasta-21bd7",
+    "new-coronation-chicken-wrap-melts-cb106",
+    "new-honey-mustard-chicken-loaded-chips-5d090",
+    "new-bbq-chicken-bacon-naan-pizzas-44faa",
+    "new-salt-pepper-chicken-fried-rice-fc9ba"
+   ],
+   "dishes": [
+    "Tikka Chicken Pasta",
+    "Coronation Chicken Wrap Melts",
+    "Honey Mustard Chicken Loaded Chips",
+    "BBQ Chicken Bacon Naan Pizzas",
+    "Salt & Pepper Chicken Fried Rice"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    436,
+    752
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "chicken",
+    "angle": "send",
+    "label": "chicken dinners",
+    "angle_text": "send this to someone (partner, housemate, the group chat, your mum) who never knows what to cook"
+   },
+   "question": "Which chicken dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi chicken dinners for a midweek cooking slump 😩",
+     "subline": "",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi chicken dinners for £3 a portion or less 💸",
+     "subline": "Big flavour for the big shop 😋",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi chicken dinners to send your tea-planning partner 👀",
+     "subline": "Let them pick tonight's tea 😂",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi chicken dinners when takeaway's calling 😏",
+     "subline": "",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi chicken dinners to make choosing tea easy 🙌",
+     "subline": "",
+     "score": 7.2
+    }
+   ],
+   "built_at": "2026-12-30T15:22:20+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725127467979147286",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-30T16:00:13+00:00"
   }
  ]
 }
