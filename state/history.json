@@ -21260,6 +21260,104 @@
    "publish_id": "p_inbox_url~v2.7724992187276232726",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-30T07:15:57+00:00"
+  },
+  {
+   "date": "2026-12-30",
+   "hook": "5 Aldi sticky, saucy dinners for post-work slumps 😩",
+   "subline": "",
+   "title": "5 Aldi sticky, saucy dinners for post-work slumps 😩",
+   "caption": "💾 SAVE this for when you've clocked off and can't face cooking — full recipes and the shopping list are in the Measy app 😩🛒\n\n1. Sweet Chilli Salmon Potatoes\n2. Pineapple Sweet & Sour Chicken\n3. Sticky BBQ Pork & Apple Traybake\n4. Honey Mustard Bacon Gnocchi\n5. Honey Chilli Cauliflower Wraps\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #stickychicken #fakeaway",
+   "files": [
+    "card:new-sweet-chilli-salmon-potatoes-d29f4-1",
+    "card:new-pineapple-sweet-sour-chicken-6bbb2-1",
+    "card:new-sticky-bbq-pork-apple-traybake-14fd6-1",
+    "card:new-honey-mustard-bacon-gnocchi-5c7f3-1",
+    "card:new-honey-chilli-cauliflower-wraps-8f6a6-1"
+   ],
+   "groups": [
+    "new-sweet-chilli-salmon-potatoes-d29f4",
+    "new-pineapple-sweet-sour-chicken-6bbb2",
+    "new-sticky-bbq-pork-apple-traybake-14fd6",
+    "new-honey-mustard-bacon-gnocchi-5c7f3",
+    "new-honey-chilli-cauliflower-wraps-8f6a6"
+   ],
+   "dishes": [
+    "Sweet Chilli Salmon Potatoes",
+    "Pineapple Sweet & Sour Chicken",
+    "Sticky BBQ Pork & Apple Traybake",
+    "Honey Mustard Bacon Gnocchi",
+    "Honey Chilli Cauliflower Wraps"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    196,
+    564
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "sticky",
+    "angle": "tired",
+    "label": "sticky, saucy dinners",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi sticky, saucy dinners for post-work slumps 😩",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi saucy dinners that go easy on your budget 💸",
+     "subline": "All £2.31 a portion or less 👀",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi sticky dinners to send your knackered mate 👀",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi saucy dinners for a can't-be-bothered takeaway fix 😏",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi saucy dinners worth getting off the sofa for 😋",
+     "subline": "Sticky, tasty and worth the effort 🙌",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2026-12-30T11:22:32+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-30-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725065628473903126",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-30T12:00:13+00:00"
   }
  ]
 }

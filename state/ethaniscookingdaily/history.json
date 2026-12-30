@@ -15743,6 +15743,109 @@
    "publish_id": "p_inbox_url~v2.7724980582714902550",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-30T06:30:33+00:00"
+  },
+  {
+   "date": "2026-12-30",
+   "hook": "5 Aldi sausage dinners for the skint end of the month 😭💸",
+   "subline": "Tea is sorted 🛒",
+   "title": "5 Aldi sausage dinners for the skint end of the month 😭💸",
+   "caption": "💾 SAVE this for the week before payday 😭🛒\n\n1. Sausage & Red Pesto Pasta Bake\n2. Sticky Marmalade Sausage Noodles\n3. Golden Sausage Quesadillas\n4. Creamy Sausage Broccoli Soup\n5. Cheesy Sausage Lasagne Soup\n\nWhich sausage dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #sausagerecipes #comfortfood",
+   "files": [
+    "card:new-sausage-red-pesto-pasta-bake-db78a-1",
+    "card:new-sticky-marmalade-sausage-noodles-e265b-1",
+    "card:new-golden-sausage-quesadillas-b1a95-1",
+    "card:new-creamy-sausage-broccoli-soup-60c79-1",
+    "card:new-cheesy-sausage-lasagne-soup-45fe5-1"
+   ],
+   "groups": [
+    "new-sausage-red-pesto-pasta-bake-db78a",
+    "new-sticky-marmalade-sausage-noodles-e265b",
+    "new-golden-sausage-quesadillas-b1a95",
+    "new-creamy-sausage-broccoli-soup-60c79",
+    "new-cheesy-sausage-lasagne-soup-45fe5"
+   ],
+   "dishes": [
+    "Sausage & Red Pesto Pasta Bake",
+    "Sticky Marmalade Sausage Noodles",
+    "Golden Sausage Quesadillas",
+    "Creamy Sausage Broccoli Soup",
+    "Cheesy Sausage Lasagne Soup"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    100,
+    492
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "sausage",
+    "angle": "payday",
+    "label": "sausage dinners",
+    "angle_text": "skint until payday / end of the month money is tight"
+   },
+   "question": "Which sausage dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi sausage dinners for the skint end of the month 😭💸",
+     "subline": "Tea is sorted 🛒",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Aldi sausage dinners for £1.49 a portion or less 💸",
+     "subline": "",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi sausage dinners to send your skint group chat 👀",
+     "subline": "Let them pick tea 😋",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi sausage dinners for your takeaway cravings 😏",
+     "subline": "",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi sausage dinners proving budget tea can be brilliant 😋",
+     "subline": "",
+     "score": 5.2
+    },
+    {
+     "hook": "5 Aldi sausage dinners I'd make on a pre-payday budget 💸",
+     "subline": "From pasta bake to noodles 🍜",
+     "score": 7.7
+    }
+   ],
+   "built_at": "2026-12-30T11:27:05+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2026-12-30-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725065709998393366",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-30T12:00:39+00:00"
   }
  ]
 }
