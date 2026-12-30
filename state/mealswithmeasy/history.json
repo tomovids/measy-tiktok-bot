@@ -15727,6 +15727,109 @@
    "publish_id": "p_inbox_url~v2.7724756442913376278",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-29T16:00:32+00:00"
+  },
+  {
+   "date": "2026-12-30",
+   "hook": "5 Aldi wraps & quesadillas for a takeaway-style tea 😏",
+   "subline": "",
+   "title": "5 Aldi wraps & quesadillas for a takeaway-style tea 😏",
+   "caption": "💾 SAVE this for when you want a big-flavour tea without a big spend 😋💸\n\n1. Salt & Pepper Chicken Wraps\n2. Sweet Chilli Tuna Slaw Wraps\n3. Sausage Pesto Quesadillas\n4. Lemon Garlic Halloumi Wraps\n5. Ham & Broccoli Mustard Melts\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #wraps #flatbread",
+   "files": [
+    "card:new-salt-pepper-chicken-wraps-0de36-1",
+    "card:new-sweet-chilli-tuna-slaw-wraps-054a6-1",
+    "card:new-sausage-pesto-quesadillas-798da-1",
+    "card:new-lemon-garlic-halloumi-wraps-3e685-1",
+    "card:new-ham-broccoli-mustard-melts-92811-1"
+   ],
+   "groups": [
+    "new-salt-pepper-chicken-wraps-0de36",
+    "new-sweet-chilli-tuna-slaw-wraps-054a6",
+    "new-sausage-pesto-quesadillas-798da",
+    "new-lemon-garlic-halloumi-wraps-3e685",
+    "new-ham-broccoli-mustard-melts-92811"
+   ],
+   "dishes": [
+    "Salt & Pepper Chicken Wraps",
+    "Sweet Chilli Tuna Slaw Wraps",
+    "Sausage Pesto Quesadillas",
+    "Lemon Garlic Halloumi Wraps",
+    "Ham & Broccoli Mustard Melts"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    152,
+    564
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "handheld",
+    "angle": "taste-cheap",
+    "label": "wraps, flatbreads and quesadillas",
+    "angle_text": "cheap dinners that don't taste cheap"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi wraps & quesadillas for a midweek tea dilemma 😩",
+     "subline": "Big flavour, less dinner stress 👀",
+     "score": 5.4
+    },
+    {
+     "hook": "5 Aldi wraps & quesadillas: 5 portions under £16 😳💸",
+     "subline": "",
+     "score": 6.7
+    },
+    {
+     "hook": "5 Aldi wraps & quesadillas to send your other half 👀",
+     "subline": "Tea planning, sorted 🙌",
+     "score": 5.2
+    },
+    {
+     "hook": "5 Aldi wraps & quesadillas for a takeaway-style tea 😏",
+     "subline": "",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi wraps & quesadillas that make budget taste brilliant 😋",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi wraps & quesadillas ready in 20 minutes or less ⏰",
+     "subline": "",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2026-12-30T05:54:24+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-30-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7724980255924209686",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-30T06:30:17+00:00"
   }
  ]
 }
