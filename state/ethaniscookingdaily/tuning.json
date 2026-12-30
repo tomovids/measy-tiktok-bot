@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 108,
+ "scored_posts": 109,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -16,9 +16,9 @@
     "avg_ratio": 1.77
    },
    "cheesy": {
-    "mult": 1.48,
-    "posts": 8,
-    "avg_ratio": 1.66
+    "mult": 1.77,
+    "posts": 9,
+    "avg_ratio": 2.02
    },
    "fakeaway": {
     "mult": 1.43,
@@ -133,9 +133,9 @@
     "avg_ratio": 2.19
    },
    "no-idea": {
-    "mult": 1.21,
-    "posts": 9,
-    "avg_ratio": 1.28
+    "mult": 1.49,
+    "posts": 10,
+    "avg_ratio": 1.64
    },
    "tonight": {
     "mult": 1.22,
@@ -230,9 +230,9 @@
     "avg_ratio": 2.2
    },
    "loaded-bbq-beef-nachos": {
-    "mult": 1.39,
-    "posts": 5,
-    "avg_ratio": 1.62
+    "mult": 1.78,
+    "posts": 6,
+    "avg_ratio": 2.17
    },
    "cheesy-beef-bean-loaded-potatoes": {
     "mult": 1.24,
@@ -577,9 +577,9 @@
     "avg_ratio": 1.84
    },
    "aldi": {
-    "mult": 1.41,
-    "posts": 53,
-    "avg_ratio": 1.43
+    "mult": 1.47,
+    "posts": 54,
+    "avg_ratio": 1.5
    }
   }
  },
@@ -597,6 +597,12 @@
    "store": "lidl"
   },
   {
+   "hook": "5 Aldi Dinners for a Cosy Night In 🫶",
+   "subline": "",
+   "views": 4032,
+   "store": "aldi"
+  },
+  {
    "hook": "Too tired for a takeaway? 5 Aldi fakeaways 😩💸",
    "subline": "All the flavour, no delivery faff 🙌",
    "views": 3210,
@@ -612,12 +618,6 @@
    "hook": "5 Lidl cosy dinners to stretch your shop 💸🛒",
    "subline": "More meal, less faff 😋",
    "views": 2746,
-   "store": "lidl"
-  },
-  {
-   "hook": "5 Lidl Cheesy Dinners to Stretch You Until Payday 💸🧀",
-   "subline": "End-of-month heroes that taste like luxe 😳",
-   "views": 2585,
    "store": "lidl"
   }
  ]

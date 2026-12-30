@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 127,
+ "scored_posts": 128,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -17,8 +17,8 @@
    },
    "under-150": {
     "mult": 2.0,
-    "posts": 8,
-    "avg_ratio": 5.52
+    "posts": 9,
+    "avg_ratio": 6.46
    },
    "creamy": {
     "mult": 0.93,
@@ -144,8 +144,8 @@
    },
    "payday": {
     "mult": 2.0,
-    "posts": 10,
-    "avg_ratio": 3.58
+    "posts": 11,
+    "avg_ratio": 4.52
    },
    "sunday-reset": {
     "mult": 1.28,
@@ -593,6 +593,11 @@
     "mult": 0.81,
     "posts": 1,
     "avg_ratio": 0.25
+   },
+   "new-smoky-bbq-chicken-potato-tray-00253": {
+    "mult": 2.0,
+    "posts": 1,
+    "avg_ratio": 13.98
    }
   },
   "store": {
@@ -613,8 +618,8 @@
    },
    "lidl": {
     "mult": 2.0,
-    "posts": 10,
-    "avg_ratio": 2.34
+    "posts": 11,
+    "avg_ratio": 3.4
    },
    "tesco": {
     "mult": 2.0,
@@ -637,6 +642,12 @@
    "store": "tesco"
   },
   {
+   "hook": "5 Lidl dinners to feed the lot when money's tight 😩🙌",
+   "subline": "Stretch your shop till payday 🙌",
+   "views": 20485,
+   "store": "lidl"
+  },
+  {
    "hook": "5 Aldi Beef Dinners That Beat a Takeaway 🤤",
    "subline": "Loaded, sticky and proper tasty 😋",
    "views": 16604,
@@ -652,12 +663,6 @@
    "hook": "5 Aldi Dinners When You Have NO Idea — Under £2 a portion 😩🍝",
    "subline": "Dinner sorted when you can't be bothered 😩",
    "views": 13975,
-   "store": "aldi"
-  },
-  {
-   "hook": "5 Aldi Rice Bowls from £2.77 a portion 😳🍚",
-   "subline": "Cheap, saucy and proper tasty 😋",
-   "views": 13861,
    "store": "aldi"
   }
  ]

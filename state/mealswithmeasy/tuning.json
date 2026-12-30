@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 109,
+ "scored_posts": 110,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -36,9 +36,9 @@
     "avg_ratio": 1.27
    },
    "beef": {
-    "mult": 1.5,
-    "posts": 5,
-    "avg_ratio": 1.79
+    "mult": 1.46,
+    "posts": 6,
+    "avg_ratio": 1.68
    },
    "mexican": {
     "mult": 1.02,
@@ -103,9 +103,9 @@
   },
   "angle": {
    "payday": {
-    "mult": 1.17,
-    "posts": 7,
-    "avg_ratio": 1.24
+    "mult": 1.16,
+    "posts": 8,
+    "avg_ratio": 1.23
    },
    "takeaway": {
     "mult": 1.52,
@@ -220,9 +220,9 @@
     "avg_ratio": 1.62
    },
    "sticky-garlic-beef-loaded-fries": {
-    "mult": 1.61,
-    "posts": 4,
-    "avg_ratio": 2.06
+    "mult": 1.55,
+    "posts": 5,
+    "avg_ratio": 1.88
    },
    "hot-honey-chicken-flatbread-pizzas": {
     "mult": 1.29,
@@ -503,7 +503,7 @@
   "store": {
    "walmart": {
     "mult": 1.12,
-    "posts": 31,
+    "posts": 32,
     "avg_ratio": 1.13
    },
    "aldius": {
