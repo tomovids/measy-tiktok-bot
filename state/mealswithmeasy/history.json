@@ -16036,6 +16036,104 @@
    "publish_id": "p_inbox_url~v2.7725127512841308182",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-30T16:00:26+00:00"
+  },
+  {
+   "date": "2026-12-31",
+   "hook": "5 Aldi Dinners Under £3 a Portion for Knackered Nights 💸",
+   "subline": "",
+   "title": "5 Aldi Dinners Under £3 a Portion for Knackered Nights 💸",
+   "caption": "💾 SAVE this for your next Aldi shop when you need tea sorted after a long day 😩🛒\n\n1. Tuna Fajita Pasta Skillet\n2. Cheesy BBQ Bean Potato Hash\n3. Pizza Pepper Toasties\n4. Chicken & Leek Stuffing Skillet\n5. Smoky Bacon & Bean Egg Skillet\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #dinnerideas #mealideas",
+   "files": [
+    "card:new-tuna-fajita-pasta-skillet-e4559-1",
+    "card:new-cheesy-bbq-bean-potato-hash-50012-1",
+    "card:new-pizza-pepper-toasties-38318-1",
+    "card:new-chicken-leek-stuffing-skillet-89d42-1",
+    "card:new-smoky-bacon-bean-egg-skillet-efef0-1"
+   ],
+   "groups": [
+    "new-tuna-fajita-pasta-skillet-e4559",
+    "new-cheesy-bbq-bean-potato-hash-50012",
+    "new-pizza-pepper-toasties-38318",
+    "new-chicken-leek-stuffing-skillet-89d42",
+    "new-smoky-bacon-bean-egg-skillet-efef0"
+   ],
+   "dishes": [
+    "Tuna Fajita Pasta Skillet",
+    "Cheesy BBQ Bean Potato Hash",
+    "Pizza Pepper Toasties",
+    "Chicken & Leek Stuffing Skillet",
+    "Smoky Bacon & Bean Egg Skillet"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Sunny summer evening, warm light on the facade, pastel sky, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    348,
+    676
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "anything",
+    "angle": "tired",
+    "label": "a mix of the best dinners",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.1,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Dinners for When You've Got Nothing Left After Work 😩",
+     "subline": "Tea without the long wait ⏰",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi Dinners Under £3 a Portion for Knackered Nights 💸",
+     "subline": "",
+     "score": 8.1
+    },
+    {
+     "hook": "5 Aldi Dinners to Send Your Other Half After a Long Day 👀",
+     "subline": "A little hint for tonight's tea 😏",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi Dinners for a Knackered Night Without the Takeaway 😩",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Meals I'd Make When Thursday Has Worn Me Out 😭",
+     "subline": "",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-31T05:55:59+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725351668682000406",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-31T06:30:32+00:00"
   }
  ]
 }

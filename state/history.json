@@ -21456,6 +21456,109 @@
    "publish_id": "p_inbox_url~v2.7725127467979147286",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-30T16:00:13+00:00"
+  },
+  {
+   "date": "2026-12-31",
+   "hook": "A full week of Aldi dinners for £13 💸 sausage tea sorted 😋",
+   "subline": "",
+   "title": "A full week of Aldi dinners for £13 💸 sausage tea sorted 😋",
+   "caption": "💾 SAVE this for your next Aldi shop when you need a week's worth of tea ideas 😩🛒\n\n1. Cheesy Sausage Sloppy Joes\n2. Peanut Sausage Noodle Stir-Fry\n3. Cheeseburger Sausage Wraps\n4. Sausage & Egg Fried Noodles\n5. Pineapple Sausage Fried Rice\n\nWhich sausage dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #sausagerecipes #comfortfood",
+   "files": [
+    "card:new-cheesy-sausage-sloppy-joes-26f1d-1",
+    "card:new-peanut-sausage-noodle-stir-fry-210ef-1",
+    "card:new-cheeseburger-sausage-wraps-05512-1",
+    "card:new-sausage-egg-fried-noodles-d927b-1",
+    "card:new-pineapple-sausage-fried-rice-e743f-1"
+   ],
+   "groups": [
+    "new-cheesy-sausage-sloppy-joes-26f1d",
+    "new-peanut-sausage-noodle-stir-fry-210ef",
+    "new-cheeseburger-sausage-wraps-05512",
+    "new-sausage-egg-fried-noodles-d927b",
+    "new-pineapple-sausage-fried-rice-e743f"
+   ],
+   "dishes": [
+    "Cheesy Sausage Sloppy Joes",
+    "Peanut Sausage Noodle Stir-Fry",
+    "Cheeseburger Sausage Wraps",
+    "Sausage & Egg Fried Noodles",
+    "Pineapple Sausage Fried Rice"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    348,
+    692
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "sausage",
+    "angle": "full-week",
+    "label": "sausage dinners",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which sausage dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "A full week of Aldi dinners for £13 💸 sausage tea sorted 😋",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "Full week of Aldi dinners for £13 🛒 sausage, zero tea panic 😩",
+     "subline": "Save the planning for something else 😏",
+     "score": 5.5
+    },
+    {
+     "hook": "A full week of Aldi dinners for £13 💸 sausage night, five ways 🤯",
+     "subline": "",
+     "score": 6.8
+    },
+    {
+     "hook": "Full week of Aldi dinners for £13 🛒 send a sausage fan this 👀",
+     "subline": "Let them pick the first one 👇",
+     "score": 6.2
+    },
+    {
+     "hook": "A full week of Aldi dinners for £13 😳 sausage, but make it fun 🔥",
+     "subline": "",
+     "score": 5.4
+    },
+    {
+     "hook": "Full week of Aldi dinners for £13 💸 sausage over takeaway 😏",
+     "subline": "Five dinners worth staying in for 😋",
+     "score": 5.8
+    }
+   ],
+   "built_at": "2026-12-31T05:53:24+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725351545017042966",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-31T06:30:16+00:00"
   }
  ]
 }
