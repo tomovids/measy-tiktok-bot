@@ -21657,6 +21657,104 @@
    "publish_id": "p_inbox_url~v2.7725436718828488726",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-31T12:00:15+00:00"
+  },
+  {
+   "date": "2026-12-31",
+   "hook": "5 Aldi Mexican-style dinners for £3 a portion or less 💸",
+   "subline": "",
+   "title": "5 Aldi Mexican-style dinners for £3 a portion or less 💸",
+   "caption": "💾 SAVE this for a Thursday when you've got nothing left in the tank 😩🌮\n\n1. Beef & Sweetcorn Burritos\n2. Sausage & Potato Breakfast Tacos\n3. Halloumi & Bean Burritos\n4. Pork & Pepper Loaded Nachos\n5. Prawn & Sweetcorn Burritos\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #quesadilla #mexicanfood",
+   "files": [
+    "card:new-beef-sweetcorn-burritos-b07e2-1",
+    "card:new-sausage-potato-breakfast-tacos-5d830-1",
+    "card:new-halloumi-bean-burritos-47501-1",
+    "card:new-pork-pepper-loaded-nachos-95344-1",
+    "card:new-prawn-sweetcorn-burritos-3269a-1"
+   ],
+   "groups": [
+    "new-beef-sweetcorn-burritos-b07e2",
+    "new-sausage-potato-breakfast-tacos-5d830",
+    "new-halloumi-bean-burritos-47501",
+    "new-pork-pepper-loaded-nachos-95344",
+    "new-prawn-sweetcorn-burritos-3269a"
+   ],
+   "dishes": [
+    "Beef & Sweetcorn Burritos",
+    "Sausage & Potato Breakfast Tacos",
+    "Halloumi & Bean Burritos",
+    "Pork & Pepper Loaded Nachos",
+    "Prawn & Sweetcorn Burritos"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    348,
+    740
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "mexican",
+    "angle": "midweek",
+    "label": "Mexican-style dinners (tacos, quesadillas, burritos, nachos)",
+    "angle_text": "midweek slump: you've got nothing left by Wednesday"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 7.7,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Mexican-style dinners for the Thursday slump 😩🌮",
+     "subline": "Tea sorted when you're knackered 🙌",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Mexican-style dinners for £3 a portion or less 💸",
+     "subline": "",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Aldi Mexican-style dinners to send your tea partner 🌮",
+     "subline": "Let them pick tonight's dinner 👀",
+     "score": 5.2
+    },
+    {
+     "hook": "5 Aldi Mexican-style dinners for your next takeaway night 😏",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi Mexican-style dinners that make midweek worth it 😋",
+     "subline": "",
+     "score": 6.0
+    }
+   ],
+   "built_at": "2026-12-31T15:22:26+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725498565304420374",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-31T16:00:16+00:00"
   }
  ]
 }
