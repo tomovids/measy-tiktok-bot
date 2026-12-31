@@ -21559,6 +21559,104 @@
    "publish_id": "p_inbox_url~v2.7725351545017042966",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-31T06:30:16+00:00"
+  },
+  {
+   "date": "2026-12-31",
+   "hook": "5 Aldi comfort dinners I'd pick over a takeaway tonight 😏",
+   "subline": "",
+   "title": "5 Aldi comfort dinners I'd pick over a takeaway tonight 😏",
+   "caption": "💾 SAVE this for when tonight's tea needs a little comfort 😩🛒\n\n1. Creamy Chicken & Chorizo Fusilli\n2. Sticky Hoisin Sausage Wedges\n3. Bacon & Sweetcorn Pesto Toasties\n4. Tikka Halloumi Loaded Pittas\n5. Golden Chicken Kiev Rice Bowls\n\nWhich one are you making for tea tonight? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #comfortfood #cosydinner",
+   "files": [
+    "card:new-creamy-chicken-chorizo-fusilli-37834-1",
+    "card:new-sticky-hoisin-sausage-wedges-c4cb7-1",
+    "card:new-bacon-sweetcorn-pesto-toasties-ebd70-1",
+    "card:new-tikka-halloumi-loaded-pittas-b3776-1",
+    "card:new-golden-chicken-kiev-rice-bowls-b752b-1"
+   ],
+   "groups": [
+    "new-creamy-chicken-chorizo-fusilli-37834",
+    "new-sticky-hoisin-sausage-wedges-c4cb7",
+    "new-bacon-sweetcorn-pesto-toasties-ebd70",
+    "new-tikka-halloumi-loaded-pittas-b3776",
+    "new-golden-chicken-kiev-rice-bowls-b752b"
+   ],
+   "dishes": [
+    "Creamy Chicken & Chorizo Fusilli",
+    "Sticky Hoisin Sausage Wedges",
+    "Bacon & Sweetcorn Pesto Toasties",
+    "Tikka Halloumi Loaded Pittas",
+    "Golden Chicken Kiev Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Evening just after rain, wet tarmac reflecting the glowing shop front, clearing sky, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    300,
+    584
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "comfort",
+    "angle": "tonight",
+    "label": "cosy comfort food",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Which one are you making for tea tonight? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 7.7,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi comfort dinners to settle tonight's tea dilemma 😩",
+     "subline": "Cosy tea, decision made 🙌",
+     "score": 6.4
+    },
+    {
+     "hook": "5 Aldi comfort dinners for under £3 a portion 💸",
+     "subline": "",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Aldi comfort dinners to send your other half for tonight 👀",
+     "subline": "",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi comfort dinners I'd pick over a takeaway tonight 😏",
+     "subline": "",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Aldi comfort dinners that make tonight feel like a treat 😋",
+     "subline": "Big comfort, no tea-time debate 🫶",
+     "score": 6.1
+    }
+   ],
+   "built_at": "2026-12-31T11:22:22+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2026-12-31-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725436718828488726",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-31T12:00:15+00:00"
   }
  ]
 }

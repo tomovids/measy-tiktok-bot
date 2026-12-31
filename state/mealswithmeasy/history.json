@@ -16134,6 +16134,109 @@
    "publish_id": "p_inbox_url~v2.7725351668682000406",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-31T06:30:32+00:00"
+  },
+  {
+   "date": "2026-12-31",
+   "hook": "5 Aldi dinners under £2 a portion to beat a takeaway 😏💸",
+   "subline": "Big flavour, smaller bill 👀",
+   "title": "5 Aldi dinners under £2 a portion to beat a takeaway 😏💸",
+   "caption": "💾 SAVE this for the next time a takeaway is calling your name 😩💸\n\n1. Pork Keema Pea Pittas\n2. Bacon Bean Burrito Bake\n3. Cheddar Broccoli Potato Cakes\n4. Halloumi Katsu Curry Noodles\n5. Honey Mustard Sausage Hot Dogs\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-pork-keema-pea-pittas-d926d-1",
+    "card:new-bacon-bean-burrito-bake-6cad3-1",
+    "card:new-cheddar-broccoli-potato-cakes-3fded-1",
+    "card:new-halloumi-katsu-curry-noodles-6fbc3-1",
+    "card:new-honey-mustard-sausage-hot-dogs-99355-1"
+   ],
+   "groups": [
+    "new-pork-keema-pea-pittas-d926d",
+    "new-bacon-bean-burrito-bake-6cad3",
+    "new-cheddar-broccoli-potato-cakes-3fded",
+    "new-halloumi-katsu-curry-noodles-6fbc3",
+    "new-honey-mustard-sausage-hot-dogs-99355"
+   ],
+   "dishes": [
+    "Pork Keema Pea Pittas",
+    "Bacon Bean Burrito Bake",
+    "Cheddar Broccoli Potato Cakes",
+    "Halloumi Katsu Curry Noodles",
+    "Honey Mustard Sausage Hot Dogs"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    348,
+    680
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "under-2",
+    "angle": "takeaway",
+    "label": "dinners under £2 a portion",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners under £2 a portion to beat a takeaway 😏💸",
+     "subline": "Big flavour, smaller bill 👀",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion when tea's a mystery 😩",
+     "subline": "",
+     "score": 6.7
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion to send your other half 👀",
+     "subline": "Let them pick tonight's tea 😂",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi meals I'd make for under £2 a portion tonight 😋",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion for a Thursday treat 😍",
+     "subline": "Takeaway cravings sorted 😏",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Aldi dinners under £2 a portion for your next big shop 🛒",
+     "subline": "",
+     "score": 5.9
+    }
+   ],
+   "built_at": "2026-12-31T11:24:30+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2026-12-31-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725436760998004739",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2026-12-31T12:00:30+00:00"
   }
  ]
 }
