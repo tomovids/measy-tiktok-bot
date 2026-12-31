@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 110,
+ "scored_posts": 111,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -16,9 +16,9 @@
     "avg_ratio": 1.77
    },
    "cheesy": {
-    "mult": 1.77,
-    "posts": 9,
-    "avg_ratio": 2.03
+    "mult": 1.98,
+    "posts": 10,
+    "avg_ratio": 2.27
    },
    "fakeaway": {
     "mult": 1.43,
@@ -216,6 +216,11 @@
     "mult": 1.05,
     "posts": 1,
     "avg_ratio": 1.2
+   },
+   "monday": {
+    "mult": 1.87,
+    "posts": 1,
+    "avg_ratio": 4.46
    }
   },
   "lead": {
@@ -553,6 +558,11 @@
     "mult": 2.0,
     "posts": 1,
     "avg_ratio": 7.24
+   },
+   "new-sausage-cauliflower-cheese-a3ade": {
+    "mult": 1.87,
+    "posts": 1,
+    "avg_ratio": 4.46
    }
   },
   "store": {
@@ -562,9 +572,9 @@
     "avg_ratio": 1.52
    },
    "asda": {
-    "mult": 1.25,
-    "posts": 12,
-    "avg_ratio": 1.31
+    "mult": 1.45,
+    "posts": 13,
+    "avg_ratio": 1.56
    },
    "lidl": {
     "mult": 1.6,
@@ -603,6 +613,12 @@
    "store": "aldi"
   },
   {
+   "hook": "5 Asda cheesy dinners to kick off Monday on a budget 💸🧀",
+   "subline": "Big cheese energy, less budget stress 😋",
+   "views": 3669,
+   "store": "asda"
+  },
+  {
    "hook": "Too tired for a takeaway? 5 Aldi fakeaways 😩💸",
    "subline": "All the flavour, no delivery faff 🙌",
    "views": 3210,
@@ -613,12 +629,6 @@
    "subline": "Big flavour, tiny faff 😋",
    "views": 2914,
    "store": "sainsburys"
-  },
-  {
-   "hook": "5 Lidl cosy dinners to stretch your shop 💸🛒",
-   "subline": "More meal, less faff 😋",
-   "views": 2746,
-   "store": "lidl"
   }
  ]
 }

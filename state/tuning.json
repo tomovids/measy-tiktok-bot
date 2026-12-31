@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 129,
+ "scored_posts": 130,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -81,9 +81,9 @@
     "avg_ratio": 0.97
    },
    "fakeaway": {
-    "mult": 1.72,
-    "posts": 8,
-    "avg_ratio": 1.98
+    "mult": 2.0,
+    "posts": 9,
+    "avg_ratio": 2.53
    },
    "beef": {
     "mult": 2.0,
@@ -194,8 +194,8 @@
    },
    "cosy": {
     "mult": 2.0,
-    "posts": 10,
-    "avg_ratio": 2.4
+    "posts": 11,
+    "avg_ratio": 2.81
    },
    "monday": {
     "mult": 1.54,
@@ -598,13 +598,18 @@
     "mult": 2.0,
     "posts": 1,
     "avg_ratio": 14.12
+   },
+   "new-beef-kebab-loaded-chips-7e3e6": {
+    "mult": 2.0,
+    "posts": 1,
+    "avg_ratio": 6.85
    }
   },
   "store": {
    "aldi": {
     "mult": 2.0,
-    "posts": 87,
-    "avg_ratio": 3.13
+    "posts": 88,
+    "avg_ratio": 3.18
    },
    "sainsburys": {
     "mult": 1.65,
