@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 130,
+ "scored_posts": 131,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -71,9 +71,9 @@
     "avg_ratio": 2.01
    },
    "asian": {
-    "mult": 1.31,
-    "posts": 3,
-    "avg_ratio": 1.63
+    "mult": 2.0,
+    "posts": 4,
+    "avg_ratio": 2.78
    },
    "handheld": {
     "mult": 0.98,
@@ -154,8 +154,8 @@
    },
    "no-idea": {
     "mult": 2.0,
-    "posts": 13,
-    "avg_ratio": 2.86
+    "posts": 14,
+    "avg_ratio": 3.11
    },
    "students": {
     "mult": 1.46,
@@ -603,13 +603,18 @@
     "mult": 2.0,
     "posts": 1,
     "avg_ratio": 6.85
+   },
+   "new-pork-soy-glazed-smash-burgers-3cf22": {
+    "mult": 2.0,
+    "posts": 1,
+    "avg_ratio": 6.24
    }
   },
   "store": {
    "aldi": {
     "mult": 2.0,
-    "posts": 88,
-    "avg_ratio": 3.18
+    "posts": 89,
+    "avg_ratio": 3.21
    },
    "sainsburys": {
     "mult": 1.65,

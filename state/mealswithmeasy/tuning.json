@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 112,
+ "scored_posts": 113,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -41,9 +41,9 @@
     "avg_ratio": 1.53
    },
    "mexican": {
-    "mult": 0.96,
-    "posts": 4,
-    "avg_ratio": 0.93
+    "mult": 1.13,
+    "posts": 5,
+    "avg_ratio": 1.2
    },
    "comfort": {
     "mult": 1.04,
@@ -173,9 +173,9 @@
     "avg_ratio": 0.94
    },
    "midweek": {
-    "mult": 1.27,
-    "posts": 3,
-    "avg_ratio": 1.55
+    "mult": 1.42,
+    "posts": 4,
+    "avg_ratio": 1.73
    },
    "plan-today": {
     "mult": 1.03,
@@ -508,6 +508,11 @@
     "mult": 2.0,
     "posts": 1,
     "avg_ratio": 46.81
+   },
+   "new-chicken-fajita-nachos-b2332": {
+    "mult": 1.32,
+    "posts": 1,
+    "avg_ratio": 2.28
    }
   },
   "store": {
@@ -528,8 +533,8 @@
    },
    "aldi": {
     "mult": 2.0,
-    "posts": 1,
-    "avg_ratio": 46.81
+    "posts": 2,
+    "avg_ratio": 24.54
    }
   }
  },
