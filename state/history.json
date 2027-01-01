@@ -21951,6 +21951,104 @@
    "publish_id": "p_inbox_url~v2.7725807800999479318",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-01T12:00:14+00:00"
+  },
+  {
+   "date": "2027-01-01",
+   "hook": "5 Aldi Italian-style dinners, £2.70 a portion or less 😳💸",
+   "subline": "",
+   "title": "5 Aldi Italian-style dinners, £2.70 a portion or less 😳💸",
+   "caption": "💾 SAVE this for your next Aldi shop when Friday tea needs sorting 😩🛒\n\n1. Sausage & Pesto Orzo\n2. Beef Lasagne-Style Orzo\n3. Salmon & Pea Creamy Gnocchi\n4. Creamy Pepperoni Pizza Orzo\n5. Creamy Lemon Prawn Gnocchi\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #pastarecipe #pastanight",
+   "files": [
+    "card:new-sausage-pesto-orzo-84b5a-1",
+    "card:new-beef-lasagne-orzo-f1e02-1",
+    "card:new-salmon-pea-creamy-gnocchi-3d10f-1",
+    "card:new-creamy-pepperoni-pizza-orzo-c09e8-1",
+    "card:new-creamy-lemon-prawn-gnocchi-bc195-1"
+   ],
+   "groups": [
+    "new-sausage-pesto-orzo-84b5a",
+    "new-beef-lasagne-orzo-f1e02",
+    "new-salmon-pea-creamy-gnocchi-3d10f",
+    "new-creamy-pepperoni-pizza-orzo-c09e8",
+    "new-creamy-lemon-prawn-gnocchi-bc195"
+   ],
+   "dishes": [
+    "Sausage & Pesto Orzo",
+    "Beef Lasagne-Style Orzo",
+    "Salmon & Pea Creamy Gnocchi",
+    "Creamy Pepperoni Pizza Orzo",
+    "Creamy Lemon Prawn Gnocchi"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Clear spring morning, trees in fresh green leaf beside the car park, soft sunshine, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    156,
+    624
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "italian",
+    "angle": "takeaway",
+    "label": "Italian-style dinners (pasta, gnocchi, orzo)",
+    "angle_text": "better than (and cheaper than) a takeaway"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi Italian-style dinners for post-work brain fog 😩🍝",
+     "subline": "",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi Italian-style dinners, £2.70 a portion or less 😳💸",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi Italian-style dinners to send your tea mate 👀🍝",
+     "subline": "Let them pick Friday's tea 😋",
+     "score": 4.5
+    },
+    {
+     "hook": "5 Aldi Italian-style dinners for a takeaway-free Friday 😏🍝",
+     "subline": "I'd pick these over a takeaway 😋",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi Italian-style dinners that taste like a treat 😋🍝",
+     "subline": "",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2027-01-01T15:22:41+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725869649216178198",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-01T16:00:15+00:00"
   }
  ]
 }
