@@ -16233,6 +16233,109 @@
    "publish_id": "p_inbox_url~v2.7725498664826980374",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2026-12-31T16:00:48+00:00"
+  },
+  {
+   "date": "2027-01-01",
+   "hook": "5 Aldi dinners: sticky, saucy & £1.79 a portion or less 💸",
+   "subline": "",
+   "title": "5 Aldi dinners: sticky, saucy & £1.79 a portion or less 💸",
+   "caption": "💾 SAVE this for a Friday tea you can plan before work 😋🛒\n\n1. Honey Mustard Pork & Pea Pasta\n2. Golden Hoisin Chicken Toasties\n3. Loaded Hot Honey Halloumi Nachos\n4. Crispy Chilli Fish Finger Pittas\n5. Ginger Soy Beef Naan Pizzas\n\nWhich sticky, saucy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #stickychicken #fakeaway",
+   "files": [
+    "card:new-honey-mustard-pork-pea-pasta-714e5-1",
+    "card:new-golden-hoisin-chicken-toasties-21a50-1",
+    "card:new-loaded-hot-honey-halloumi-nachos-59967-1",
+    "card:new-crispy-chilli-fish-finger-pittas-bfe52-1",
+    "card:new-ginger-soy-beef-naan-pizzas-fc454-1"
+   ],
+   "groups": [
+    "new-honey-mustard-pork-pea-pasta-714e5",
+    "new-golden-hoisin-chicken-toasties-21a50",
+    "new-loaded-hot-honey-halloumi-nachos-59967",
+    "new-crispy-chilli-fish-finger-pittas-bfe52",
+    "new-ginger-soy-beef-naan-pizzas-fc454"
+   ],
+   "dishes": [
+    "Honey Mustard Pork & Pea Pasta",
+    "Golden Hoisin Chicken Toasties",
+    "Loaded Hot Honey Halloumi Nachos",
+    "Crispy Chilli Fish Finger Pittas",
+    "Ginger Soy Beef Naan Pizzas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    144,
+    632
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "sticky",
+    "angle": "plan-today",
+    "label": "sticky, saucy dinners",
+    "angle_text": "sort tonight's dinner before you even get to work"
+   },
+   "question": "Which sticky, saucy dinner are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 7.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners: sticky, saucy tea planned before work 😩",
+     "subline": "One less thing to think about 🙌",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi dinners: sticky, saucy & £1.79 a portion or less 💸",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi dinners: send these sticky, saucy teas to your mate 👀",
+     "subline": "Get tonight's tea sorted before work 🙌",
+     "score": 5.7
+    },
+    {
+     "hook": "5 Aldi dinners with sticky, saucy takeaway vibes 😏",
+     "subline": "Friday tea plans start here 👀",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Aldi dinners for a sticky, saucy Friday night 😋",
+     "subline": "",
+     "score": 4.8
+    },
+    {
+     "hook": "5 Aldi dinners to fix your sticky, saucy cravings 🤤",
+     "subline": "",
+     "score": 4.7
+    }
+   ],
+   "built_at": "2027-01-01T05:57:01+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725719127918348290",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-01T06:30:41+00:00"
   }
  ]
 }
