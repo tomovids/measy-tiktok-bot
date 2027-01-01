@@ -16443,6 +16443,109 @@
    "publish_id": "p_inbox_url~v2.7725722752946276374",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-01T06:30:28+00:00"
+  },
+  {
+   "date": "2027-01-01",
+   "hook": "Full week of Aldi dinners for £16: creamy takeaway vibes 😏",
+   "subline": "",
+   "title": "Full week of Aldi dinners for £16: creamy takeaway vibes 😏",
+   "caption": "💾 SAVE this for your next Aldi shop and a week of creamy dinners 😋🛒\n\n1. Creamy Chicken Tikka Jackets\n2. Sausage & Mustard Bean Skillet\n3. Beefy Peppercorn Potato Skillet\n4. Tuna & Tomato Gnocchi Melt\n5. Cheesy Broccoli & Bean Mac\n\nWhich creamy dinner are you trying first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #creamypasta #comfortfood",
+   "files": [
+    "card:new-creamy-chicken-tikka-jackets-233ae-1",
+    "card:new-sausage-mustard-bean-skillet-90100-1",
+    "card:new-beefy-peppercorn-potato-skillet-a6939-1",
+    "card:new-tuna-tomato-gnocchi-melt-dd42e-1",
+    "card:new-cheesy-broccoli-bean-mac-a1f76-1"
+   ],
+   "groups": [
+    "new-creamy-chicken-tikka-jackets-233ae",
+    "new-sausage-mustard-bean-skillet-90100",
+    "new-beefy-peppercorn-potato-skillet-a6939",
+    "new-tuna-tomato-gnocchi-melt-dd42e",
+    "new-cheesy-broccoli-bean-mac-a1f76"
+   ],
+   "dishes": [
+    "Creamy Chicken Tikka Jackets",
+    "Sausage & Mustard Bean Skillet",
+    "Beefy Peppercorn Potato Skillet",
+    "Tuna & Tomato Gnocchi Melt",
+    "Cheesy Broccoli & Bean Mac"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    448,
+    836
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "creamy",
+    "angle": "full-week",
+    "label": "creamy dinners",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which creamy dinner are you trying first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.0,
+   "hook_candidates": [
+    {
+     "hook": "A full week of Aldi dinners for £16: creamy payday teas 💸",
+     "subline": "For when payday feels far away 😭",
+     "score": 6.0
+    },
+    {
+     "hook": "Full week of Aldi dinners for £16: creamy comfort 😋",
+     "subline": "",
+     "score": 6.3
+    },
+    {
+     "hook": "A full week of Aldi dinners for £16: creamy tea sorted 🙌",
+     "subline": "Send this to your other half 👀",
+     "score": 6.2
+    },
+    {
+     "hook": "Full week of Aldi dinners for £16: creamy takeaway vibes 😏",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "A full week of Aldi dinners for £16: creamy and dreamy 🤤",
+     "subline": "Five teas, all ready in 25 minutes ⏰",
+     "score": 6.3
+    },
+    {
+     "hook": "Full week of Aldi dinners for £16: creamy weekend prep 🛒",
+     "subline": "",
+     "score": 5.2
+    }
+   ],
+   "built_at": "2027-01-01T11:24:55+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-01-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725807842384660502",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-01T12:00:28+00:00"
   }
  ]
 }

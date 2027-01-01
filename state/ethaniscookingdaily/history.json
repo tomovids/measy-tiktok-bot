@@ -16336,6 +16336,109 @@
    "publish_id": "p_inbox_url~v2.7725719127918348290",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-01T06:30:41+00:00"
+  },
+  {
+   "date": "2027-01-01",
+   "hook": "5 Aldi creamy dinners to win over the whole family 🙌",
+   "subline": "One less tea-time debate 😂",
+   "title": "5 Aldi creamy dinners to win over the whole family 🙌",
+   "caption": "💾 SAVE this for your next family tea-time debate 😩🛒\n\n1. Creamy Bacon & Leek Spaghetti\n2. Beef Paprika Mash Bowls\n3. Tuna & Mustard Pea Gnocchi\n4. Chicken Korma Potato Skillet\n5. Spinach & Ricotta Tomato Pasta\n\nWhich one would your family try first? 😋\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #creamypasta #comfortfood",
+   "files": [
+    "card:new-creamy-bacon-leek-spaghetti-8a16f-1",
+    "card:new-beef-paprika-mash-bowls-e3b88-1",
+    "card:new-tuna-mustard-pea-gnocchi-8fb5b-1",
+    "card:new-chicken-korma-potato-skillet-116f9-1",
+    "card:new-spinach-ricotta-tomato-pasta-5540d-1"
+   ],
+   "groups": [
+    "new-creamy-bacon-leek-spaghetti-8a16f",
+    "new-beef-paprika-mash-bowls-e3b88",
+    "new-tuna-mustard-pea-gnocchi-8fb5b",
+    "new-chicken-korma-potato-skillet-116f9",
+    "new-spinach-ricotta-tomato-pasta-5540d"
+   ],
+   "dishes": [
+    "Creamy Bacon & Leek Spaghetti",
+    "Beef Paprika Mash Bowls",
+    "Tuna & Mustard Pea Gnocchi",
+    "Chicken Korma Potato Skillet",
+    "Spinach & Ricotta Tomato Pasta"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    328,
+    712
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "creamy",
+    "angle": "family",
+    "label": "creamy dinners",
+    "angle_text": "feeding the whole family without the moaning"
+   },
+   "question": "Which one would your family try first? 😋",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.5,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi creamy dinners for the family tea-time debate 😩",
+     "subline": "",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Aldi creamy dinners for £3 a portion or less 💸",
+     "subline": "Family tea without the big spend 🙌",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi creamy dinners to send to the family cook 👀",
+     "subline": "",
+     "score": 4.5
+    },
+    {
+     "hook": "5 Aldi creamy dinners when the family want takeaway 😩",
+     "subline": "",
+     "score": 6.0
+    },
+    {
+     "hook": "5 Aldi creamy dinners to win over the whole family 🙌",
+     "subline": "One less tea-time debate 😂",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi creamy dinners for a fuss-free family weekend 🫶",
+     "subline": "",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2027-01-01T11:26:49+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-01-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725806974524508182",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-01T12:00:43+00:00"
   }
  ]
 }

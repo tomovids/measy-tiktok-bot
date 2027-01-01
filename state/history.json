@@ -21848,6 +21848,109 @@
    "publish_id": "p_inbox_url~v2.7725719127918315522",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-01T06:30:14+00:00"
+  },
+  {
+   "date": "2027-01-01",
+   "hook": "5 Lidl beef dinners from cheesy bowls to stuffed naans 😋",
+   "subline": "Your next five teas, sorted 🙌",
+   "title": "5 Lidl beef dinners from cheesy bowls to stuffed naans 😋",
+   "caption": "💾 SAVE this for your next Lidl shop when tea's a mystery 😩🛒\n\n1. Sweet Chilli Beef Burger Melts\n2. Chilli Beef Stuffed Naans\n3. Cheesy Beef Broccoli Fritters\n4. Beef Kofta Burgers & Wedges\n5. Cheesy Cottage Pie Bowls\n\nWhich beef dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #mincerecipes #beefrecipes",
+   "files": [
+    "card:new-sweet-chilli-beef-burger-melts-916ff-1",
+    "card:new-chilli-beef-stuffed-naans-ea1e3-1",
+    "card:new-cheesy-beef-broccoli-fritters-d0201-1",
+    "card:new-beef-kofta-burgers-wedges-7d8d2-1",
+    "card:new-cheesy-cottage-pie-bowls-f16f7-1"
+   ],
+   "groups": [
+    "new-sweet-chilli-beef-burger-melts-916ff",
+    "new-chilli-beef-stuffed-naans-ea1e3",
+    "new-cheesy-beef-broccoli-fritters-d0201",
+    "new-beef-kofta-burgers-wedges-7d8d2",
+    "new-cheesy-cottage-pie-bowls-f16f7"
+   ],
+   "dishes": [
+    "Sweet Chilli Beef Burger Melts",
+    "Chilli Beef Stuffed Naans",
+    "Cheesy Beef Broccoli Fritters",
+    "Beef Kofta Burgers & Wedges",
+    "Cheesy Cottage Pie Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    356,
+    652
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "beef",
+    "angle": "no-idea",
+    "label": "beef mince and beef dinners",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which beef dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl beef dinners so you can stop debating tonight's tea 😩",
+     "subline": "Five ideas, zero tea-time guesswork 🙌",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Lidl beef dinners for a big shop on a budget 💸",
+     "subline": "",
+     "score": 5.3
+    },
+    {
+     "hook": "5 Lidl beef dinners to send your dinner-planning partner 👀",
+     "subline": "",
+     "score": 4.8
+    },
+    {
+     "hook": "5 Lidl beef dinners that bring takeaway vibes home 😏",
+     "subline": "Burgers, naans and more 🤤",
+     "score": 7.1
+    },
+    {
+     "hook": "5 Lidl beef dinners that make mince the main event 🔥",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Lidl beef dinners from cheesy bowls to stuffed naans 😋",
+     "subline": "Your next five teas, sorted 🙌",
+     "score": 8.2
+    }
+   ],
+   "built_at": "2027-01-01T11:22:55+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-01-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7725807800999479318",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-01T12:00:14+00:00"
   }
  ]
 }
