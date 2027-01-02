@@ -16752,6 +16752,109 @@
    "publish_id": "p_inbox_url~v2.7726093837864683542",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-02T06:30:30+00:00"
+  },
+  {
+   "date": "2027-01-02",
+   "hook": "5 Aldi cheesy dinners for under £2 a portion 💸🧀",
+   "subline": "Saturday night in, sorted 😏",
+   "title": "5 Aldi cheesy dinners for under £2 a portion 💸🧀",
+   "caption": "💾 SAVE this for your Saturday night in 😋🧀\n\n1. Chicken Stuffing Cheese Melts\n2. Tuna Jalapeño Cheese Toasties\n3. Ham & Cheese Pizza Pinwheels\n4. Pork Meatball Cheese Orzo\n5. Meatball Marinara Quesadillas\n\nWhich cheesy dinner are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheesy #comfortfood",
+   "files": [
+    "card:new-chicken-stuffing-cheese-melts-5b9f1-1",
+    "card:new-tuna-jalape-o-cheese-toasties-c747a-1",
+    "card:new-ham-cheese-pizza-pinwheels-71861-1",
+    "card:new-pork-meatball-cheese-orzo-ece47-1",
+    "card:new-meatball-marinara-quesadillas-2b96b-1"
+   ],
+   "groups": [
+    "new-chicken-stuffing-cheese-melts-5b9f1",
+    "new-tuna-jalape-o-cheese-toasties-c747a",
+    "new-ham-cheese-pizza-pinwheels-71861",
+    "new-pork-meatball-cheese-orzo-ece47",
+    "new-meatball-marinara-quesadillas-2b96b"
+   ],
+   "dishes": [
+    "Chicken Stuffing Cheese Melts",
+    "Tuna Jalapeño Cheese Toasties",
+    "Ham & Cheese Pizza Pinwheels",
+    "Pork Meatball Cheese Orzo",
+    "Meatball Marinara Quesadillas"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, three-quarter view close to the store front, the sign large and sharp",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    260,
+    840
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "cheesy",
+    "angle": "saturday",
+    "label": "cheesy dinners",
+    "angle_text": "Saturday night in, better than going out"
+   },
+   "question": "Which cheesy dinner are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.3,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi cheesy dinners when going out feels like effort 😩🧀",
+     "subline": "",
+     "score": 7.3
+    },
+    {
+     "hook": "5 Aldi cheesy dinners for under £2 a portion 💸🧀",
+     "subline": "Saturday night in, sorted 😏",
+     "score": 8.3
+    },
+    {
+     "hook": "5 Aldi cheesy dinners to send to your Saturday night date 😏🧀",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi cheesy dinners with Saturday takeaway energy 😋🧀",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi cheesy dinners that might cancel your night out 😏🧀",
+     "subline": "The sofa wins tonight 👀",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi cheesy dinners to end the Saturday tea debate 😂🧀",
+     "subline": "",
+     "score": 7.5
+    }
+   ],
+   "built_at": "2027-01-02T11:24:42+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7726178924841142294",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-02T12:00:31+00:00"
   }
  ]
 }

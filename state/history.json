@@ -22152,6 +22152,109 @@
    "publish_id": "p_inbox_url~v2.7726093791832180738",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-02T06:30:15+00:00"
+  },
+  {
+   "date": "2027-01-02",
+   "hook": "5 Lidl meat-free dinners ready in 30 minutes or less ⏰",
+   "subline": "Cosy tea, sorted 🫶",
+   "title": "5 Lidl meat-free dinners ready in 30 minutes or less ⏰",
+   "caption": "💾 SAVE this for a chilly night when you need a cosy meat-free tea 😩🫶\n\n1. Sweet Chilli Chickpea Tacos\n2. Cheesy Tikka Cauliflower Pasta\n3. Smoky Lentil Cottage Pie\n4. Golden Spinach & Egg Naans\n5. Fajita Veggie Sausage Noodles\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#lidl #lidluk #lidlfinds #budgetmeals #easydinner #ukfood #measy #meatfree #vegetarianrecipes",
+   "files": [
+    "card:new-sweet-chilli-chickpea-tacos-6c030-1",
+    "card:new-cheesy-tikka-cauliflower-pasta-ee74e-1",
+    "card:new-smoky-lentil-cottage-pie-5c36c-1",
+    "card:new-golden-spinach-egg-naans-a4ea4-1",
+    "card:new-fajita-veggie-sausage-noodles-2d4a5-1"
+   ],
+   "groups": [
+    "new-sweet-chilli-chickpea-tacos-6c030",
+    "new-cheesy-tikka-cauliflower-pasta-ee74e",
+    "new-smoky-lentil-cottage-pie-5c36c",
+    "new-golden-spinach-egg-naans-a4ea4",
+    "new-fajita-veggie-sausage-noodles-2d4a5"
+   ],
+   "dishes": [
+    "Sweet Chilli Chickpea Tacos",
+    "Cheesy Tikka Cauliflower Pasta",
+    "Smoky Lentil Cottage Pie",
+    "Golden Spinach & Egg Naans",
+    "Fajita Veggie Sausage Noodles"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Crisp autumn afternoon, golden trees, blue sky, a few leaves on the ground, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    128,
+    408
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "lidl",
+   "brief": null,
+   "theme": {
+    "collection": "veggie",
+    "angle": "cosy",
+    "label": "meat-free dinners",
+    "angle_text": "cosy nights in now it's getting colder and darker"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Lidl meat-free dinners for chilly, knackered evenings 😩",
+     "subline": "",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Lidl meat-free dinners for a cosy night on a budget 💸",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Lidl meat-free dinners to send your cosy-night crew 👀",
+     "subline": "Tea plans incoming 🙌",
+     "score": 4.7
+    },
+    {
+     "hook": "5 Lidl meat-free dinners for staying in instead of takeaway 😏",
+     "subline": "",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Lidl meat-free dinners ready in 30 minutes or less ⏰",
+     "subline": "Cosy tea, sorted 🫶",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Lidl meat-free dinners worth cancelling plans for 😋",
+     "subline": "Cold nights just got tastier 🔥",
+     "score": 5.7
+    }
+   ],
+   "built_at": "2027-01-02T11:22:19+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7726178888648427542",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-02T12:00:16+00:00"
   }
  ]
 }

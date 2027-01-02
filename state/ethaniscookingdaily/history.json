@@ -16635,6 +16635,109 @@
    "publish_id": "p_inbox_url~v2.7726093841039869974",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-02T06:30:45+00:00"
+  },
+  {
+   "date": "2027-01-02",
+   "hook": "5 Asda date night dinners I'd pick over takeaway: 20 mins 😋",
+   "subline": "",
+   "title": "5 Asda date night dinners I'd pick over takeaway: 20 mins 😋",
+   "caption": "💾 SAVE this for your next date night in 😏⏰\n\n1. Beef Keema Cheese Quesadillas\n2. Tuna & Sweetcorn Curry Rice\n3. Bacon & Pea Carbonara Rice\n4. BBQ Bean & Ham Wrap Melts\n5. Honey Mustard Pork Rice Bowls\n\nWhich one are you making for date night first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#asda #asdauk #asdafinds #budgetmeals #easydinner #ukfood #measy #quickdinner #20minutemeals",
+   "files": [
+    "card:new-beef-keema-cheese-quesadillas-f368d-1",
+    "card:new-tuna-sweetcorn-curry-rice-eea01-1",
+    "card:new-bacon-pea-carbonara-rice-4fedd-1",
+    "card:new-bbq-bean-ham-wrap-melts-d9aac-1",
+    "card:new-honey-mustard-pork-rice-bowls-d4435-1"
+   ],
+   "groups": [
+    "new-beef-keema-cheese-quesadillas-f368d",
+    "new-tuna-sweetcorn-curry-rice-eea01",
+    "new-bacon-pea-carbonara-rice-4fedd",
+    "new-bbq-bean-ham-wrap-melts-d9aac",
+    "new-honey-mustard-pork-rice-bowls-d4435"
+   ],
+   "dishes": [
+    "Beef Keema Cheese Quesadillas",
+    "Tuna & Sweetcorn Curry Rice",
+    "Bacon & Pea Carbonara Rice",
+    "BBQ Bean & Ham Wrap Melts",
+    "Honey Mustard Pork Rice Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    544,
+    752
+   ],
+   "extra": false,
+   "slot": "midday",
+   "store": "asda",
+   "brief": null,
+   "theme": {
+    "collection": "quick",
+    "angle": "date-night",
+    "label": "dinners ready in 20 minutes or less",
+    "angle_text": "a date night in that costs less than a cocktail"
+   },
+   "question": "Which one are you making for date night first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.6,
+   "hook_candidates": [
+    {
+     "hook": "5 Asda date night dinners ready in 20 mins or less 😏",
+     "subline": "Saturday tea, sorted 🙌",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Asda dinners for a budget date night, in 20 mins 💸",
+     "subline": "Big flavour, less budget stress 👀",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Asda date night dinners to send your +1: 20 mins 👀",
+     "subline": "",
+     "score": 6.4
+    },
+    {
+     "hook": "5 Asda date night dinners I'd pick over takeaway: 20 mins 😋",
+     "subline": "",
+     "score": 7.6
+    },
+    {
+     "hook": "5 Asda dinners for a last-minute date night in 20 mins ⏰",
+     "subline": "No big evening in the kitchen 😏",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Asda date night dinners when you can't be bothered: 20 mins 😩",
+     "subline": "",
+     "score": 6.7
+    }
+   ],
+   "built_at": "2027-01-02T11:26:40+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-2/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7726178990133839894",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-02T12:00:46+00:00"
   }
  ]
 }
