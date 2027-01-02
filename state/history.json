@@ -22049,6 +22049,109 @@
    "publish_id": "p_inbox_url~v2.7725869649216178198",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-01T16:00:15+00:00"
+  },
+  {
+   "date": "2027-01-02",
+   "hook": "5 Aldi fakeaways that make staying in better than going out 😏",
+   "subline": "",
+   "title": "5 Aldi fakeaways that make staying in better than going out 😏",
+   "caption": "💾 SAVE this for a Saturday night in with fakeaway on the menu 😋🍜\n\n1. Chicken Katsu Noodle Boxes\n2. Cheeseburger Sweet Potatoes\n3. Prawn Satay Noodles\n4. Smoky Tuna & Bean Pasta\n5. Cheesy Ham & Potato Pan\n\nWhich one are you making first this Saturday? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:new-chicken-katsu-noodle-boxes-88483-1",
+    "card:new-cheeseburger-sweet-potatoes-7d8c4-1",
+    "card:new-prawn-satay-noodles-b7eee-1",
+    "card:new-smoky-tuna-bean-pasta-2a855-1",
+    "card:new-cheesy-ham-potato-pan-157c0-1"
+   ],
+   "groups": [
+    "new-chicken-katsu-noodle-boxes-88483",
+    "new-cheeseburger-sweet-potatoes-7d8c4",
+    "new-prawn-satay-noodles-b7eee",
+    "new-smoky-tuna-bean-pasta-2a855",
+    "new-cheesy-ham-potato-pan-157c0"
+   ],
+   "dishes": [
+    "Chicken Katsu Noodle Boxes",
+    "Cheeseburger Sweet Potatoes",
+    "Prawn Satay Noodles",
+    "Smoky Tuna & Bean Pasta",
+    "Cheesy Ham & Potato Pan"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    420,
+    760
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "saturday",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "Saturday night in, better than going out"
+   },
+   "question": "Which one are you making first this Saturday? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.0,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi fakeaways for a Saturday when you're knackered 😩",
+     "subline": "Saturday night in, sorted 🙌",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi fakeaways for under £3 a portion this Saturday 💸",
+     "subline": "",
+     "score": 7.5
+    },
+    {
+     "hook": "5 Aldi fakeaways to send your Saturday night crew 👀",
+     "subline": "Let them pick the menu 🍜",
+     "score": 5.5
+    },
+    {
+     "hook": "5 Aldi fakeaways that make staying in better than going out 😏",
+     "subline": "",
+     "score": 8.0
+    },
+    {
+     "hook": "5 Aldi fakeaways ready in 26 minutes or less ⏰",
+     "subline": "Saturday night starts here 😋",
+     "score": 5.0
+    },
+    {
+     "hook": "5 Aldi fakeaways to make Saturday night feel like a treat 🤤",
+     "subline": "",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2027-01-02T05:52:14+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7726093791832180738",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-02T06:30:15+00:00"
   }
  ]
 }

@@ -16532,6 +16532,109 @@
    "publish_id": "p_inbox_url~v2.7725869733354080278",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-01T16:00:43+00:00"
+  },
+  {
+   "date": "2027-01-02",
+   "hook": "A full week of Aldi dinners for £15: loaded takeaway vibes 😏",
+   "subline": "",
+   "title": "A full week of Aldi dinners for £15: loaded takeaway vibes 😏",
+   "caption": "💾 SAVE this for your next Aldi shop when you need loaded tea ideas 😋🛒\n\n1. BBQ Pork & Slaw Nachos\n2. Cheeseburger Potato Rounds\n3. Sausage & Apple Jackets\n4. Pesto Halloumi Jackets\n5. Mustard Ham & Pea Loaded Fries\n\nWhich one are you making first: nachos, jackets or loaded fries? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #loadedfries #fakeaway",
+   "files": [
+    "card:new-bbq-pork-slaw-nachos-2a89c-1",
+    "card:new-cheeseburger-potato-rounds-921fa-1",
+    "card:new-sausage-apple-jackets-20307-1",
+    "card:new-pesto-halloumi-jackets-4777c-1",
+    "card:new-mustard-ham-pea-loaded-fries-086b5-1"
+   ],
+   "groups": [
+    "new-bbq-pork-slaw-nachos-2a89c",
+    "new-cheeseburger-potato-rounds-921fa",
+    "new-sausage-apple-jackets-20307",
+    "new-pesto-halloumi-jackets-4777c",
+    "new-mustard-ham-pea-loaded-fries-086b5"
+   ],
+   "dishes": [
+    "BBQ Pork & Slaw Nachos",
+    "Cheeseburger Potato Rounds",
+    "Sausage & Apple Jackets",
+    "Pesto Halloumi Jackets",
+    "Mustard Ham & Pea Loaded Fries"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    208,
+    668
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "loaded",
+    "angle": "full-week",
+    "label": "loaded dinners (loaded fries, potatoes, nachos)",
+    "angle_text": "a full week of {store} dinners for one total price"
+   },
+   "question": "Which one are you making first: nachos, jackets or loaded fries? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "A full week of Aldi dinners for £15: loaded tea sorted 😋",
+     "subline": "No more wondering what's for tea 😩",
+     "score": 6.5
+    },
+    {
+     "hook": "Full week of Aldi dinners for £15: loaded for less 💸",
+     "subline": "Fries, jackets and nachos 👀",
+     "score": 8.0
+    },
+    {
+     "hook": "Full week of Aldi dinners for £15: loaded ideas to send 👀",
+     "subline": "The group chat needs these 😋",
+     "score": 4.5
+    },
+    {
+     "hook": "A full week of Aldi dinners for £15: loaded takeaway vibes 😏",
+     "subline": "",
+     "score": 8.2
+    },
+    {
+     "hook": "Full week of Aldi dinners for £15: loaded tea, zero debate 🙌",
+     "subline": "",
+     "score": 5.5
+    },
+    {
+     "hook": "Full week of Aldi dinners for £15: fries to nachos, loaded 🤤",
+     "subline": "",
+     "score": 5.5
+    }
+   ],
+   "built_at": "2027-01-02T05:56:24+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7726093841039869974",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-02T06:30:45+00:00"
   }
  ]
 }

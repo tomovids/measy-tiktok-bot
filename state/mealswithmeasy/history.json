@@ -16649,6 +16649,109 @@
    "publish_id": "p_inbox_url~v2.7725869678639400982",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-01T16:00:29+00:00"
+  },
+  {
+   "date": "2027-01-02",
+   "hook": "5 Aldi dinners with Asian-style takeaway vibes 😏",
+   "subline": "",
+   "title": "5 Aldi dinners with Asian-style takeaway vibes 😏",
+   "caption": "💾 SAVE this for the next time the group chat can't decide what's for tea 😩🍜\n\n1. Satay Pork & Pepper Wraps\n2. Hoisin Sausage Lettuce Cups\n3. Ginger Beef & Pepper Pittas\n4. Sweet Chilli Tuna Noodle Salad\n5. Sticky Soy Bacon & Egg Wraps\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #noodles #fakeaway",
+   "files": [
+    "card:new-satay-pork-pepper-wraps-0782f-1",
+    "card:new-hoisin-sausage-lettuce-cups-9fdf5-1",
+    "card:new-ginger-beef-pepper-pittas-5af21-1",
+    "card:new-sweet-chilli-tuna-noodle-salad-6fd5c-1",
+    "card:new-sticky-soy-bacon-egg-wraps-c46e2-1"
+   ],
+   "groups": [
+    "new-satay-pork-pepper-wraps-0782f",
+    "new-hoisin-sausage-lettuce-cups-9fdf5",
+    "new-ginger-beef-pepper-pittas-5af21",
+    "new-sweet-chilli-tuna-noodle-salad-6fd5c",
+    "new-sticky-soy-bacon-egg-wraps-c46e2"
+   ],
+   "dishes": [
+    "Satay Pork & Pepper Wraps",
+    "Hoisin Sausage Lettuce Cups",
+    "Ginger Beef & Pepper Pittas",
+    "Sweet Chilli Tuna Noodle Salad",
+    "Sticky Soy Bacon & Egg Wraps"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, straight-on close view of the store front and entrance, the sign big at the top, symmetrical",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    392,
+    752
+   ],
+   "extra": false,
+   "slot": "morning",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "asian",
+    "angle": "send",
+    "label": "Asian-style dinners (noodles, hoisin, teriyaki, sweet chilli)",
+    "angle_text": "send this to someone (partner, housemate, the group chat, your mum) who never knows what to cook"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners: Asian-style ideas for a tea-time standoff 😩",
+     "subline": "",
+     "score": 4.6
+    },
+    {
+     "hook": "5 Aldi dinners: Asian-style flavours without the big spend 💸",
+     "subline": "All under £2 a portion 😳",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi dinners: send these Asian-style ideas to your mate 👀",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi dinners with Asian-style takeaway vibes 😏",
+     "subline": "",
+     "score": 7.8
+    },
+    {
+     "hook": "5 Aldi dinners proving Asian-style tea can be easy 🙌",
+     "subline": "Send this to your other half 👀",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi dinners: Asian-style flavours for a speedy Saturday ⏰",
+     "subline": "Ready in 20 minutes or less 👀",
+     "score": 5.3
+    }
+   ],
+   "built_at": "2027-01-02T05:54:17+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-1/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7726093837864683542",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-02T06:30:30+00:00"
   }
  ]
 }
