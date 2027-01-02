@@ -1,6 +1,6 @@
 {
  "active": true,
- "scored_posts": 114,
+ "scored_posts": 115,
  "needed": 14,
  "explore": 0.25,
  "multipliers": {
@@ -51,9 +51,9 @@
     "avg_ratio": 1.04
    },
    "handheld": {
-    "mult": 0.9,
-    "posts": 5,
-    "avg_ratio": 0.83
+    "mult": 0.97,
+    "posts": 6,
+    "avg_ratio": 0.95
    },
    "asian": {
     "mult": 0.89,
@@ -158,9 +158,9 @@
     "avg_ratio": 1.19
    },
    "taste-cheap": {
-    "mult": 1.11,
-    "posts": 7,
-    "avg_ratio": 1.16
+    "mult": 1.15,
+    "posts": 8,
+    "avg_ratio": 1.21
    },
    "students": {
     "mult": 1.41,
@@ -518,6 +518,11 @@
     "mult": 1.81,
     "posts": 1,
     "avg_ratio": 4.25
+   },
+   "new-salt-pepper-chicken-wraps-0de36": {
+    "mult": 1.13,
+    "posts": 1,
+    "avg_ratio": 1.52
    }
   },
   "store": {
@@ -538,8 +543,8 @@
    },
    "aldi": {
     "mult": 2.0,
-    "posts": 3,
-    "avg_ratio": 17.56
+    "posts": 4,
+    "avg_ratio": 13.55
    }
   }
  },
