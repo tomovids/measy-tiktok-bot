@@ -22255,6 +22255,104 @@
    "publish_id": "p_inbox_url~v2.7726178888648427542",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-02T12:00:16+00:00"
+  },
+  {
+   "date": "2027-01-02",
+   "hook": "5 Aldi loaded dinners that'll make tonight's tea a treat 😍",
+   "subline": "Nachos, fries and jackets 🔥",
+   "title": "5 Aldi loaded dinners that'll make tonight's tea a treat 😍",
+   "caption": "💾 SAVE this for tonight's Aldi tea inspiration 😋🛒\n\n1. Sausage Fajita Nachos\n2. Halloumi Peri-Peri Nachos\n3. Pork Satay Jacket Potatoes\n4. Pizza Bean & Bacon Fries\n5. Pesto Chicken Nachos\n\nNachos, loaded fries or jacket potatoes — which are you making tonight? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #loadedfries #fakeaway",
+   "files": [
+    "card:new-sausage-fajita-nachos-f700c-1",
+    "card:new-halloumi-peri-nachos-0660e-1",
+    "card:new-pork-satay-jacket-potatoes-6259f-1",
+    "card:new-pizza-bean-bacon-fries-3a78c-1",
+    "card:new-pesto-chicken-nachos-8b969-1"
+   ],
+   "groups": [
+    "new-sausage-fajita-nachos-f700c",
+    "new-halloumi-peri-nachos-0660e",
+    "new-pork-satay-jacket-potatoes-6259f",
+    "new-pizza-bean-bacon-fries-3a78c",
+    "new-pesto-chicken-nachos-8b969"
+   ],
+   "dishes": [
+    "Sausage Fajita Nachos",
+    "Halloumi Peri-Peri Nachos",
+    "Pork Satay Jacket Potatoes",
+    "Pizza Bean & Bacon Fries",
+    "Pesto Chicken Nachos"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    460,
+    836
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "loaded",
+    "angle": "tonight",
+    "label": "loaded dinners (loaded fries, potatoes, nachos)",
+    "angle_text": "what to make tonight (deciding dinner right now)"
+   },
+   "question": "Nachos, loaded fries or jacket potatoes — which are you making tonight? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 7.8,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi loaded dinners for tonight's tea dilemma 😩",
+     "subline": "",
+     "score": 6.2
+    },
+    {
+     "hook": "5 Aldi loaded dinners: up to £1.58 a portion 💸",
+     "subline": "Saturday tea, sorted 😋",
+     "score": 6.3
+    },
+    {
+     "hook": "5 Aldi loaded dinners to send your tea-planning mate 😂",
+     "subline": "",
+     "score": 4.7
+    },
+    {
+     "hook": "5 Aldi loaded dinners for a takeaway-style Saturday tea 😏",
+     "subline": "",
+     "score": 6.7
+    },
+    {
+     "hook": "5 Aldi loaded dinners that'll make tonight's tea a treat 😍",
+     "subline": "Nachos, fries and jackets 🔥",
+     "score": 7.8
+    }
+   ],
+   "built_at": "2027-01-02T15:22:22+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/2027-01-02-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7726240733301016598",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-02T16:00:14+00:00"
   }
  ]
 }

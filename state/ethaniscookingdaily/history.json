@@ -16738,6 +16738,109 @@
    "publish_id": "p_inbox_url~v2.7726178990133839894",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-02T12:00:46+00:00"
+  },
+  {
+   "date": "2027-01-02",
+   "hook": "5 Aldi fakeaways ready in 20 minutes or less ⏰",
+   "subline": "",
+   "title": "5 Aldi fakeaways ready in 20 minutes or less ⏰",
+   "caption": "💾 SAVE this for a Saturday when you're knackered but still fancy a fakeaway 😩🍜\n\n1. Crispy Chilli Beef & Rice\n2. Sausage & Sweetcorn Pizza Subs\n3. Crispy Onion Bhaji Wraps\n4. Prawn Black Bean Fried Rice\n5. Greek-Style Pork Pitta Kebabs\n\nWhich fakeaway are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #fakeaway #takeawayathome",
+   "files": [
+    "card:new-crispy-chilli-beef-rice-aa4d7-1",
+    "card:new-sausage-sweetcorn-pizza-subs-d3600-1",
+    "card:new-crispy-onion-bhaji-wraps-b6c4a-1",
+    "card:new-prawn-black-bean-fried-rice-34f60-1",
+    "card:new-greek-pork-pitta-kebabs-c15e2-1"
+   ],
+   "groups": [
+    "new-crispy-chilli-beef-rice-aa4d7",
+    "new-sausage-sweetcorn-pizza-subs-d3600",
+    "new-crispy-onion-bhaji-wraps-b6c4a",
+    "new-prawn-black-bean-fried-rice-34f60",
+    "new-greek-pork-pitta-kebabs-c15e2"
+   ],
+   "dishes": [
+    "Crispy Chilli Beef & Rice",
+    "Sausage & Sweetcorn Pizza Subs",
+    "Crispy Onion Bhaji Wraps",
+    "Prawn Black Bean Fried Rice",
+    "Greek-Style Pork Pitta Kebabs"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Golden hour, warm low sun, orange and pink sky, long soft shadows, low angle close to the entrance, wide lens, the sign towering overhead",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    236,
+    608
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "fakeaway",
+    "angle": "tired",
+    "label": "fakeaways (takeaway-style dinners made at home)",
+    "angle_text": "too tired / can't be bothered to cook after a long day"
+   },
+   "question": "Which fakeaway are you making first? 👀",
+   "tuned": true,
+   "fresh_dishes": true,
+   "hook_score": 8.2,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi fakeaways for your knackered Saturday 😩",
+     "subline": "Tea in 20 minutes or less ⏰",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi fakeaways, five portions for under £16 😳💸",
+     "subline": "",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi fakeaways to send to your tired other half 👀",
+     "subline": "",
+     "score": 5.8
+    },
+    {
+     "hook": "5 Aldi fakeaways that bring the takeaway home 😏",
+     "subline": "Saturday night, sorted 🙌",
+     "score": 5.3
+    },
+    {
+     "hook": "5 Aldi fakeaways ready in 20 minutes or less ⏰",
+     "subline": "",
+     "score": 8.2
+    },
+    {
+     "hook": "5 Aldi fakeaways for when the hob feels like hard work 😭",
+     "subline": "",
+     "score": 6.5
+    }
+   ],
+   "built_at": "2027-01-02T15:26:42+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/ethaniscookingdaily/2027-01-02-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7726240831698438166",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-02T16:00:40+00:00"
   }
  ]
 }

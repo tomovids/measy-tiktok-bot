@@ -16855,6 +16855,109 @@
    "publish_id": "p_inbox_url~v2.7726178924841142294",
    "status": "SEND_TO_USER_INBOX",
    "sent_at": "2027-01-02T12:00:31+00:00"
+  },
+  {
+   "date": "2027-01-02",
+   "hook": "5 Aldi dinners under £1.50 a portion for the week ahead 🛒",
+   "subline": "No more staring into the fridge 😭",
+   "title": "5 Aldi dinners under £1.50 a portion for the week ahead 🛒",
+   "caption": "💾 SAVE this for the next time you've got no idea what's for tea 😭🛒\n\n1. Sausage & Courgette Pasta Bake\n2. Beef & Gravy Quesadillas\n3. Tuna & Pea Fishcake Burgers\n4. Curried Egg & Cabbage Noodles\n5. Pesto Chicken Couscous Bowls\n\nWhich one are you making first? 👀\nFull recipes + the shopping list on the Measy app (link in bio) 📲\n\n#aldi #aldiuk #aldidinners #budgetmeals #easydinner #ukfood #measy #cheapmeals",
+   "files": [
+    "card:new-sausage-courgette-pasta-bake-af8b8-1",
+    "card:new-beef-gravy-quesadillas-72c41-1",
+    "card:new-tuna-pea-fishcake-burgers-e533b-1",
+    "card:new-curried-egg-cabbage-noodles-bb759-1",
+    "card:new-pesto-chicken-couscous-bowls-8050d-1"
+   ],
+   "groups": [
+    "new-sausage-courgette-pasta-bake-af8b8",
+    "new-beef-gravy-quesadillas-72c41",
+    "new-tuna-pea-fishcake-burgers-e533b",
+    "new-curried-egg-cabbage-noodles-bb759",
+    "new-pesto-chicken-couscous-bowls-8050d"
+   ],
+   "dishes": [
+    "Sausage & Courgette Pasta Bake",
+    "Beef & Gravy Quesadillas",
+    "Tuna & Pea Fishcake Burgers",
+    "Curried Egg & Cabbage Noodles",
+    "Pesto Chicken Couscous Bowls"
+   ],
+   "promo": "134_measy_tasty_meal_planning_made_easy.jpg",
+   "shop_slide": true,
+   "words_source": "ai",
+   "scene": "Bright sunny day, deep blue sky with a few fluffy white clouds, crisp daylight, low angle close to the store, looking up at the big sign, which fills the top half of the frame",
+   "background": "generated",
+   "image_model": "gpt-image-2",
+   "sign": [
+    368,
+    768
+   ],
+   "extra": false,
+   "slot": "afternoon",
+   "store": "aldi",
+   "brief": null,
+   "theme": {
+    "collection": "under-150",
+    "angle": "no-idea",
+    "label": "dinners under £1.50 a portion",
+    "angle_text": "no idea what to cook tonight / this week"
+   },
+   "question": "Which one are you making first? 👀",
+   "tuned": false,
+   "fresh_dishes": true,
+   "hook_score": 8.3,
+   "hook_candidates": [
+    {
+     "hook": "5 Aldi dinners under £1.50 a portion for tea-time panic 😩",
+     "subline": "",
+     "score": 7.7
+    },
+    {
+     "hook": "5 Aldi dinners for £1.41 a portion or less this week 💸",
+     "subline": "Your next five teas, sorted 👀",
+     "score": 6.8
+    },
+    {
+     "hook": "5 Aldi dinners under £1.50 a portion to send your mate 👀",
+     "subline": "For the daily “what's for tea?” chat 😂",
+     "score": 6.5
+    },
+    {
+     "hook": "5 Aldi dinners under £1.50 a portion instead of takeaway 😏",
+     "subline": "",
+     "score": 7.2
+    },
+    {
+     "hook": "5 Aldi dinners under £1.50 a portion: tea dilemma solved 🙌",
+     "subline": "",
+     "score": 7.0
+    },
+    {
+     "hook": "5 Aldi dinners under £1.50 a portion for the week ahead 🛒",
+     "subline": "No more staring into the fridge 😭",
+     "score": 8.3
+    }
+   ],
+   "built_at": "2027-01-02T15:24:38+00:00",
+   "urls": [
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/01.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/02.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/03.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/04.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/05.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/06.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/07.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/08.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/09.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/10.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/11.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/12.jpg",
+    "https://tomovids.github.io/measy-tiktok-bot/p/mealswithmeasy/2027-01-02-3/13.jpg"
+   ],
+   "publish_id": "p_inbox_url~v2.7726240768163366934",
+   "status": "SEND_TO_USER_INBOX",
+   "sent_at": "2027-01-02T16:00:27+00:00"
   }
  ]
 }
